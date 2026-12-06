@@ -74,14 +74,17 @@ catalog_refresh() (
     mkdir -p -- "$cache" || return 13
     staging=$(mktemp -d "$cache/.refresh.XXXXXX") || return 13
     trap 'rm -rf -- "$staging"' EXIT
+    catalog_stage 'Fetching catalog'
     case $backend in
         ni)
             url=$(catalog_ni_url "$session" "$source" "$staging/metadata") || return $?
             archive_get "$session" "$url" "$staging/html" || return $?
+            catalog_stage 'Processing catalog'
             catalog_parse_ni "$staging/html" > "$staging/rows" || return 13 ;;
         ia)
             [[ $source =~ ^[a-zA-Z0-9._-]+$ ]] || return 21
             archive_get "$session" "https://archive.org/metadata/$source" "$staging/metadata" || return $?
+            catalog_stage 'Processing catalog'
             jq -r '.files[] | select(.name | type == "string")
                 | select(.name | explode | all(. >= 32 and . != 127))
                 | .name + "\t" + ((.size // "-") | tostring) + "\t" + ((.sha1 // "-") | tostring)' \
@@ -91,5 +94,6 @@ catalog_refresh() (
     esac
     [[ -s $staging/rows ]] || return 11
     LC_ALL=C sort -u "$staging/rows" > "$staging/catalog" || return 13
+    catalog_stage 'Saving catalog'
     mv -f -- "$staging/catalog" "$cache/$system.tsv" || return 13
 )

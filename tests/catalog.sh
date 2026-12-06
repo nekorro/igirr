@@ -3,6 +3,7 @@ set -eu
 cd "$(dirname "$0")/.."
 [[ -f lib/catalog.sh ]] || { echo 'FAIL: catalog unavailable'; exit 1; }
 source lib/archive.sh
+source lib/progress.sh
 source lib/catalog.sh
 s=$(mktemp -d); trap 'rm -rf -- "$s"' EXIT
 archive_get() {

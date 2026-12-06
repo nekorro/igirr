@@ -25,7 +25,7 @@ If you installed this project under its previous name (`igirrr`), replace `downl
 
 Open a system under **Consoles** or **Computers**. Use **Search** to find a game, Space to mark it, and **Download** when you’re ready. To change where games go, highlight the system and choose **Target folder**.
 
-If a collection asks you to sign in, go to **Settings → Archive.org credentials**.
+If a collection asks you to sign in, go to **Settings → Archive.org credentials**. igirr remembers your session, not your password. Sign in again when it expires, or use **Forget Archive.org session** to remove it. The saved session is on the SD card, so forget it before sharing the card.
 
 ## Use a DAT filter
 
