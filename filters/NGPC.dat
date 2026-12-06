@@ -1,9 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>NGPC USA - Japan - Europe 1G1R</name>
+    <name>NGPC USA - World - Japan - Europe 1G1R</name>
     <description>SNK Neo Geo Pocket Color; No-Intro 20260626-085623; Igir 5.8.1 selection</description>
   </header>
+  <game name="Baseball Stars Color - Pocket Sports Series (World) (En,Ja)">
+    <rom name="Baseball Stars Color - Pocket Sports Series (World) (En,Ja).zip" />
+  </game>
   <game name="Big Bang Pro Wrestling (Japan) (En,Ja)">
     <rom name="Big Bang Pro Wrestling (Japan) (En,Ja).zip" />
   </game>
@@ -21,6 +24,12 @@
   </game>
   <game name="Cool Cool Jam (Japan)">
     <rom name="Cool Cool Jam (Japan).zip" />
+  </game>
+  <game name="Crush Roller (World) (En,Ja)">
+    <rom name="Crush Roller (World) (En,Ja).zip" />
+  </game>
+  <game name="Dark Arms - Beast Buster 1999 (World) (En,Ja)">
+    <rom name="Dark Arms - Beast Buster 1999 (World) (En,Ja).zip" />
   </game>
   <game name="Delta Warp (Japan) (En,Ja)">
     <rom name="Delta Warp (Japan) (En,Ja).zip" />
@@ -58,6 +67,9 @@
   <game name="Kikou Seiki Unitron - Sono Tsuide. Hikari Umareru Chi Yori. (Japan)">
     <rom name="Kikou Seiki Unitron - Sono Tsuide. Hikari Umareru Chi Yori. (Japan).zip" />
   </game>
+  <game name="King of Fighters R-2 - Pocket Fighting Series (World) (En,Ja)">
+    <rom name="King of Fighters R-2 - Pocket Fighting Series (World) (En,Ja).zip" />
+  </game>
   <game name="King of Fighters, The - Battle de Paradise (Japan)">
     <rom name="King of Fighters, The - Battle de Paradise (Japan).zip" />
   </game>
@@ -73,20 +85,38 @@
   <game name="Memories Off - Pure (Japan)">
     <rom name="Memories Off - Pure (Japan).zip" />
   </game>
+  <game name="Metal Slug - 1st Mission (World) (En,Ja)">
+    <rom name="Metal Slug - 1st Mission (World) (En,Ja).zip" />
+  </game>
+  <game name="Metal Slug - 2nd Mission (World) (En,Ja)">
+    <rom name="Metal Slug - 2nd Mission (World) (En,Ja).zip" />
+  </game>
   <game name="Mezase! Kanji Ou (Japan)">
     <rom name="Mezase! Kanji Ou (Japan).zip" />
   </game>
   <game name="Mizuki Shigeru no Youkai Shashinkan (Japan)">
     <rom name="Mizuki Shigeru no Youkai Shashinkan (Japan).zip" />
   </game>
+  <game name="Neo 21 - Pocket Casino Series (World)">
+    <rom name="Neo 21 - Pocket Casino Series (World).zip" />
+  </game>
   <game name="Neo Baccarat - Pocket Casino Series (Japan, Europe) (En) (v16)">
     <rom name="Neo Baccarat - Pocket Casino Series (Japan, Europe) (En) (v16).zip" />
+  </game>
+  <game name="Neo Cherry Master Color - Pocket Casino Series (World) (En,Ja)">
+    <rom name="Neo Cherry Master Color - Pocket Casino Series (World) (En,Ja).zip" />
   </game>
   <game name="Neo Derby Champ Daiyosou (Japan)">
     <rom name="Neo Derby Champ Daiyosou (Japan).zip" />
   </game>
+  <game name="Neo Mystery Bonus - Pocket Casino Series (World) (En,Ja)">
+    <rom name="Neo Mystery Bonus - Pocket Casino Series (World) (En,Ja).zip" />
+  </game>
   <game name="Neo Poke Pro Yakyuu (Japan) (v1F)">
     <rom name="Neo Poke Pro Yakyuu (Japan) (v1F).zip" />
+  </game>
+  <game name="NeoGeo Cup '98 Plus Color - Pocket Sports Series (World) (En,Ja)">
+    <rom name="NeoGeo Cup '98 Plus Color - Pocket Sports Series (World) (En,Ja).zip" />
   </game>
   <game name="Nige-ron-pa (Japan)">
     <rom name="Nige-ron-pa (Japan).zip" />
@@ -96,6 +126,9 @@
   </game>
   <game name="PP-AA01 - Pusher - Program - Hontai Controller Gawa (Japan)">
     <rom name="PP-AA01 - Pusher - Program - Hontai Controller Gawa (Japan).zip" />
+  </game>
+  <game name="Pac-Man (World) (En,Ja)">
+    <rom name="Pac-Man (World) (En,Ja).zip" />
   </game>
   <game name="Pachi-Slot Aruze Oukoku - Porcano 2 (Japan)">
     <rom name="Pachi-Slot Aruze Oukoku - Porcano 2 (Japan).zip" />
@@ -133,6 +166,9 @@
   <game name="Pocket Reversi (Japan)">
     <rom name="Pocket Reversi (Japan).zip" />
   </game>
+  <game name="Pocket Tennis Color - Pocket Sports Series (World) (En,Ja)">
+    <rom name="Pocket Tennis Color - Pocket Sports Series (World) (En,Ja).zip" />
+  </game>
   <game name="Puyo Pop (USA) (En,Ja) (v06)">
     <rom name="Puyo Pop (USA) (En,Ja) (v06).zip" />
   </game>
@@ -157,11 +193,23 @@
   <game name="SNK vs. Capcom - Card Fighters' Clash - SNK Version (USA, Europe)">
     <rom name="SNK vs. Capcom - Card Fighters' Clash - SNK Version (USA, Europe).zip" />
   </game>
+  <game name="SNK vs. Capcom - The Match of the Millennium (World) (En,Ja)">
+    <rom name="SNK vs. Capcom - The Match of the Millennium (World) (En,Ja).zip" />
+  </game>
+  <game name="Samurai Shodown! 2 - Pocket Fighting Series (World) (En,Ja)">
+    <rom name="Samurai Shodown! 2 - Pocket Fighting Series (World) (En,Ja).zip" />
+  </game>
+  <game name="Shanghai Mini (World) (En,Ja)">
+    <rom name="Shanghai Mini (World) (En,Ja).zip" />
+  </game>
   <game name="Shinki Sekai Evolution - Hateshinai Dungeon (Japan)">
     <rom name="Shinki Sekai Evolution - Hateshinai Dungeon (Japan).zip" />
   </game>
   <game name="Shougi no Tatsujin Color (Japan)">
     <rom name="Shougi no Tatsujin Color (Japan).zip" />
+  </game>
+  <game name="Sonic The Hedgehog - Pocket Adventure (World) (En,Ja)">
+    <rom name="Sonic The Hedgehog - Pocket Adventure (World) (En,Ja).zip" />
   </game>
   <game name="Soreike!! Hanafuda Doujou (Japan)">
     <rom name="Soreike!! Hanafuda Doujou (Japan).zip" />

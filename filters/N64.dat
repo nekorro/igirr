@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>N64 USA - Japan - Europe 1G1R</name>
+    <name>N64 USA - World - Japan - Europe 1G1R</name>
     <description>Nintendo 64; No-Intro 20260609-194259; Igir 5.8.1 selection</description>
   </header>
   <game name="007 - The World Is Not Enough (USA)">
@@ -1146,6 +1146,12 @@
   </game>
   <game name="Wheel of Fortune (USA)">
     <rom name="Wheel of Fortune (USA).zip" />
+  </game>
+  <game name="Wide-Boy64 AGB (World) (v0.04c)">
+    <rom name="Wide-Boy64 AGB (World) (v0.04c).zip" />
+  </game>
+  <game name="Wide-Boy64 CGB (World) (v1.02)">
+    <rom name="Wide-Boy64 CGB (World) (v1.02).zip" />
   </game>
   <game name="WinBack - Covert Operations (USA)">
     <rom name="WinBack - Covert Operations (USA).zip" />

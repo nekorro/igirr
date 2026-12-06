@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>GBA USA - Japan - Europe 1G1R</name>
+    <name>GBA USA - World - Japan - Europe 1G1R</name>
     <description>GameBoy Advance; No-Intro 20260707-143610; Igir 5.8.1 selection</description>
   </header>
   <game name="007 - Everything or Nothing (USA, Europe) (En,Fr,De)">
@@ -316,8 +316,8 @@
   <game name="Battle Network - Rockman EXE (Japan)">
     <rom name="Battle Network - Rockman EXE (Japan).zip" />
   </game>
-  <game name="Battle Network - Rockman EXE 2 (Japan) (Rev 1)">
-    <rom name="Battle Network - Rockman EXE 2 (Japan) (Rev 1).zip" />
+  <game name="Battle Network - Rockman EXE 2 (World) (Ja) (Mega Man Battle Network Legacy Collection)">
+    <rom name="Battle Network - Rockman EXE 2 (World) (Ja) (Mega Man Battle Network Legacy Collection).zip" />
   </game>
   <game name="Battle Network - Rockman EXE 3 (Japan) (Rev 1)">
     <rom name="Battle Network - Rockman EXE 3 (Japan) (Rev 1).zip" />

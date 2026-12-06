@@ -1,9 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>INTV USA - Japan - Europe 1G1R</name>
+    <name>INTV USA - World - Japan - Europe 1G1R</name>
     <description>Mattel Intellivision; No-Intro 20260304-102057; Igir 5.8.1 selection</description>
   </header>
+  <game name="ABPA Backgammon (World)">
+    <rom name="ABPA Backgammon (World).zip" />
+  </game>
   <game name="Advanced Dungeons &amp; Dragons (USA, Europe)">
     <rom name="Advanced Dungeons &amp; Dragons (USA, Europe).zip" />
   </game>
@@ -18,6 +21,9 @@
   </game>
   <game name="Atlantis (USA, Europe)">
     <rom name="Atlantis (USA, Europe).zip" />
+  </game>
+  <game name="Auto Racing (World) (Car-Relative Steering)">
+    <rom name="Auto Racing (World) (Car-Relative Steering).zip" />
   </game>
   <game name="B-17 Bomber (USA, Europe)">
     <rom name="B-17 Bomber (USA, Europe).zip" />
@@ -39,6 +45,9 @@
   </game>
   <game name="Bomb Squad (USA, Europe)">
     <rom name="Bomb Squad (USA, Europe).zip" />
+  </game>
+  <game name="Boxing (World)">
+    <rom name="Boxing (World).zip" />
   </game>
   <game name="Bump 'n' Jump (USA, Europe)">
     <rom name="Bump 'n' Jump (USA, Europe).zip" />
@@ -115,11 +124,17 @@
   <game name="Fathom (USA, Europe)">
     <rom name="Fathom (USA, Europe).zip" />
   </game>
+  <game name="Frog Bog (World)">
+    <rom name="Frog Bog (World).zip" />
+  </game>
   <game name="Frogger (USA, Europe)">
     <rom name="Frogger (USA, Europe).zip" />
   </game>
   <game name="Happy Trails (USA, Europe)">
     <rom name="Happy Trails (USA, Europe).zip" />
+  </game>
+  <game name="Horse Racing (World)">
+    <rom name="Horse Racing (World).zip" />
   </game>
   <game name="Hover Force (USA)">
     <rom name="Hover Force (USA).zip" />
@@ -142,6 +157,12 @@
   <game name="Lady Bug (USA, Europe)">
     <rom name="Lady Bug (USA, Europe).zip" />
   </game>
+  <game name="Las Vegas Poker &amp; Blackjack (World)">
+    <rom name="Las Vegas Poker &amp; Blackjack (World).zip" />
+  </game>
+  <game name="Las Vegas Roulette (World)">
+    <rom name="Las Vegas Roulette (World).zip" />
+  </game>
   <game name="Learning Fun I - Math Master, Factor Fun (USA)">
     <rom name="Learning Fun I - Math Master, Factor Fun (USA).zip" />
   </game>
@@ -159,6 +180,9 @@
   </game>
   <game name="Magic Carousel (USA) (Intellivision Lives!)">
     <rom name="Magic Carousel (USA) (Intellivision Lives!).zip" />
+  </game>
+  <game name="Major League Baseball (World)">
+    <rom name="Major League Baseball (World).zip" />
   </game>
   <game name="Masters of the Universe - The Power of He-Man (USA, Europe)">
     <rom name="Masters of the Universe - The Power of He-Man (USA, Europe).zip" />
@@ -187,11 +211,29 @@
   <game name="Mr. BASIC Meets Bits 'N Bytes (USA, Europe)">
     <rom name="Mr. BASIC Meets Bits 'N Bytes (USA, Europe).zip" />
   </game>
+  <game name="NASL Soccer (World)">
+    <rom name="NASL Soccer (World).zip" />
+  </game>
   <game name="NBA Basketball (USA, Europe)">
     <rom name="NBA Basketball (USA, Europe).zip" />
   </game>
+  <game name="NFL Football (World)">
+    <rom name="NFL Football (World).zip" />
+  </game>
+  <game name="NHL Hockey (World)">
+    <rom name="NHL Hockey (World).zip" />
+  </game>
+  <game name="Night Stalker (World)">
+    <rom name="Night Stalker (World).zip" />
+  </game>
   <game name="Nova Blast (USA, Europe)">
     <rom name="Nova Blast (USA, Europe).zip" />
+  </game>
+  <game name="PBA Bowling (World)">
+    <rom name="PBA Bowling (World).zip" />
+  </game>
+  <game name="PGA Golf (World)">
+    <rom name="PGA Golf (World).zip" />
   </game>
   <game name="Pac-Man (USA) (Atarisoft)">
     <rom name="Pac-Man (USA) (Atarisoft).zip" />
@@ -220,11 +262,17 @@
   <game name="Royal Dealer (USA, Europe)">
     <rom name="Royal Dealer (USA, Europe).zip" />
   </game>
+  <game name="SNAFU (World)">
+    <rom name="SNAFU (World).zip" />
+  </game>
   <game name="Safecracker (USA, Europe)">
     <rom name="Safecracker (USA, Europe).zip" />
   </game>
   <game name="Scooby Doo's Maze Chase (USA, Europe)">
     <rom name="Scooby Doo's Maze Chase (USA, Europe).zip" />
+  </game>
+  <game name="Sea Battle (World)">
+    <rom name="Sea Battle (World).zip" />
   </game>
   <game name="Sewer Sam (USA)">
     <rom name="Sewer Sam (USA).zip" />
@@ -241,6 +289,12 @@
   <game name="Slap Shot - Super Pro Hockey (USA)">
     <rom name="Slap Shot - Super Pro Hockey (USA).zip" />
   </game>
+  <game name="Space Armada (World)">
+    <rom name="Space Armada (World).zip" />
+  </game>
+  <game name="Space Battle (World) (v1.1)">
+    <rom name="Space Battle (World) (v1.1).zip" />
+  </game>
   <game name="Space Hawk (USA, Europe)">
     <rom name="Space Hawk (USA, Europe).zip" />
   </game>
@@ -255,6 +309,9 @@
   </game>
   <game name="Stampede (USA, Europe)">
     <rom name="Stampede (USA, Europe).zip" />
+  </game>
+  <game name="Star Strike (World)">
+    <rom name="Star Strike (World).zip" />
   </game>
   <game name="Star Wars - The Empire Strikes Back (USA, Europe)">
     <rom name="Star Wars - The Empire Strikes Back (USA, Europe).zip" />
@@ -283,6 +340,9 @@
   <game name="TRON Solar Sailer (USA, Europe)">
     <rom name="TRON Solar Sailer (USA, Europe).zip" />
   </game>
+  <game name="Tennis (World)">
+    <rom name="Tennis (World).zip" />
+  </game>
   <game name="Thin Ice (USA)">
     <rom name="Thin Ice (USA).zip" />
   </game>
@@ -306,6 +366,9 @@
   </game>
   <game name="Tutankham (USA, Europe)">
     <rom name="Tutankham (USA, Europe).zip" />
+  </game>
+  <game name="US Ski Team Skiing (World)">
+    <rom name="US Ski Team Skiing (World).zip" />
   </game>
   <game name="USCF Chess (USA, Europe)">
     <rom name="USCF Chess (USA, Europe).zip" />

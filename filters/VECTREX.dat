@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>VECTREX USA - Japan - Europe 1G1R</name>
+    <name>VECTREX USA - World - Japan - Europe 1G1R</name>
     <description>GCE Vectrex; No-Intro 20260525-000205; Igir 5.8.1 selection</description>
   </header>
   <game name="3D Crazy Coaster (USA)">
@@ -16,11 +16,29 @@
   <game name="AnimAction - Advanced Animation (USA)">
     <rom name="AnimAction - Advanced Animation (USA).zip" />
   </game>
+  <game name="Armor Attack (World)">
+    <rom name="Armor Attack (World).zip" />
+  </game>
   <game name="Art Master (USA)">
     <rom name="Art Master (USA).zip" />
   </game>
   <game name="Berzerk (USA)">
     <rom name="Berzerk (USA).zip" />
+  </game>
+  <game name="Blitz! - Action Football (World)">
+    <rom name="Blitz! - Action Football (World).zip" />
+  </game>
+  <game name="Clean Sweep (World)">
+    <rom name="Clean Sweep (World).zip" />
+  </game>
+  <game name="Cosmic Chasm (World)">
+    <rom name="Cosmic Chasm (World).zip" />
+  </game>
+  <game name="Heads-Up - Action Soccer (World)">
+    <rom name="Heads-Up - Action Soccer (World).zip" />
+  </game>
+  <game name="HyperChase - Auto Race (World)">
+    <rom name="HyperChase - Auto Race (World).zip" />
   </game>
   <game name="Melody Master - Music Composition and Entertainment (USA)">
     <rom name="Melody Master - Music Composition and Entertainment (USA).zip" />
@@ -34,11 +52,23 @@
   <game name="Pole Position (USA)">
     <rom name="Pole Position (USA).zip" />
   </game>
+  <game name="Rip Off (World)">
+    <rom name="Rip Off (World).zip" />
+  </game>
+  <game name="Solar Quest (World)">
+    <rom name="Solar Quest (World).zip" />
+  </game>
+  <game name="Space Wars (World)">
+    <rom name="Space Wars (World).zip" />
+  </game>
   <game name="Star Castle (USA)">
     <rom name="Star Castle (USA).zip" />
   </game>
   <game name="Star Trek - The Motion Picture (USA)">
     <rom name="Star Trek - The Motion Picture (USA).zip" />
+  </game>
+  <game name="StarHawk (World)">
+    <rom name="StarHawk (World).zip" />
   </game>
   <game name="WebWarp (Europe)">
     <rom name="WebWarp (Europe).zip" />

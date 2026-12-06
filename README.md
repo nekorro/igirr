@@ -29,5 +29,5 @@ If a collection asks you to sign in, go to **Settings → Archive.org credential
 
 ## Use a DAT filter
 
-- **Use a ready-made filter.** Open a system, choose **Filter**, and pick its `.dat` from `Scripts/igirr/filters/` (for example, `NES.dat`). These filters aim for one version per game, preferring USA, then Japan, then Europe.
+- **Use a ready-made filter.** Open a system, choose **Filter**, and pick its `.dat` from `Scripts/igirr/filters/` (for example, `NES.dat`). These filters aim for one version per game, preferring USA, then World, Japan, and Europe.
 - **Make your own.** Use a tool like [Igir](https://igir.io/) on your computer to prepare a DAT with the versions you want. Copy the file to your MiSTer and open it with **Filter** the same way. You don't need Igir on the MiSTer.

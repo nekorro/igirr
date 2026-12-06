@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>SNES USA - Japan - Europe 1G1R</name>
+    <name>SNES USA - World - Japan - Europe 1G1R</name>
     <description>Super Nintendo; No-Intro 20260614-014159; Igir 5.8.1 selection</description>
   </header>
   <game name="'96 Zenkoku Koukou Soccer Senshuken (Japan)">
@@ -1420,8 +1420,8 @@
   <game name="Goof Troop (USA)">
     <rom name="Goof Troop (USA).zip" />
   </game>
-  <game name="Gourmet Sentai Barayarou (Japan)">
-    <rom name="Gourmet Sentai Barayarou (Japan).zip" />
+  <game name="Gourmet Warriors (World) (QUByte Classics)">
+    <rom name="Gourmet Warriors (World) (QUByte Classics).zip" />
   </game>
   <game name="Gradius III (USA)">
     <rom name="Gradius III (USA).zip" />
@@ -1666,8 +1666,8 @@
   <game name="Human Grand Prix IV - F1 Dream Battle (Japan) (En)">
     <rom name="Human Grand Prix IV - F1 Dream Battle (Japan) (En).zip" />
   </game>
-  <game name="Humans, The (Europe)">
-    <rom name="Humans, The (Europe).zip" />
+  <game name="Humans, The (World) (QUByte Classics)">
+    <rom name="Humans, The (World) (QUByte Classics).zip" />
   </game>
   <game name="Hunt for Red October, The (USA)">
     <rom name="Hunt for Red October, The (USA).zip" />
@@ -3481,9 +3481,6 @@
   <game name="Seijuu Maden Beasts &amp; Blades (Japan)">
     <rom name="Seijuu Maden Beasts &amp; Blades (Japan).zip" />
   </game>
-  <game name="Seiken Densetsu 3 (Japan)">
-    <rom name="Seiken Densetsu 3 (Japan).zip" />
-  </game>
   <game name="Sengoku Denshou (Japan)">
     <rom name="Sengoku Denshou (Japan).zip" />
   </game>
@@ -4695,6 +4692,9 @@
   </game>
   <game name="Treasure Hunter G (Japan)">
     <rom name="Treasure Hunter G (Japan).zip" />
+  </game>
+  <game name="Trials of Mana (World) (Fr) (Rev 1) (Collection of Mana)">
+    <rom name="Trials of Mana (World) (Fr) (Rev 1) (Collection of Mana).zip" />
   </game>
   <game name="Trinea (Japan)">
     <rom name="Trinea (Japan).zip" />

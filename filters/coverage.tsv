@@ -1,35 +1,35 @@
 ID	Status	Source	Matches	Reason
-NES	verified	No-Intro 20260704-141639	1375	-
+NES	verified	No-Intro 20260704-141639	1384	-
 SNES	verified	No-Intro 20260614-014159	1720	-
-N64	verified	No-Intro 20260609-194259	391	-
-GB	verified	No-Intro 20260707-013717	1042	-
-GBC	verified	No-Intro 20260707-012821	901	-
+N64	verified	No-Intro 20260609-194259	393	-
+GB	verified	No-Intro 20260707-013717	1061	-
+GBC	verified	No-Intro 20260707-012821	904	-
 GBA	verified	No-Intro 20260707-143610	1518	-
 POKEMINI	verified	No-Intro 20260529-125415	16	-
-A2600	verified	No-Intro 20260628-045447	527	-
+A2600	verified	No-Intro 20260628-045447	528	-
 A5200	verified	No-Intro 20260412-121350	76	-
 A7800	omitted	No-Intro 20260601-051249	0	Igir did not produce an eligible selection
 LYNX	omitted	No-Intro 20260625-122811	0	Igir did not produce an eligible selection
 TG16	verified	No-Intro 20260124-120557	298	-
 TG16CD	omitted	-	0	No verified Parent/Clone mapping for this Archive.org collection and file format
 SGX	omitted	No-Intro 20250913-112105	0	Source DAT has no explicit parent/clone links
-SMS	verified	No-Intro 20260706-223420	278	-
-GG	verified	No-Intro 20260706-223743	325	-
+SMS	verified	No-Intro 20260706-223420	293	-
+GG	verified	No-Intro 20260706-223743	353	-
 SG1000	verified	No-Intro 20231205-110448	74	-
-MD	verified	No-Intro 20260629-112427	838	-
-S32X	verified	No-Intro 20260317-140429	31	-
+MD	verified	No-Intro 20260629-112427	879	-
+S32X	verified	No-Intro 20260317-140429	34	-
 MCD	omitted	-	0	No verified Parent/Clone mapping for this Archive.org collection and file format
 SS	omitted	-	0	No verified Parent/Clone mapping for this Archive.org collection and file format
 NGP	verified	No-Intro 20250904-215533	9	-
-NGPC	verified	No-Intro 20260626-085623	55	-
+NGPC	verified	No-Intro 20260626-085623	71	-
 PSXUS	omitted	-	0	No verified Parent/Clone mapping for this Archive.org collection and file format
 PSXEU	omitted	-	0	No verified Parent/Clone mapping for this Archive.org collection and file format
 PSXJP	omitted	-	0	No verified Parent/Clone mapping for this Archive.org collection and file format
 PSXJP2	omitted	-	0	No verified Parent/Clone mapping for this Archive.org collection and file format
 PSXMISC	omitted	-	0	No verified Parent/Clone mapping for this Archive.org collection and file format
-INTV	verified	No-Intro 20260304-102057	111	-
+INTV	verified	No-Intro 20260304-102057	132	-
 COLECO	verified	No-Intro 20260614-120140	141	-
-VECTREX	verified	No-Intro 20260525-000205	13	-
+VECTREX	verified	No-Intro 20260525-000205	23	-
 ODYSSEY2	verified	No-Intro 20260615-160512	54	-
 CHANNELF	verified	No-Intro 20120223-000000	25	-
 WS	verified	No-Intro 20260525-011654	111	-
@@ -38,7 +38,7 @@ PV1000	omitted	No-Intro 20200109-103603	0	Source DAT has no explicit parent/clon
 ASTROCADE	omitted	No-Intro 20220411-220423	0	Source DAT has no explicit parent/clone links
 ARCADIA	omitted	No-Intro 20240811-205103	0	Source DAT has no explicit parent/clone links
 ADVISION	omitted	No-Intro 20260701-060337	0	Source DAT has no explicit parent/clone links
-GAMATE	omitted	No-Intro 20230627-112619	0	Igir did not produce an eligible selection
+GAMATE	verified	No-Intro 20230627-112619	59	-
 MEGADUCK	omitted	No-Intro 20240623-225207	0	Source DAT has no explicit parent/clone links
 SCV	verified	No-Intro 20250612-221105	28	-
 C64	omitted	No-Intro 20260410-230500	0	Source DAT has no explicit parent/clone links

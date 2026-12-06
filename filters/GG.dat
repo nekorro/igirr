@@ -1,14 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>GG USA - Japan - Europe 1G1R</name>
+    <name>GG USA - World - Japan - Europe 1G1R</name>
     <description>SEGA Game Gear; No-Intro 20260706-223743; Igir 5.8.1 selection</description>
   </header>
   <game name="Aa Harimanada (Japan)">
     <rom name="Aa Harimanada (Japan).zip" />
   </game>
+  <game name="Addams Family, The (World)">
+    <rom name="Addams Family, The (World).zip" />
+  </game>
   <game name="Adventures of Batman &amp; Robin, The (USA, Europe, Brazil) (En)">
     <rom name="Adventures of Batman &amp; Robin, The (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Aerial Assault (World) (Rev 1)">
+    <rom name="Aerial Assault (World) (Rev 1).zip" />
   </game>
   <game name="Aladdin (USA, Europe, Brazil) (En)">
     <rom name="Aladdin (USA, Europe, Brazil) (En).zip" />
@@ -51,6 +57,12 @@
   </game>
   <game name="Baku Baku (USA)">
     <rom name="Baku Baku (USA).zip" />
+  </game>
+  <game name="Batman Forever (World)">
+    <rom name="Batman Forever (World).zip" />
+  </game>
+  <game name="Batman Returns (World)">
+    <rom name="Batman Returns (World).zip" />
   </game>
   <game name="Batter Up (USA)">
     <rom name="Batter Up (USA).zip" />
@@ -129,6 +141,9 @@
   </game>
   <game name="Choplifter III (USA)">
     <rom name="Choplifter III (USA).zip" />
+  </game>
+  <game name="Chuck Rock (World)">
+    <rom name="Chuck Rock (World).zip" />
   </game>
   <game name="Chuck Rock II - Son of Chuck (USA)">
     <rom name="Chuck Rock II - Son of Chuck (USA).zip" />
@@ -274,11 +289,8 @@
   <game name="GG Portrait - Yuuki Akira (Japan)">
     <rom name="GG Portrait - Yuuki Akira (Japan).zip" />
   </game>
-  <game name="GG Shinobi, The (Japan) (En)">
-    <rom name="GG Shinobi, The (Japan).zip" />
-  </game>
-  <game name="GP Rider (Japan) (En)">
-    <rom name="GP Rider (Japan).zip" />
+  <game name="GP Rider (World)">
+    <rom name="GP Rider (World).zip" />
   </game>
   <game name="Galaga '91 (Japan) (En)">
     <rom name="Galaga '91 (Japan).zip" />
@@ -342,6 +354,9 @@
   </game>
   <game name="Hyper Pro Yakyuu '92 (Japan)">
     <rom name="Hyper Pro Yakyuu '92 (Japan).zip" />
+  </game>
+  <game name="Incredible Crash Dummies, The (World)">
+    <rom name="Incredible Crash Dummies, The (World).zip" />
   </game>
   <game name="Incredible Hulk, The (USA, Europe)">
     <rom name="Incredible Hulk, The (USA, Europe).zip" />
@@ -432,6 +447,9 @@
   </game>
   <game name="Legend of Illusion Starring Mickey Mouse (USA, Europe)">
     <rom name="Legend of Illusion Starring Mickey Mouse (USA, Europe).zip" />
+  </game>
+  <game name="Lemmings (World)">
+    <rom name="Lemmings (World).zip" />
   </game>
   <game name="Lion King, The (Japan)">
     <rom name="Lion King, The (Japan).zip" />
@@ -526,6 +544,9 @@
   <game name="Mortal Kombat 3 (Europe)">
     <rom name="Mortal Kombat 3 (Europe).zip" />
   </game>
+  <game name="Mortal Kombat II (World)">
+    <rom name="Mortal Kombat II (World).zip" />
+  </game>
   <game name="Ms. Pac-Man (USA)">
     <rom name="Ms. Pac-Man (USA).zip" />
   </game>
@@ -535,8 +556,14 @@
   <game name="NBA Jam (USA, Europe)">
     <rom name="NBA Jam (USA, Europe).zip" />
   </game>
+  <game name="NBA Jam - Tournament Edition (World)">
+    <rom name="NBA Jam - Tournament Edition (World).zip" />
+  </game>
   <game name="NFL '95 (USA)">
     <rom name="NFL '95 (USA).zip" />
+  </game>
+  <game name="NFL Quarterback Club (World)">
+    <rom name="NFL Quarterback Club (World).zip" />
   </game>
   <game name="NFL Quarterback Club 96 (USA)">
     <rom name="NFL Quarterback Club 96 (USA).zip" />
@@ -709,8 +736,14 @@
   <game name="Rise of the Robots (USA, Europe)">
     <rom name="Rise of the Robots (USA, Europe).zip" />
   </game>
+  <game name="Ristar (World)">
+    <rom name="Ristar (World).zip" />
+  </game>
   <game name="Road Rash (USA)">
     <rom name="Road Rash (USA).zip" />
+  </game>
+  <game name="RoboCop 3 (World)">
+    <rom name="RoboCop 3 (World).zip" />
   </game>
   <game name="Royal Stone - Hirakareshi Toki no Tobira (Japan)">
     <rom name="Royal Stone - Hirakareshi Toki no Tobira (Japan).zip" />
@@ -745,11 +778,20 @@
   <game name="Shining Force Gaiden - Final Conflict (Japan)">
     <rom name="Shining Force Gaiden - Final Conflict (Japan).zip" />
   </game>
+  <game name="Shinobi (World) (Rev A)">
+    <rom name="Shinobi (World) (Rev A).zip" />
+  </game>
+  <game name="Shinobi II - The Silent Fury (World)">
+    <rom name="Shinobi II - The Silent Fury (World).zip" />
+  </game>
   <game name="Side Pocket (USA)">
     <rom name="Side Pocket (USA).zip" />
   </game>
   <game name="Simpsons, The - Bart vs. the Space Mutants (USA, Europe)">
     <rom name="Simpsons, The - Bart vs. the Space Mutants (USA, Europe).zip" />
+  </game>
+  <game name="Simpsons, The - Bart vs. the World (World)">
+    <rom name="Simpsons, The - Bart vs. the World (World).zip" />
   </game>
   <game name="Simpsons, The - Bartman Meets Radioactive Man (USA)">
     <rom name="Simpsons, The - Bartman Meets Radioactive Man (USA).zip" />
@@ -766,11 +808,20 @@
   <game name="Solitaire Poker (USA, Europe)">
     <rom name="Solitaire Poker (USA, Europe).zip" />
   </game>
+  <game name="Sonic Blast (World)">
+    <rom name="Sonic Blast (World).zip" />
+  </game>
   <game name="Sonic Chaos (USA, Europe, Brazil) (En)">
     <rom name="Sonic Chaos (USA, Europe, Brazil) (En).zip" />
   </game>
   <game name="Sonic Drift (Japan) (En)">
     <rom name="Sonic Drift (Japan) (En).zip" />
+  </game>
+  <game name="Sonic Drift 2 (World)">
+    <rom name="Sonic Drift 2 (World).zip" />
+  </game>
+  <game name="Sonic Labyrinth (World)">
+    <rom name="Sonic Labyrinth (World).zip" />
   </game>
   <game name="Sonic Spinball (USA, Europe, Brazil) (En)">
     <rom name="Sonic Spinball (USA, Europe, Brazil) (En).zip" />
@@ -781,8 +832,14 @@
   <game name="Sonic The Hedgehog - Triple Trouble (USA, Europe, Brazil) (En)">
     <rom name="Sonic The Hedgehog - Triple Trouble (USA, Europe, Brazil) (En).zip" />
   </game>
+  <game name="Sonic The Hedgehog 2 (World)">
+    <rom name="Sonic The Hedgehog 2 (World).zip" />
+  </game>
   <game name="Soukoban (Japan) (En)">
     <rom name="Soukoban (Japan).zip" />
+  </game>
+  <game name="Space Harrier (World)">
+    <rom name="Space Harrier (World).zip" />
   </game>
   <game name="Spider-Man (USA, Europe)">
     <rom name="Spider-Man (USA, Europe).zip" />
@@ -811,6 +868,15 @@
   <game name="Star Wars (USA, Europe)">
     <rom name="Star Wars (USA, Europe).zip" />
   </game>
+  <game name="Stargate (World)">
+    <rom name="Stargate (World).zip" />
+  </game>
+  <game name="Streets of Rage (World)">
+    <rom name="Streets of Rage (World).zip" />
+  </game>
+  <game name="Streets of Rage 2 (World)">
+    <rom name="Streets of Rage 2 (World).zip" />
+  </game>
   <game name="Striker (Europe) (En,Fr,De,Es,It)">
     <rom name="Striker (Europe) (En,Fr,De,Es,It).zip" />
   </game>
@@ -835,6 +901,9 @@
   <game name="Super Off Road (USA, Europe)">
     <rom name="Super Off Road (USA, Europe).zip" />
   </game>
+  <game name="Super Smash T.V. (World)">
+    <rom name="Super Smash T.V. (World).zip" />
+  </game>
   <game name="Super Space Invaders (USA, Europe)">
     <rom name="Super Space Invaders (USA, Europe).zip" />
   </game>
@@ -852,6 +921,9 @@
   </game>
   <game name="T2 - The Arcade Game (USA, Europe)">
     <rom name="T2 - The Arcade Game (USA, Europe).zip" />
+  </game>
+  <game name="Tails Adventure (World) (En,Ja)">
+    <rom name="Tails Adventure (World) (En,Ja).zip" />
   </game>
   <game name="Taisen Mahjong HaoPai (Japan)">
     <rom name="Taisen Mahjong HaoPai (Japan).zip" />
@@ -883,8 +955,14 @@
   <game name="Taz-Mania (USA, Europe, Brazil) (En)">
     <rom name="Taz-Mania (USA, Europe, Brazil) (En).zip" />
   </game>
+  <game name="Tempo Jr. (World)">
+    <rom name="Tempo Jr. (World).zip" />
+  </game>
   <game name="Tengen World Cup Soccer (USA, Europe)">
     <rom name="Tengen World Cup Soccer (USA, Europe).zip" />
+  </game>
+  <game name="Terminator 2 - Judgment Day (World)">
+    <rom name="Terminator 2 - Judgment Day (World).zip" />
   </game>
   <game name="Terminator, The (USA, Europe)">
     <rom name="Terminator, The (USA, Europe).zip" />
@@ -900,6 +978,9 @@
   </game>
   <game name="Torarete Tamaruka (Japan)">
     <rom name="Torarete Tamaruka (Japan).zip" />
+  </game>
+  <game name="True Lies (World)">
+    <rom name="True Lies (World).zip" />
   </game>
   <game name="Ultimate Soccer (Japan, Europe, Brazil) (En,Fr,De,Es,It)">
     <rom name="Ultimate Soccer (Japan, Europe, Brazil) (En,Fr,De,Es,It).zip" />
@@ -927,6 +1008,9 @@
   </game>
   <game name="Wheel of Fortune (USA)">
     <rom name="Wheel of Fortune (USA).zip" />
+  </game>
+  <game name="Wimbledon (World)">
+    <rom name="Wimbledon (World).zip" />
   </game>
   <game name="Winter Olympics (USA, Europe) (En,Fr,De,Es,It,Pt,Sv,No)">
     <rom name="Winter Olympics (USA, Europe) (En,Fr,De,Es,It,Pt,Sv,No).zip" />

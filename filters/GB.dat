@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>GB USA - Japan - Europe 1G1R</name>
+    <name>GB USA - World - Japan - Europe 1G1R</name>
     <description>Nintendo GameBoy; No-Intro 20260707-013717; Igir 5.8.1 selection</description>
   </header>
   <game name="3 Choume no Tama - Tama and Friends - 3 Choume Obake Panic!! (Japan)">
@@ -60,6 +60,9 @@
   </game>
   <game name="All-Star Baseball 99 (USA)">
     <rom name="All-Star Baseball 99 (USA).zip" />
+  </game>
+  <game name="Alleyway (World)">
+    <rom name="Alleyway (World).zip" />
   </game>
   <game name="Altered Space - A 3-D Alien Adventure (USA)">
     <rom name="Altered Space - A 3-D Alien Adventure (USA).zip" />
@@ -175,6 +178,9 @@
   <game name="Bart Simpson's Escape from Camp Deadly (USA, Europe)">
     <rom name="Bart Simpson's Escape from Camp Deadly (USA, Europe).zip" />
   </game>
+  <game name="Baseball (World)">
+    <rom name="Baseball (World).zip" />
+  </game>
   <game name="Bases Loaded (USA)">
     <rom name="Bases Loaded (USA).zip" />
   </game>
@@ -186,6 +192,9 @@
   </game>
   <game name="Batman - The Animated Series (USA, Europe)">
     <rom name="Batman - The Animated Series (USA, Europe).zip" />
+  </game>
+  <game name="Batman - The Video Game (World)">
+    <rom name="Batman - The Video Game (World).zip" />
   </game>
   <game name="Batman Forever (USA, Europe)">
     <rom name="Batman Forever (USA, Europe).zip" />
@@ -360,6 +369,9 @@
   </game>
   <game name="Burai Fighter Deluxe (USA, Europe)">
     <rom name="Burai Fighter Deluxe (USA, Europe).zip" />
+  </game>
+  <game name="BurgerTime Deluxe (World)">
+    <rom name="BurgerTime Deluxe (World).zip" />
   </game>
   <game name="Burning Paper (Japan) (En)">
     <rom name="Burning Paper (Japan).zip" />
@@ -679,6 +691,9 @@
   <game name="Dr. Franken II (USA, Europe) (En,Fr,De,Es,It,Nl,Sv)">
     <rom name="Dr. Franken II (USA, Europe) (En,Fr,De,Es,It,Nl,Sv).zip" />
   </game>
+  <game name="Dr. Mario (World) (Rev 1)">
+    <rom name="Dr. Mario (World) (Rev 1).zip" />
+  </game>
   <game name="Dragon Ball Z - Gokuu Gekitouden (Japan) (SGB Enhanced)">
     <rom name="Dragon Ball Z - Gokuu Gekitouden (Japan) (SGB Enhanced).zip" />
   </game>
@@ -723,6 +738,9 @@
   </game>
   <game name="Extra Bases (USA)">
     <rom name="Extra Bases (USA).zip" />
+  </game>
+  <game name="F-1 Race (World) (Rev 1)">
+    <rom name="F-1 Race (World) (Rev 1).zip" />
   </game>
   <game name="F-15 Strike Eagle (USA, Europe)">
     <rom name="F-15 Strike Eagle (USA, Europe).zip" />
@@ -862,6 +880,9 @@
   <game name="Game &amp; Watch Gallery (USA) (Rev 1) (SGB Enhanced)">
     <rom name="Game &amp; Watch Gallery (USA) (Rev 1) (SGB Enhanced).zip" />
   </game>
+  <game name="Game Boy Aging Cartridge (World) (En,Ja) (v1.1)">
+    <rom name="Game Boy Aging Cartridge (World) (En,Ja) (v1.1).zip" />
+  </game>
   <game name="Game Boy Camera (USA, Europe) (SGB Enhanced)">
     <rom name="Game Boy Camera (USA, Europe) (SGB Enhanced).zip" />
   </game>
@@ -957,6 +978,9 @@
   </game>
   <game name="Godzilla (USA, Europe)">
     <rom name="Godzilla (USA, Europe).zip" />
+  </game>
+  <game name="Golf (World)">
+    <rom name="Golf (World).zip" />
   </game>
   <game name="Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Joushiki no Sho (Japan) (IE Institute)">
     <rom name="Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Joushiki no Sho (Japan) (IE Institute).zip" />
@@ -1060,6 +1084,9 @@
   <game name="Great Greed (USA)">
     <rom name="Great Greed (USA).zip" />
   </game>
+  <game name="Gremlins 2 - The New Batch (World)">
+    <rom name="Gremlins 2 - The New Batch (World).zip" />
+  </game>
   <game name="HAL Wrestling (USA)">
     <rom name="HAL Wrestling (USA).zip" />
   </game>
@@ -1149,6 +1176,9 @@
   </game>
   <game name="Hyper Black Bass '95 (Japan) (En,Ja)">
     <rom name="Hyper Black Bass '95 (Japan) (En,Ja).zip" />
+  </game>
+  <game name="Hyper Lode Runner (World) (Rev 1)">
+    <rom name="Hyper Lode Runner (World) (Rev 1).zip" />
   </game>
   <game name="Ikari no Yousai 2 (Japan)">
     <rom name="Ikari no Yousai 2 (Japan).zip" />
@@ -1483,6 +1513,9 @@
   <game name="Little Mermaid, The (USA)">
     <rom name="Little Mermaid, The (USA).zip" />
   </game>
+  <game name="Lock n' Chase (World)">
+    <rom name="Lock n' Chase (World).zip" />
+  </game>
   <game name="Lolo no Daibouken (Japan)">
     <rom name="Lolo no Daibouken (Japan).zip" />
   </game>
@@ -1491,6 +1524,9 @@
   </game>
   <game name="Looney Tunes 2 - Tasmanian Devil in Island Chase (USA, Europe)">
     <rom name="Looney Tunes 2 - Tasmanian Devil in Island Chase (USA, Europe).zip" />
+  </game>
+  <game name="Loopz (World)">
+    <rom name="Loopz (World).zip" />
   </game>
   <game name="Lost World, The - Jurassic Park (USA, Europe) (SGB Enhanced)">
     <rom name="Lost World, The - Jurassic Park (USA, Europe) (SGB Enhanced).zip" />
@@ -1617,6 +1653,9 @@
   </game>
   <game name="Metal Masters (USA)">
     <rom name="Metal Masters (USA).zip" />
+  </game>
+  <game name="Metroid II - Return of Samus (World)">
+    <rom name="Metroid II - Return of Samus (World).zip" />
   </game>
   <game name="Mickey Mouse - Magic Wands! (USA, Europe) (SGB Enhanced)">
     <rom name="Mickey Mouse - Magic Wands! (USA, Europe) (SGB Enhanced).zip" />
@@ -2251,6 +2290,9 @@
   <game name="Q-bert for Game Boy (USA, Europe)">
     <rom name="Q-bert for Game Boy (USA, Europe).zip" />
   </game>
+  <game name="QIX (World)">
+    <rom name="QIX (World).zip" />
+  </game>
   <game name="Quarth (USA, Europe)">
     <rom name="Quarth (USA, Europe).zip" />
   </game>
@@ -2467,6 +2509,9 @@
   <game name="Shuyaku Sentai Irem Fighter (Japan)">
     <rom name="Shuyaku Sentai Irem Fighter (Japan).zip" />
   </game>
+  <game name="Side Pocket (World)">
+    <rom name="Side Pocket (World).zip" />
+  </game>
   <game name="Simpsons, The - Bart &amp; the Beanstalk (USA, Europe)">
     <rom name="Simpsons, The - Bart &amp; the Beanstalk (USA, Europe).zip" />
   </game>
@@ -2511,6 +2556,9 @@
   </game>
   <game name="Soccer Mania (USA)">
     <rom name="Soccer Mania (USA).zip" />
+  </game>
+  <game name="SolarStriker (World)">
+    <rom name="SolarStriker (World).zip" />
   </game>
   <game name="Soldam (Japan)">
     <rom name="Soldam (Japan).zip" />
@@ -2653,6 +2701,9 @@
   <game name="Super James Pond (Europe)">
     <rom name="Super James Pond (Europe).zip" />
   </game>
+  <game name="Super Mario Land (World) (Rev 1)">
+    <rom name="Super Mario Land (World) (Rev 1).zip" />
+  </game>
   <game name="Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2)">
     <rom name="Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2).zip" />
   </game>
@@ -2761,14 +2812,17 @@
   <game name="Tenchi o Kurau (Japan)">
     <rom name="Tenchi o Kurau (Japan).zip" />
   </game>
+  <game name="Tennis (World)">
+    <rom name="Tennis (World).zip" />
+  </game>
   <game name="Terminator 2 - Judgment Day (USA, Europe)">
     <rom name="Terminator 2 - Judgment Day (USA, Europe).zip" />
   </game>
   <game name="Tesserae (USA)">
     <rom name="Tesserae (USA).zip" />
   </game>
-  <game name="Tetris (Japan) (En)">
-    <rom name="Tetris (Japan) (En).zip" />
+  <game name="Tetris (World) (Rev 1)">
+    <rom name="Tetris (World) (Rev 1).zip" />
   </game>
   <game name="Tetris 2 (USA, Europe) (Rev 1) (SGB Enhanced)">
     <rom name="Tetris 2 (USA, Europe) (Rev 1) (SGB Enhanced).zip" />
@@ -2985,6 +3039,9 @@
   </game>
   <game name="Wario Blast Featuring Bomberman! (USA, Europe) (SGB Enhanced)">
     <rom name="Wario Blast Featuring Bomberman! (USA, Europe) (SGB Enhanced).zip" />
+  </game>
+  <game name="Wario Land - Super Mario Land 3 (World)">
+    <rom name="Wario Land - Super Mario Land 3 (World).zip" />
   </game>
   <game name="Wario Land II (USA, Europe) (SGB Enhanced)">
     <rom name="Wario Land II (USA, Europe) (SGB Enhanced).zip" />

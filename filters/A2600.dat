@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>A2600 USA - Japan - Europe 1G1R</name>
+    <name>A2600 USA - World - Japan - Europe 1G1R</name>
     <description>Atari 2600; No-Intro 20260628-045447; Igir 5.8.1 selection</description>
   </header>
   <game name="3-D Tic-Tac-Toe (USA)">
@@ -1272,6 +1272,9 @@
   </game>
   <game name="Star Voyager (USA)">
     <rom name="Star Voyager (USA).zip" />
+  </game>
+  <game name="Star Voyager (World)">
+    <rom name="Star Voyager (World).zip" />
   </game>
   <game name="Star Wars - Jedi Arena (USA)">
     <rom name="Star Wars - Jedi Arena (USA).zip" />

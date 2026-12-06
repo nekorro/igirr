@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>NES USA - Japan - Europe 1G1R</name>
+    <name>NES USA - World - Japan - Europe 1G1R</name>
     <description>Nintendo Entertainment System; No-Intro 20260704-141639; Igir 5.8.1 selection</description>
   </header>
   <game name="'89 Dennou Kyuusei Uranai (Japan)">
@@ -133,8 +133,8 @@
   <game name="Akuma-kun - Makai no Wana (Japan)">
     <rom name="Akuma-kun - Makai no Wana (Japan).zip" />
   </game>
-  <game name="Akumajou Special - Boku Dracula-kun (Japan)">
-    <rom name="Akumajou Special - Boku Dracula-kun (Japan).zip" />
+  <game name="Akumajou Special - Boku Dracula-kun (World) (Ja) (Castlevania Anniversary Collection)">
+    <rom name="Akumajou Special - Boku Dracula-kun (World) (Ja) (Castlevania Anniversary Collection).zip" />
   </game>
   <game name="Al Unser Jr. Turbo Racing (USA)">
     <rom name="Al Unser Jr. Turbo Racing (USA).zip" />
@@ -679,6 +679,9 @@
   <game name="Cliffhanger (USA)">
     <rom name="Cliffhanger (USA).zip" />
   </game>
+  <game name="Clu Clu Land (World)">
+    <rom name="Clu Clu Land (World).zip" />
+  </game>
   <game name="Cobra Command (USA)">
     <rom name="Cobra Command (USA).zip" />
   </game>
@@ -859,8 +862,8 @@
   <game name="Die Hard (USA)">
     <rom name="Die Hard (USA).zip" />
   </game>
-  <game name="Dig Dug (Japan) (En)">
-    <rom name="Dig Dug (Japan).zip" />
+  <game name="Dig Dug (World) (Namcot Collection, Namco Museum Archives Vol 1)">
+    <rom name="Dig Dug (World) (Namcot Collection, Namco Museum Archives Vol 1).zip" />
   </game>
   <game name="Dig Dug II - Trouble in Paradise (USA)">
     <rom name="Dig Dug II - Trouble in Paradise (USA).zip" />
@@ -895,11 +898,14 @@
   <game name="Donkey Kong - Original Edition (USA, Europe) (3DS Virtual Console)">
     <rom name="Donkey Kong - Original Edition (USA, Europe) (3DS Virtual Console).zip" />
   </game>
+  <game name="Donkey Kong 3 (World)">
+    <rom name="Donkey Kong 3 (World).zip" />
+  </game>
   <game name="Donkey Kong Classics (USA, Europe)">
     <rom name="Donkey Kong Classics (USA, Europe).zip" />
   </game>
-  <game name="Donkey Kong Jr. (Japan) (En)">
-    <rom name="Donkey Kong Jr. (Japan).zip" />
+  <game name="Donkey Kong Jr. (World) (Rev 1)">
+    <rom name="Donkey Kong Jr. (World) (Rev 1).zip" />
   </game>
   <game name="Donkey Kong Jr. Math (USA, Europe)">
     <rom name="Donkey Kong Jr. Math (USA, Europe).zip" />
@@ -970,8 +976,8 @@
   <game name="Dragon Ball Z III - Ressen Jinzou Ningen (Japan)">
     <rom name="Dragon Ball Z III - Ressen Jinzou Ningen (Japan).zip" />
   </game>
-  <game name="Dragon Buster (Japan) (En)">
-    <rom name="Dragon Buster (Japan).zip" />
+  <game name="Dragon Buster (World) (Namcot Collection, Namco Museum Archives Vol 1)">
+    <rom name="Dragon Buster (World) (Namcot Collection, Namco Museum Archives Vol 1).zip" />
   </game>
   <game name="Dragon Buster II - Yami no Fuuin (USA, Europe) (Namco Museum Archives Vol 2)">
     <rom name="Dragon Buster II - Yami no Fuuin (USA, Europe) (Namco Museum Archives Vol 2).zip" />
@@ -1009,8 +1015,11 @@
   <game name="Dropzone (Europe)">
     <rom name="Dropzone (Europe).zip" />
   </game>
-  <game name="Druaga no Tou (Japan)">
-    <rom name="Druaga no Tou (Japan).zip" />
+  <game name="Druaga no Tou (World) (Namcot Collection, Namco Museum Archives Vol 1)">
+    <rom name="Druaga no Tou (World) (Namcot Collection, Namco Museum Archives Vol 1).zip" />
+  </game>
+  <game name="Duck Hunt (World)">
+    <rom name="Duck Hunt (World).zip" />
   </game>
   <game name="DuckTales (USA)">
     <rom name="DuckTales (USA).zip" />
@@ -1324,8 +1333,8 @@
   <game name="Galaga - Demons of Death (USA)">
     <rom name="Galaga - Demons of Death (USA).zip" />
   </game>
-  <game name="Galaxian (Japan) (En) (Rev 1)">
-    <rom name="Galaxian (Japan) (Rev 1).zip" />
+  <game name="Galaxian (World) (Namcot Collection, Namco Museum Archives Vol 1)">
+    <rom name="Galaxian (World) (Namcot Collection, Namco Museum Archives Vol 1).zip" />
   </game>
   <game name="Galaxy 5000 - Racing in the 51st Century (USA)">
     <rom name="Galaxy 5000 - Racing in the 51st Century (USA).zip" />
@@ -1522,6 +1531,9 @@
   <game name="Gyrodine (Japan) (En)">
     <rom name="Gyrodine (Japan).zip" />
   </game>
+  <game name="Gyromite (World)">
+    <rom name="Gyromite (World).zip" />
+  </game>
   <game name="Gyruss (USA)">
     <rom name="Gyruss (USA).zip" />
   </game>
@@ -1593,6 +1605,9 @@
   </game>
   <game name="Hissatsu Shigoto Nin (Japan)">
     <rom name="Hissatsu Shigoto Nin (Japan).zip" />
+  </game>
+  <game name="Hogan's Alley (World)">
+    <rom name="Hogan's Alley (World).zip" />
   </game>
   <game name="Hokkaidou Rensa Satsujin - Okhotsk ni Kiyu (Japan)">
     <rom name="Hokkaidou Rensa Satsujin - Okhotsk ni Kiyu (Japan).zip" />
@@ -2266,8 +2281,8 @@
   <game name="Maniac Mansion (USA)">
     <rom name="Maniac Mansion (USA).zip" />
   </game>
-  <game name="Mappy (Japan) (En)">
-    <rom name="Mappy (Japan).zip" />
+  <game name="Mappy (World) (Namcot Collection, Namco Museum Archives Vol 1)">
+    <rom name="Mappy (World) (Namcot Collection, Namco Museum Archives Vol 1).zip" />
   </game>
   <game name="Mappy Kids (Japan)">
     <rom name="Mappy Kids (Japan).zip" />
@@ -2278,8 +2293,8 @@
   <game name="Marble Madness (USA)">
     <rom name="Marble Madness (USA).zip" />
   </game>
-  <game name="Mario Bros. (Europe) (PAL-MC-0, Classic Series)">
-    <rom name="Mario Bros. (Europe) (PAL-MC-0, Classic Series).zip" />
+  <game name="Mario Bros. (World)">
+    <rom name="Mario Bros. (World).zip" />
   </game>
   <game name="Mario is Missing! (USA)">
     <rom name="Mario is Missing! (USA).zip" />
@@ -2707,8 +2722,8 @@
   <game name="P.O.W. - Prisoners of War (USA)">
     <rom name="P.O.W. - Prisoners of War (USA).zip" />
   </game>
-  <game name="Pac-Land (Japan)">
-    <rom name="Pac-Land (Japan).zip" />
+  <game name="Pac-Land (World) (Namcot Collection, Namco Museum Archives Vol 2)">
+    <rom name="Pac-Land (World) (Namcot Collection, Namco Museum Archives Vol 2).zip" />
   </game>
   <game name="Pac-Man (USA) (Namco)">
     <rom name="Pac-Man (USA) (Namco).zip" />
@@ -2833,8 +2848,8 @@
   <game name="Pooyan (Japan) (En)">
     <rom name="Pooyan (Japan).zip" />
   </game>
-  <game name="Popeye (Japan)">
-    <rom name="Popeye (Japan).zip" />
+  <game name="Popeye (World) (Rev 1)">
+    <rom name="Popeye (World) (Rev 1).zip" />
   </game>
   <game name="Popeye no Eigo Asobi (Japan)">
     <rom name="Popeye no Eigo Asobi (Japan).zip" />
@@ -3046,8 +3061,8 @@
   <game name="Rollergames (USA)">
     <rom name="Rollergames (USA).zip" />
   </game>
-  <game name="Rolling Thunder (Japan)">
-    <rom name="Rolling Thunder (Japan).zip" />
+  <game name="Rolling Thunder (World) (Namcot Collection, Namco Museum Archives Vol 2)">
+    <rom name="Rolling Thunder (World) (Namcot Collection, Namco Museum Archives Vol 2).zip" />
   </game>
   <game name="Romance of the Three Kingdoms (USA)">
     <rom name="Romance of the Three Kingdoms (USA).zip" />
@@ -3379,8 +3394,8 @@
   <game name="Spider-Man - Return of the Sinister Six (USA)">
     <rom name="Spider-Man - Return of the Sinister Six (USA).zip" />
   </game>
-  <game name="Splatterhouse - Wanpaku Graffiti (Japan)">
-    <rom name="Splatterhouse - Wanpaku Graffiti (Japan).zip" />
+  <game name="Splatterhouse - Wanpaku Graffiti (World) (Namcot Collection, Namco Museum Archives Vol 1)">
+    <rom name="Splatterhouse - Wanpaku Graffiti (World) (Namcot Collection, Namco Museum Archives Vol 1).zip" />
   </game>
   <game name="Spot - The Video Game (USA)">
     <rom name="Spot - The Video Game (USA).zip" />
@@ -3396,6 +3411,9 @@
   </game>
   <game name="Square no Tom Sawyer (Japan)">
     <rom name="Square no Tom Sawyer (Japan).zip" />
+  </game>
+  <game name="Stack-Up (World)">
+    <rom name="Stack-Up (World).zip" />
   </game>
   <game name="Stanley - The Search for Dr. Livingston (USA)">
     <rom name="Stanley - The Search for Dr. Livingston (USA).zip" />
@@ -3490,8 +3508,8 @@
   <game name="Super Jeopardy! (USA)">
     <rom name="Super Jeopardy! (USA).zip" />
   </game>
-  <game name="Super Mario Bros. (Europe)">
-    <rom name="Super Mario Bros. (Europe).zip" />
+  <game name="Super Mario Bros. (World)">
+    <rom name="Super Mario Bros. (World).zip" />
   </game>
   <game name="Super Mario Bros. 2 (USA) (Rev 1)">
     <rom name="Super Mario Bros. 2 (USA) (Rev 1).zip" />
@@ -3706,6 +3724,9 @@
   <game name="Thunderbirds (USA)">
     <rom name="Thunderbirds (USA).zip" />
   </game>
+  <game name="Thunderbolt Fighting Plane (World) (QUByte Classics)">
+    <rom name="Thunderbolt Fighting Plane (World) (QUByte Classics).zip" />
+  </game>
   <game name="Thundercade (USA)">
     <rom name="Thundercade (USA).zip" />
   </game>
@@ -3877,6 +3898,9 @@
   <game name="Untouchables, The (USA) (Rev 2)">
     <rom name="Untouchables, The (USA) (Rev 2).zip" />
   </game>
+  <game name="Urban Champion (World)">
+    <rom name="Urban Champion (World).zip" />
+  </game>
   <game name="Urusei Yatsura - Lum no Wedding Bell (Japan)">
     <rom name="Urusei Yatsura - Lum no Wedding Bell (Japan).zip" />
   </game>
@@ -4038,6 +4062,9 @@
   </game>
   <game name="Wrath of the Black Manta (USA) (Rev 1)">
     <rom name="Wrath of the Black Manta (USA) (Rev 1).zip" />
+  </game>
+  <game name="Wrecking Crew (World)">
+    <rom name="Wrecking Crew (World).zip" />
   </game>
   <game name="Wurm - Journey to the Center of the Earth! (USA)">
     <rom name="Wurm - Journey to the Center of the Earth! (USA).zip" />

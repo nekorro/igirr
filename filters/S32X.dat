@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>S32X USA - Japan - Europe 1G1R</name>
+    <name>S32X USA - World - Japan - Europe 1G1R</name>
     <description>SEGA 32X; No-Intro 20260317-140429; Igir 5.8.1 selection</description>
   </header>
   <game name="After Burner Complete (Japan, USA) (En)">
@@ -49,6 +49,12 @@
   <game name="Motocross Championship (USA)">
     <rom name="Motocross Championship (USA).zip" />
   </game>
+  <game name="NBA Jam - Tournament Edition (World)">
+    <rom name="NBA Jam - Tournament Edition (World).zip" />
+  </game>
+  <game name="NFL Quarterback Club (World)">
+    <rom name="NFL Quarterback Club (World).zip" />
+  </game>
   <game name="Pitfall - The Mayan Adventure (USA)">
     <rom name="Pitfall - The Mayan Adventure (USA).zip" />
   </game>
@@ -87,6 +93,9 @@
   </game>
   <game name="Virtua Racing Deluxe (USA)">
     <rom name="Virtua Racing Deluxe (USA).zip" />
+  </game>
+  <game name="WWF Raw (World)">
+    <rom name="WWF Raw (World).zip" />
   </game>
   <game name="WWF WrestleMania - The Arcade Game (USA)">
     <rom name="WWF WrestleMania - The Arcade Game (USA).zip" />

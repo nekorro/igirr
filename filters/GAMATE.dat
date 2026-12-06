@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>GAMATE USA - World - Japan - Europe 1G1R</name>
+    <description>Bit Corporation Gamate; No-Intro 20230627-112619; Igir 5.8.1 selection</description>
+  </header>
+  <game name="Baseball (World)">
+    <rom name="Baseball (World).zip" />
+  </game>
+  <game name="Basketball (World)">
+    <rom name="Basketball (World).zip" />
+  </game>
+  <game name="Bomb Blaster (World)">
+    <rom name="Bomb Blaster (World).zip" />
+  </game>
+  <game name="Boom! (World)">
+    <rom name="Boom! (World).zip" />
+  </game>
+  <game name="Box Forum (World)">
+    <rom name="Box Forum (World).zip" />
+  </game>
+  <game name="Brick Blaster (World)">
+    <rom name="Brick Blaster (World).zip" />
+  </game>
+  <game name="Cosmic Fighter (World)">
+    <rom name="Cosmic Fighter (World).zip" />
+  </game>
+  <game name="Cube Up (World)">
+    <rom name="Cube Up (World).zip" />
+  </game>
+  <game name="Devil Castle (World)">
+    <rom name="Devil Castle (World).zip" />
+  </game>
+  <game name="Dino Ball (World)">
+    <rom name="Dino Ball (World).zip" />
+  </game>
+  <game name="Dino Bibo (World)">
+    <rom name="Dino Bibo (World).zip" />
+  </game>
+  <game name="Dinosaur Park (World)">
+    <rom name="Dinosaur Park (World).zip" />
+  </game>
+  <game name="Enchanted Bricks (World)">
+    <rom name="Enchanted Bricks (World).zip" />
+  </game>
+  <game name="Famous 7 (World)">
+    <rom name="Famous 7 (World).zip" />
+  </game>
+  <game name="Fantasy Travel (World)">
+    <rom name="Fantasy Travel (World).zip" />
+  </game>
+  <game name="Fist of Thunder (World)">
+    <rom name="Fist of Thunder (World).zip" />
+  </game>
+  <game name="Flipuzzle (World)">
+    <rom name="Flipuzzle (World).zip" />
+  </game>
+  <game name="Flying Goblin (World)">
+    <rom name="Flying Goblin (World).zip" />
+  </game>
+  <game name="Fortress of Fierceness (World)">
+    <rom name="Fortress of Fierceness (World).zip" />
+  </game>
+  <game name="Fortune 'n Luck (World)">
+    <rom name="Fortune 'n Luck (World).zip" />
+  </game>
+  <game name="Further Adventures of Hannibal The Cat (World)">
+    <rom name="Further Adventures of Hannibal The Cat (World).zip" />
+  </game>
+  <game name="GP Race (World)">
+    <rom name="GP Race (World).zip" />
+  </game>
+  <game name="Galaxy Invaders (World)">
+    <rom name="Galaxy Invaders (World).zip" />
+  </game>
+  <game name="Golden Pyramid, The (World)">
+    <rom name="Golden Pyramid, The (World).zip" />
+  </game>
+  <game name="Hot Hero (World)">
+    <rom name="Hot Hero (World).zip" />
+  </game>
+  <game name="Incantational Couple (World)">
+    <rom name="Incantational Couple (World).zip" />
+  </game>
+  <game name="Insect War (World)">
+    <rom name="Insect War (World).zip" />
+  </game>
+  <game name="Jewelriss (World)">
+    <rom name="Jewelriss (World).zip" />
+  </game>
+  <game name="Kiki Inland (World)">
+    <rom name="Kiki Inland (World).zip" />
+  </game>
+  <game name="Kill Shot (World)">
+    <rom name="Kill Shot (World).zip" />
+  </game>
+  <game name="Kung-Fu Fighter (World)">
+    <rom name="Kung-Fu Fighter (World).zip" />
+  </game>
+  <game name="Legend of Dragon Knight (World)">
+    <rom name="Legend of Dragon Knight (World).zip" />
+  </game>
+  <game name="Magic Jigsaw (World)">
+    <rom name="Magic Jigsaw (World).zip" />
+  </game>
+  <game name="Marauder (World)">
+    <rom name="Marauder (World).zip" />
+  </game>
+  <game name="Mars Voyage (World)">
+    <rom name="Mars Voyage (World).zip" />
+  </game>
+  <game name="Mighty Boxer (World)">
+    <rom name="Mighty Boxer (World).zip" />
+  </game>
+  <game name="Mighty Tank (World)">
+    <rom name="Mighty Tank (World).zip" />
+  </game>
+  <game name="Mini Golf (World)">
+    <rom name="Mini Golf (World).zip" />
+  </game>
+  <game name="Money Maze (World)">
+    <rom name="Money Maze (World).zip" />
+  </game>
+  <game name="Monster Pitfall (World)">
+    <rom name="Monster Pitfall (World).zip" />
+  </game>
+  <game name="Myth of Asamia (World)">
+    <rom name="Myth of Asamia (World).zip" />
+  </game>
+  <game name="Nightmare of Santa Claus (World)">
+    <rom name="Nightmare of Santa Claus (World).zip" />
+  </game>
+  <game name="One Million Whys (World)">
+    <rom name="One Million Whys (World).zip" />
+  </game>
+  <game name="Pharaoh Revenger (World)">
+    <rom name="Pharaoh Revenger (World).zip" />
+  </game>
+  <game name="Pipemania (World)">
+    <rom name="Pipemania (World).zip" />
+  </game>
+  <game name="Punk Boy (World)">
+    <rom name="Punk Boy (World).zip" />
+  </game>
+  <game name="QuizFighter (World)">
+    <rom name="QuizFighter (World).zip" />
+  </game>
+  <game name="Riddle of the Ancient Tomb (World)">
+    <rom name="Riddle of the Ancient Tomb (World).zip" />
+  </game>
+  <game name="Robin Hood (World)">
+    <rom name="Robin Hood (World).zip" />
+  </game>
+  <game name="Snowman Legend (World)">
+    <rom name="Snowman Legend (World).zip" />
+  </game>
+  <game name="Tennis (World)">
+    <rom name="Tennis (World).zip" />
+  </game>
+  <game name="Time Warrior (World)">
+    <rom name="Time Warrior (World).zip" />
+  </game>
+  <game name="Tornado (World)">
+    <rom name="Tornado (World).zip" />
+  </game>
+  <game name="Tough Guy (World)">
+    <rom name="Tough Guy (World).zip" />
+  </game>
+  <game name="Treasure Hunter (World)">
+    <rom name="Treasure Hunter (World).zip" />
+  </game>
+  <game name="Vindicators (World)">
+    <rom name="Vindicators (World).zip" />
+  </game>
+  <game name="Volcano Panic (World)">
+    <rom name="Volcano Panic (World).zip" />
+  </game>
+  <game name="Witty Apee (World)">
+    <rom name="Witty Apee (World).zip" />
+  </game>
+  <game name="World Cup Soccer (World)">
+    <rom name="World Cup Soccer (World).zip" />
+  </game>
+</datafile>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>GBC USA - Japan - Europe 1G1R</name>
+    <name>GBC USA - World - Japan - Europe 1G1R</name>
     <description>Nintendo GameBoy Color; No-Intro 20260707-012821; Igir 5.8.1 selection</description>
   </header>
   <game name="007 - The World Is Not Enough (USA, Europe)">
@@ -2395,6 +2395,9 @@
   <game name="Test Drive Off-Road 3 (USA) (Rumble Version) (SGB Enhanced) (GB Compatible)">
     <rom name="Test Drive Off-Road 3 (USA) (Rumble Version) (SGB Enhanced) (GB Compatible).zip" />
   </game>
+  <game name="Tetris DX (World) (SGB Enhanced) (GB Compatible)">
+    <rom name="Tetris DX (World) (SGB Enhanced) (GB Compatible).zip" />
+  </game>
   <game name="Thunderbirds (Europe)">
     <rom name="Thunderbirds (Europe).zip" />
   </game>
@@ -2503,6 +2506,9 @@
   <game name="Trick Boarder (USA)">
     <rom name="Trick Boarder (USA).zip" />
   </game>
+  <game name="Trip World DX (World) (Limited Run Games)">
+    <rom name="Trip World DX (World) (Limited Run Games).zip" />
+  </game>
   <game name="Triple Play 2001 (USA, Europe)">
     <rom name="Triple Play 2001 (USA, Europe).zip" />
   </game>
@@ -2583,6 +2589,9 @@
   </game>
   <game name="Warau Inu no Bouken - Silly Go Lucky! (Japan)">
     <rom name="Warau Inu no Bouken - Silly Go Lucky! (Japan).zip" />
+  </game>
+  <game name="Wario Land 3 (World) (En,Ja)">
+    <rom name="Wario Land 3 (World) (En,Ja).zip" />
   </game>
   <game name="Wario Land II (USA, Europe) (SGB Enhanced) (GB Compatible)">
     <rom name="Wario Land II (USA, Europe) (SGB Enhanced) (GB Compatible).zip" />

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>TG16 USA - Japan - Europe 1G1R</name>
+    <name>TG16 USA - World - Japan - Europe 1G1R</name>
     <description>NEC TurboGrafx-16 / PC-Engine; No-Intro 20260124-120557; Igir 5.8.1 selection</description>
   </header>
   <game name="1943 Kai (Japan)">
@@ -76,8 +76,8 @@
   <game name="Bomberman '93 - Special Version (Japan)">
     <rom name="Bomberman '93 - Special Version (Japan).zip" />
   </game>
-  <game name="Bomberman '94 (Japan)">
-    <rom name="Bomberman '94 (Japan).zip" />
+  <game name="Bomberman '94 (World) (Ja) (Wii U Virtual Console)">
+    <rom name="Bomberman '94 (World) (Wii U Virtual Console).zip" />
   </game>
   <game name="Bomberman (USA)">
     <rom name="Bomberman (USA).zip" />
@@ -175,8 +175,8 @@
   <game name="Daisenpuu (Japan) (En)">
     <rom name="Daisenpuu (Japan) (En).zip" />
   </game>
-  <game name="Darius Alpha (Japan) (En) (SG Enhanced)">
-    <rom name="Darius Alpha (Japan) (En) (SG Enhanced).zip" />
+  <game name="Darius Alpha (World) (SG Enhanced) (Darius Cozmic Collection)">
+    <rom name="Darius Alpha (World) (SG Enhanced) (Darius Cozmic Collection).zip" />
   </game>
   <game name="Darius Plus (Japan) (En) (SG Enhanced)">
     <rom name="Darius Plus (Japan) (En) (SG Enhanced).zip" />
@@ -280,8 +280,8 @@
   <game name="Final Match Tennis (Japan)">
     <rom name="Final Match Tennis (Japan).zip" />
   </game>
-  <game name="Final Soldier (Japan) (En)">
-    <rom name="Final Soldier (Japan) (En).zip" />
+  <game name="Final Soldier (World) (Wii U Virtual Console)">
+    <rom name="Final Soldier (World) (Wii U Virtual Console).zip" />
   </game>
   <game name="Final Soldier - Special Version (Japan) (En)">
     <rom name="Final Soldier - Special Version (Japan) (En).zip" />
@@ -328,8 +328,8 @@
   <game name="Gomola Speed (Japan) (En)">
     <rom name="Gomola Speed (Japan) (En).zip" />
   </game>
-  <game name="Gradius (Japan) (En)">
-    <rom name="Gradius (Japan) (En).zip" />
+  <game name="Gradius (World) (Wii U Virtual Console)">
+    <rom name="Gradius (World) (Wii U Virtual Console).zip" />
   </game>
   <game name="Gunboat (USA)">
     <rom name="Gunboat (USA).zip" />
@@ -379,8 +379,8 @@
   <game name="Jackie Chan's Action Kung Fu (USA)">
     <rom name="Jackie Chan's Action Kung Fu (USA).zip" />
   </game>
-  <game name="Jaseiken Necromancer (Japan)">
-    <rom name="Jaseiken Necromancer (Japan).zip" />
+  <game name="Jaseiken Necromancer (World) (Ja) (Wii U Virtual Console)">
+    <rom name="Jaseiken Necromancer (World) (Ja) (Wii U Virtual Console).zip" />
   </game>
   <game name="Jigoku Meguri (Japan)">
     <rom name="Jigoku Meguri (Japan).zip" />
@@ -670,8 +670,8 @@
   <game name="Sadakichi Seven - Hideyoshi no Ougon (Japan)">
     <rom name="Sadakichi Seven - Hideyoshi no Ougon (Japan).zip" />
   </game>
-  <game name="Salamander (Japan) (En)">
-    <rom name="Salamander (Japan) (En).zip" />
+  <game name="Salamander (World) (Wii U Virtual Console)">
+    <rom name="Salamander (World) (Wii U Virtual Console).zip" />
   </game>
   <game name="Samurai-Ghost (USA)">
     <rom name="Samurai-Ghost (USA).zip" />

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <datafile>
   <header>
-    <name>SMS USA - Japan - Europe 1G1R</name>
+    <name>SMS USA - World - Japan - Europe 1G1R</name>
     <description>SEGA Master System; No-Intro 20260706-223420; Igir 5.8.1 selection</description>
   </header>
   <game name="Ace of Aces (Europe, Brazil) (En)">
@@ -16,6 +16,9 @@
   <game name="Aerial Assault (Europe, Brazil) (En)">
     <rom name="Aerial Assault (Europe, Brazil) (En).zip" />
   </game>
+  <game name="After Burner (World)">
+    <rom name="After Burner (World).zip" />
+  </game>
   <game name="Air Rescue (Europe, Brazil) (En)">
     <rom name="Air Rescue (Europe, Brazil) (En).zip" />
   </game>
@@ -24,6 +27,9 @@
   </game>
   <game name="Alex Kidd - High-Tech World (USA, Europe, Brazil) (En)">
     <rom name="Alex Kidd - High-Tech World (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Alex Kidd - The Lost Stars (World)">
+    <rom name="Alex Kidd - The Lost Stars (World).zip" />
   </game>
   <game name="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1)">
     <rom name="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1).zip" />
@@ -76,6 +82,9 @@
   <game name="Ayrton Senna's Super Monaco GP II (Europe, Brazil) (En)">
     <rom name="Ayrton Senna's Super Monaco GP II (Europe, Brazil) (En).zip" />
   </game>
+  <game name="Aztec Adventure (World)">
+    <rom name="Aztec Adventure (World).zip" />
+  </game>
   <game name="BMX Trial - Alex Kidd (Japan) (En)">
     <rom name="BMX Trial - Alex Kidd (Japan).zip" />
   </game>
@@ -99,6 +108,12 @@
   </game>
   <game name="Black Belt (USA, Europe, Brazil) (En)">
     <rom name="Black Belt (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Blade Eagle 3-D (World)">
+    <rom name="Blade Eagle 3-D (World).zip" />
+  </game>
+  <game name="Bomber Raid (World)">
+    <rom name="Bomber Raid (World).zip" />
   </game>
   <game name="Bonanza Bros. (Europe, Brazil) (En)">
     <rom name="Bonanza Bros. (Europe, Brazil) (En).zip" />
@@ -184,6 +199,9 @@
   <game name="Dick Tracy (USA, Europe, Brazil) (En)">
     <rom name="Dick Tracy (USA, Europe, Brazil) (En).zip" />
   </game>
+  <game name="Double Dragon (World)">
+    <rom name="Double Dragon (World).zip" />
+  </game>
   <game name="Double Hawk (Europe)">
     <rom name="Double Hawk (Europe).zip" />
   </game>
@@ -217,8 +235,8 @@
   <game name="Fantastic Dizzy (Europe) (En,Fr,De,Es,It)">
     <rom name="Fantastic Dizzy (Europe) (En,Fr,De,Es,It).zip" />
   </game>
-  <game name="Fantasy Zone (Japan) (En)">
-    <rom name="Fantasy Zone (Japan).zip" />
+  <game name="Fantasy Zone (World) (Rev 1)">
+    <rom name="Fantasy Zone (World) (Rev 1).zip" />
   </game>
   <game name="Fantasy Zone - The Maze (USA, Europe, Brazil) (En)">
     <rom name="Fantasy Zone - The Maze (USA, Europe, Brazil) (En).zip" />
@@ -298,8 +316,17 @@
   <game name="Great Baseball (USA, Europe)">
     <rom name="Great Baseball (USA, Europe).zip" />
   </game>
+  <game name="Great Basketball (World)">
+    <rom name="Great Basketball (World).zip" />
+  </game>
+  <game name="Great Football (World)">
+    <rom name="Great Football (World).zip" />
+  </game>
   <game name="Great Golf (Japan) (En)">
     <rom name="Great Golf (Japan).zip" />
+  </game>
+  <game name="Great Golf (World)">
+    <rom name="Great Golf (World).zip" />
   </game>
   <game name="Great Ice Hockey (Japan, USA) (En)">
     <rom name="Great Ice Hockey (Japan, USA) (En).zip" />
@@ -472,6 +499,9 @@
   <game name="Ottifants, The (Europe, Brazil) (En,Fr,De,Es,It)">
     <rom name="Ottifants, The (Europe, Brazil) (En,Fr,De,Es,It).zip" />
   </game>
+  <game name="OutRun (World)">
+    <rom name="OutRun (World).zip" />
+  </game>
   <game name="OutRun 3-D (Japan) (En) (Sega 3D Fukkoku Akaibusu)">
     <rom name="OutRun 3-D (Japan) (En) (Sega 3D Fukkoku Akaibusu).zip" />
   </game>
@@ -535,6 +565,9 @@
   <game name="Quartet (USA, Europe)">
     <rom name="Quartet (USA, Europe).zip" />
   </game>
+  <game name="R-Type (World)">
+    <rom name="R-Type (World).zip" />
+  </game>
   <game name="R.C. Grand Prix (USA, Europe, Brazil) (En)">
     <rom name="R.C. Grand Prix (USA, Europe, Brazil) (En).zip" />
   </game>
@@ -570,6 +603,9 @@
   </game>
   <game name="RoboCop 3 (Europe, Brazil) (En)">
     <rom name="RoboCop 3 (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Rocky (World)">
+    <rom name="Rocky (World).zip" />
   </game>
   <game name="Running Battle (Europe, Brazil) (En)">
     <rom name="Running Battle (Europe, Brazil) (En).zip" />
@@ -826,14 +862,23 @@
   <game name="World Grand Prix (USA, Brazil) (En)">
     <rom name="World Grand Prix (USA, Brazil) (En).zip" />
   </game>
+  <game name="World Soccer (World)">
+    <rom name="World Soccer (World).zip" />
+  </game>
   <game name="Xenon 2 - Megablast (Europe) (Rev 1)">
     <rom name="Xenon 2 - Megablast (Europe) (Rev 1).zip" />
   </game>
   <game name="Ys - The Vanished Omens (USA, Europe, Brazil) (En)">
     <rom name="Ys - The Vanished Omens (USA, Europe, Brazil) (En).zip" />
   </game>
+  <game name="Zaxxon 3-D (World)">
+    <rom name="Zaxxon 3-D (World).zip" />
+  </game>
   <game name="Zillion (USA, Europe) (Rev 1)">
     <rom name="Zillion (USA, Europe) (Rev 1).zip" />
+  </game>
+  <game name="Zillion II - The Tri Formation (World)">
+    <rom name="Zillion II - The Tri Formation (World).zip" />
   </game>
   <game name="Zool - Ninja of the 'Nth' Dimension (Europe)">
     <rom name="Zool - Ninja of the 'Nth' Dimension (Europe).zip" />

@@ -1,7 +1,7 @@
 {
   "v": 1,
   "db_id": "nekorro/igirrr",
-  "timestamp": 1796571491,
+  "timestamp": 1796572133,
   "files": {
     "Scripts/igirr.sh": {
       "hash": "ec9d7e20c8719dc1950e2263f9c76f4c",
@@ -14,138 +14,143 @@
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/data/systems.tsv"
     },
     "Scripts/igirr/filters/A2600.dat": {
-      "hash": "acfa09f8f98da747211c47e98f1cd52d",
-      "size": 48823,
+      "hash": "d97d9da661ef840ccbd7fefc59bf19ee",
+      "size": 48922,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/A2600.dat"
     },
     "Scripts/igirr/filters/A5200.dat": {
-      "hash": "ef424c7f8884b6f773a032f4e598b203",
-      "size": 7446,
+      "hash": "d26d058a9b1c896dac047303695e5019",
+      "size": 7454,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/A5200.dat"
     },
     "Scripts/igirr/filters/CHANNELF.dat": {
-      "hash": "b361f4af62625d732b4dab63db557cb9",
-      "size": 2709,
+      "hash": "fa8ff32195c8454fb5f64a9af90c020f",
+      "size": 2717,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/CHANNELF.dat"
     },
     "Scripts/igirr/filters/COLECO.dat": {
-      "hash": "2b989441d21ba05b358b8a4016b247dd",
-      "size": 14130,
+      "hash": "e399d252b8547e2917964ff25edeb9ff",
+      "size": 14138,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/COLECO.dat"
     },
+    "Scripts/igirr/filters/GAMATE.dat": {
+      "hash": "489efd2150f5791171d3a70f3b093176",
+      "size": 5702,
+      "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/GAMATE.dat"
+    },
     "Scripts/igirr/filters/GB.dat": {
-      "hash": "006c126d2bff73afd8a70e7f2a94a530",
-      "size": 130741,
+      "hash": "5883223dacb6bdf6cf04e5034449280c",
+      "size": 132660,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/GB.dat"
     },
     "Scripts/igirr/filters/GBA.dat": {
-      "hash": "693e562916fff60eab05a5432bbb730a",
-      "size": 198133,
+      "hash": "a7f02a85eafbbb82c7f28c6a2ef1e650",
+      "size": 198223,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/GBA.dat"
     },
     "Scripts/igirr/filters/GBC.dat": {
-      "hash": "3664475acede9b7cc9fdc27dac0e2cd5",
-      "size": 130440,
+      "hash": "9e4423f2900852be99a805ba7b1ec82c",
+      "size": 130835,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/GBC.dat"
     },
     "Scripts/igirr/filters/GG.dat": {
-      "hash": "725f595c71e52f28a8146b6f89031f96",
-      "size": 38220,
+      "hash": "755fb29bfe22ab64d5d2db279544ca7f",
+      "size": 41016,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/GG.dat"
     },
     "Scripts/igirr/filters/INTV.dat": {
-      "hash": "6d355ce665a82e8c03461142993d8c10",
-      "size": 12148,
+      "hash": "990b97f1abd10a377cacd5522bdfc6e5",
+      "size": 14147,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/INTV.dat"
     },
     "Scripts/igirr/filters/MD.dat": {
-      "hash": "80ea62b862eca95a89474bc2fdb9013a",
-      "size": 94966,
+      "hash": "b4e72b0bb47a5187a3852257acafdf52",
+      "size": 99373,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/MD.dat"
     },
     "Scripts/igirr/filters/MSX.dat": {
-      "hash": "a38d086f558797504da078c811df8dde",
-      "size": 52257,
+      "hash": "0b8810cef2fabf7148a6679c35f16f96",
+      "size": 52265,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/MSX.dat"
     },
     "Scripts/igirr/filters/MSX2.dat": {
-      "hash": "b21cae9f257dce09e72ef4cef25d1a90",
-      "size": 16663,
+      "hash": "ae9800c4c007a52ff4828819d56357f6",
+      "size": 16671,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/MSX2.dat"
     },
     "Scripts/igirr/filters/N64.dat": {
-      "hash": "a2dedfda3ac22bd7a9fb21367c50c481",
-      "size": 43712,
+      "hash": "0592faf7a356346d648ffdaf3be5fe50",
+      "size": 43944,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/N64.dat"
     },
     "Scripts/igirr/filters/NES.dat": {
-      "hash": "e4a9a3ec80cd73803df4d28ae6a1db6e",
-      "size": 152348,
+      "hash": "7b2c18f48806f527be83dcd70c47121f",
+      "size": 154028,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/NES.dat"
     },
     "Scripts/igirr/filters/NGP.dat": {
-      "hash": "3dc809a4136bac0eb7a0935ffe8dae08",
-      "size": 1581,
+      "hash": "948cfb7999cc5948fe9db74d98e4d818",
+      "size": 1589,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/NGP.dat"
     },
     "Scripts/igirr/filters/NGPC.dat": {
-      "hash": "50c8f4815d1022ec8734b89e46f2c336",
-      "size": 7368,
+      "hash": "ebadbc04c8f583450bef45c43d2592f8",
+      "size": 9740,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/NGPC.dat"
     },
     "Scripts/igirr/filters/ODYSSEY2.dat": {
-      "hash": "1a5df83279905d91841be9be530483b6",
-      "size": 5601,
+      "hash": "b318265fc8e0f6da2fc93e3528fd990e",
+      "size": 5609,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/ODYSSEY2.dat"
     },
     "Scripts/igirr/filters/POKEMINI.dat": {
-      "hash": "89d06cd7955c0c79c096c9a38d1a14b9",
-      "size": 2284,
+      "hash": "149851b3ad78571d6ef198c8bb307ac6",
+      "size": 2292,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/POKEMINI.dat"
     },
     "Scripts/igirr/filters/S32X.dat": {
-      "hash": "e9f9f7578fcceba31df5ff1f5b12aae7",
-      "size": 3818,
+      "hash": "da2d6b16ddae4564e3dd1b8129d813cb",
+      "size": 4137,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/S32X.dat"
     },
     "Scripts/igirr/filters/SCV.dat": {
-      "hash": "f12ea803c32df64dfa763cce39ba0f73",
-      "size": 3237,
+      "hash": "f6173680593f26e0eb2f948a3b08eedb",
+      "size": 3245,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/SCV.dat"
     },
     "Scripts/igirr/filters/SG1000.dat": {
-      "hash": "5a720b82e79755df4c40d5dbfc4d209c",
-      "size": 9105,
+      "hash": "a4627510b5a8ef2ae62869b6026603fc",
+      "size": 9113,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/SG1000.dat"
     },
     "Scripts/igirr/filters/SMS.dat": {
-      "hash": "e5065d1182dadfd50b6cc03e9b8cbe0e",
-      "size": 35095,
+      "hash": "a848054bc2c2ef0895d63602c051f404",
+      "size": 36521,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/SMS.dat"
     },
     "Scripts/igirr/filters/SNES.dat": {
-      "hash": "eab755eacbc61d41ff61fe03bf3602e1",
-      "size": 198633,
+      "hash": "d7d941b2d1c9ccdbde92815593ac5a59",
+      "size": 198757,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/SNES.dat"
     },
     "Scripts/igirr/filters/TG16.dat": {
-      "hash": "75e749a3088f247fef08f5897e71feef",
-      "size": 30627,
+      "hash": "f325e7fc8024831b67f068b1d366ce30",
+      "size": 30904,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/TG16.dat"
     },
     "Scripts/igirr/filters/VECTREX.dat": {
-      "hash": "2fc50b493d4b3d394ef9594f303d2e1a",
-      "size": 1528,
+      "hash": "3e9663fad63318346dbf5bb263ef27c9",
+      "size": 2488,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/VECTREX.dat"
     },
     "Scripts/igirr/filters/WS.dat": {
-      "hash": "3f091e40a3670980063951e1d711771c",
-      "size": 14416,
+      "hash": "b1061c9ab43865c6e17d05b1e6adab83",
+      "size": 14424,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/WS.dat"
     },
     "Scripts/igirr/filters/WSC.dat": {
-      "hash": "87b56e58d3657f4d2448b3c68a535cb4",
-      "size": 11663,
+      "hash": "4f8d822ce46df37466784619d41b0509",
+      "size": 11671,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/WSC.dat"
     },
     "Scripts/igirr/igirr.sh": {
