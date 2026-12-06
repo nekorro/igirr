@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>POKEMINI USA - Japan - Europe 1G1R</name>
+    <description>Nintendo Pokemon Mini; No-Intro 20260529-125415; Igir 5.8.1 selection</description>
+  </header>
+  <game name="Pichu Bros. Mini (Japan)">
+    <rom name="Pichu Bros. Mini (Japan).zip" />
+  </game>
+  <game name="Pokemon Party Mini (USA)">
+    <rom name="Pokemon Party Mini (USA).zip" />
+  </game>
+  <game name="Pokemon Party Mini - Baseline Judge (USA) (GameCube)">
+    <rom name="Pokemon Party Mini - Baseline Judge (USA) (GameCube).zip" />
+  </game>
+  <game name="Pokemon Party Mini - Chansey's Dribble (Europe) (GameCube)">
+    <rom name="Pokemon Party Mini - Chansey's Dribble (Europe) (GameCube).zip" />
+  </game>
+  <game name="Pokemon Party Mini - Ricochet Dribble (USA) (GameCube)">
+    <rom name="Pokemon Party Mini - Ricochet Dribble (USA) (GameCube).zip" />
+  </game>
+  <game name="Pokemon Party Mini - Rocket Start (USA) (GameCube)">
+    <rom name="Pokemon Party Mini - Rocket Start (USA) (GameCube).zip" />
+  </game>
+  <game name="Pokemon Party Mini - Slowking's Judge (Europe) (GameCube)">
+    <rom name="Pokemon Party Mini - Slowking's Judge (Europe) (GameCube).zip" />
+  </game>
+  <game name="Pokemon Pinball Mini (USA, Europe)">
+    <rom name="Pokemon Pinball Mini (USA, Europe).zip" />
+  </game>
+  <game name="Pokemon Puzzle Collection (USA, Europe)">
+    <rom name="Pokemon Puzzle Collection (USA, Europe).zip" />
+  </game>
+  <game name="Pokemon Puzzle Collection Vol. 2 (Japan)">
+    <rom name="Pokemon Puzzle Collection Vol. 2 (Japan).zip" />
+  </game>
+  <game name="Pokemon Race Mini (Japan)">
+    <rom name="Pokemon Race Mini (Japan).zip" />
+  </game>
+  <game name="Pokemon Shock Tetris (Japan)">
+    <rom name="Pokemon Shock Tetris (Japan).zip" />
+  </game>
+  <game name="Pokemon Sodateyasan Mini (Japan)">
+    <rom name="Pokemon Sodateyasan Mini (Japan).zip" />
+  </game>
+  <game name="Pokemon Zany Cards (USA, Europe)">
+    <rom name="Pokemon Zany Cards (USA, Europe).zip" />
+  </game>
+  <game name="Snorlax's Lunch Time (Japan) (GameCube)">
+    <rom name="Snorlax's Lunch Time (Japan) (GameCube).zip" />
+  </game>
+  <game name="Togepi no Daibouken (Japan)">
+    <rom name="Togepi no Daibouken (Japan).zip" />
+  </game>
+</datafile>

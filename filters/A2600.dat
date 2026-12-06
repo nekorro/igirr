@@ -1,0 +1,1588 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>A2600 USA - Japan - Europe 1G1R</name>
+    <description>Atari 2600; No-Intro 20260628-045447; Igir 5.8.1 selection</description>
+  </header>
+  <game name="3-D Tic-Tac-Toe (USA)">
+    <rom name="3-D Tic-Tac-Toe (USA).zip" />
+  </game>
+  <game name="4 Game in One (Europe) (Bit Corporation)">
+    <rom name="4 Game in One (Europe) (Bit Corporation).zip" />
+  </game>
+  <game name="Acid Drop (Europe)">
+    <rom name="Acid Drop (Europe).zip" />
+  </game>
+  <game name="Activision Decathlon, The (USA)">
+    <rom name="Activision Decathlon, The (USA).zip" />
+  </game>
+  <game name="Adventure (USA)">
+    <rom name="Adventure (USA).zip" />
+  </game>
+  <game name="Adventures of TRON (USA)">
+    <rom name="Adventures of TRON (USA).zip" />
+  </game>
+  <game name="Air Raid (USA)">
+    <rom name="Air Raid (USA).zip" />
+  </game>
+  <game name="Air Raiders (USA)">
+    <rom name="Air Raiders (USA).zip" />
+  </game>
+  <game name="Air-Sea Battle ~ Target Fun (Japan, USA) (En) (Atari Anthology)">
+    <rom name="Air-Sea Battle ~ Target Fun (Japan, USA) (En) (Atari Anthology).zip" />
+  </game>
+  <game name="Air-Sea Battle ~ Target Fun (Japan, USA) (En)">
+    <rom name="Air-Sea Battle ~ Target Fun (Japan, USA) (En).zip" />
+  </game>
+  <game name="Airlock (USA)">
+    <rom name="Airlock (USA).zip" />
+  </game>
+  <game name="Alien (USA)">
+    <rom name="Alien (USA).zip" />
+  </game>
+  <game name="Alien's Return (Europe)">
+    <rom name="Alien's Return (Europe).zip" />
+  </game>
+  <game name="Alpha Beam with Ernie (Japan, USA) (En)">
+    <rom name="Alpha Beam with Ernie (Japan, USA) (En).zip" />
+  </game>
+  <game name="Amidar (USA)">
+    <rom name="Amidar (USA).zip" />
+  </game>
+  <game name="Armor Ambush (USA)">
+    <rom name="Armor Ambush (USA).zip" />
+  </game>
+  <game name="Artillery Duel (USA) (Alt)">
+    <rom name="Artillery Duel (USA) (Alt).zip" />
+  </game>
+  <game name="Artillery Duel (USA)">
+    <rom name="Artillery Duel (USA).zip" />
+  </game>
+  <game name="Assault (USA)">
+    <rom name="Assault (USA).zip" />
+  </game>
+  <game name="Asteroids (Japan, USA) (En)">
+    <rom name="Asteroids (Japan, USA) (En).zip" />
+  </game>
+  <game name="Asteroids (USA) (Atari Anthology)">
+    <rom name="Asteroids (USA) (Atari Anthology).zip" />
+  </game>
+  <game name="Astroblast (USA) (v1.1)">
+    <rom name="Astroblast (USA) (v1.1).zip" />
+  </game>
+  <game name="Atari Video Cube (USA, Europe) (Atari Anthology)">
+    <rom name="Atari Video Cube (USA, Europe) (Atari Anthology).zip" />
+  </game>
+  <game name="Atlantis (USA)">
+    <rom name="Atlantis (USA).zip" />
+  </game>
+  <game name="Atlantis II (USA)">
+    <rom name="Atlantis II (USA).zip" />
+  </game>
+  <game name="BASIC Programming (USA)">
+    <rom name="BASIC Programming (USA).zip" />
+  </game>
+  <game name="BMX Air Master (USA)">
+    <rom name="BMX Air Master (USA).zip" />
+  </game>
+  <game name="Bachelor Party (USA)">
+    <rom name="Bachelor Party (USA).zip" />
+  </game>
+  <game name="Bachelorette Party (USA)">
+    <rom name="Bachelorette Party (USA).zip" />
+  </game>
+  <game name="Backgammon (USA)">
+    <rom name="Backgammon (USA).zip" />
+  </game>
+  <game name="Bank Heist (USA)">
+    <rom name="Bank Heist (USA).zip" />
+  </game>
+  <game name="Barnstorming (USA)">
+    <rom name="Barnstorming (USA).zip" />
+  </game>
+  <game name="Base Attack (Europe)">
+    <rom name="Base Attack (Europe).zip" />
+  </game>
+  <game name="Basic Math (USA)">
+    <rom name="Basic Math (USA).zip" />
+  </game>
+  <game name="Basketball (USA)">
+    <rom name="Basketball (USA).zip" />
+  </game>
+  <game name="Battlezone (Japan, USA) (En)">
+    <rom name="Battlezone (Japan, USA) (En).zip" />
+  </game>
+  <game name="Beamrider (USA)">
+    <rom name="Beamrider (USA).zip" />
+  </game>
+  <game name="Beany Bopper (USA)">
+    <rom name="Beany Bopper (USA).zip" />
+  </game>
+  <game name="Beat'Em &amp; Eat'Em (USA)">
+    <rom name="Beat'Em &amp; Eat'Em (USA).zip" />
+  </game>
+  <game name="Berenstain Bears (USA)">
+    <rom name="Berenstain Bears (USA).zip" />
+  </game>
+  <game name="Bermuda Triangle (USA)">
+    <rom name="Bermuda Triangle (USA).zip" />
+  </game>
+  <game name="Berzerk (Japan, USA) (En)">
+    <rom name="Berzerk (Japan, USA) (En).zip" />
+  </game>
+  <game name="Big Bird's Egg Catch (Japan, USA) (En)">
+    <rom name="Big Bird's Egg Catch (Japan, USA) (En).zip" />
+  </game>
+  <game name="Birthday Mania (USA) (Robert A. Tokar)">
+    <rom name="Birthday Mania (USA) (Robert A. Tokar).zip" />
+  </game>
+  <game name="Black Jack (USA)">
+    <rom name="Black Jack (USA).zip" />
+  </game>
+  <game name="Blueprint (USA)">
+    <rom name="Blueprint (USA).zip" />
+  </game>
+  <game name="Bobby Is Going Home (USA)">
+    <rom name="Bobby Is Going Home (USA).zip" />
+  </game>
+  <game name="Boing! (USA)">
+    <rom name="Boing! (USA).zip" />
+  </game>
+  <game name="Bowling (USA)">
+    <rom name="Bowling (USA).zip" />
+  </game>
+  <game name="Boxing (USA)">
+    <rom name="Boxing (USA).zip" />
+  </game>
+  <game name="Brain Games (USA)">
+    <rom name="Brain Games (USA).zip" />
+  </game>
+  <game name="Breakout ~ Breakaway IV (Japan, USA) (En)">
+    <rom name="Breakout ~ Breakaway IV (Japan, USA) (En).zip" />
+  </game>
+  <game name="Bridge (USA) (v1.1)">
+    <rom name="Bridge (USA) (v1.1).zip" />
+  </game>
+  <game name="Buck Rogers - Planet of Zoom (USA)">
+    <rom name="Buck Rogers - Planet of Zoom (USA).zip" />
+  </game>
+  <game name="Bugs (USA)">
+    <rom name="Bugs (USA).zip" />
+  </game>
+  <game name="Bump 'n' Jump (USA)">
+    <rom name="Bump 'n' Jump (USA).zip" />
+  </game>
+  <game name="Bumper Bash (USA)">
+    <rom name="Bumper Bash (USA).zip" />
+  </game>
+  <game name="BurgerTime (USA)">
+    <rom name="BurgerTime (USA).zip" />
+  </game>
+  <game name="Burgertime (USA) (PROPER 12K)">
+    <rom name="Burgertime (USA) (PROPER 12K).zip" />
+  </game>
+  <game name="Burning Desire (USA)">
+    <rom name="Burning Desire (USA).zip" />
+  </game>
+  <game name="Cakewalk (USA)">
+    <rom name="Cakewalk (USA).zip" />
+  </game>
+  <game name="California Games (USA)">
+    <rom name="California Games (USA).zip" />
+  </game>
+  <game name="Canyon Bomber (USA)">
+    <rom name="Canyon Bomber (USA).zip" />
+  </game>
+  <game name="Carnival (USA)">
+    <rom name="Carnival (USA).zip" />
+  </game>
+  <game name="Casino ~ Poker Plus (USA)">
+    <rom name="Casino ~ Poker Plus (USA).zip" />
+  </game>
+  <game name="Cat Trax (USA)">
+    <rom name="Cat Trax (USA).zip" />
+  </game>
+  <game name="Cathouse Blues (USA)">
+    <rom name="Cathouse Blues (USA).zip" />
+  </game>
+  <game name="Centipede (Japan, USA) (En)">
+    <rom name="Centipede (Japan, USA) (En).zip" />
+  </game>
+  <game name="Challenge of.... NEXAR, The (USA)">
+    <rom name="Challenge of.... NEXAR, The (USA).zip" />
+  </game>
+  <game name="Championship Soccer ~ Soccer (USA)">
+    <rom name="Championship Soccer ~ Soccer (USA).zip" />
+  </game>
+  <game name="Chase the Chuck Wagon (USA)">
+    <rom name="Chase the Chuck Wagon (USA).zip" />
+  </game>
+  <game name="Checkers (USA)">
+    <rom name="Checkers (USA).zip" />
+  </game>
+  <game name="China Syndrome (USA)">
+    <rom name="China Syndrome (USA).zip" />
+  </game>
+  <game name="Chopper Command (USA)">
+    <rom name="Chopper Command (USA).zip" />
+  </game>
+  <game name="Chuck Norris Superkicks (USA)">
+    <rom name="Chuck Norris Superkicks (USA).zip" />
+  </game>
+  <game name="Circus Atari (Japan, USA) (En)">
+    <rom name="Circus Atari (Japan, USA) (En).zip" />
+  </game>
+  <game name="Coco Nuts (USA)">
+    <rom name="Coco Nuts (USA).zip" />
+  </game>
+  <game name="Codebreaker (USA)">
+    <rom name="Codebreaker (USA).zip" />
+  </game>
+  <game name="Color Bar Generator (USA)">
+    <rom name="Color Bar Generator (USA).zip" />
+  </game>
+  <game name="Combat (USA, Europe) (Atari Anthology)">
+    <rom name="Combat (USA, Europe) (Atari Anthology).zip" />
+  </game>
+  <game name="Combat ~ Tank-Plus (USA)">
+    <rom name="Combat ~ Tank-Plus (USA).zip" />
+  </game>
+  <game name="Commando (USA)">
+    <rom name="Commando (USA).zip" />
+  </game>
+  <game name="Commando Raid (USA)">
+    <rom name="Commando Raid (USA).zip" />
+  </game>
+  <game name="Communist Mutants from Space (USA)">
+    <rom name="Communist Mutants from Space (USA).zip" />
+  </game>
+  <game name="Condor Attack (USA)">
+    <rom name="Condor Attack (USA).zip" />
+  </game>
+  <game name="Congo Bongo (USA)">
+    <rom name="Congo Bongo (USA).zip" />
+  </game>
+  <game name="Cookie Monster Munch (USA)">
+    <rom name="Cookie Monster Munch (USA).zip" />
+  </game>
+  <game name="Cosmic Ark (USA) (Rev 1)">
+    <rom name="Cosmic Ark (USA) (Rev 1).zip" />
+  </game>
+  <game name="Cosmic Commuter (USA)">
+    <rom name="Cosmic Commuter (USA).zip" />
+  </game>
+  <game name="Cosmic Creeps (USA)">
+    <rom name="Cosmic Creeps (USA).zip" />
+  </game>
+  <game name="Cosmic Swarm (USA)">
+    <rom name="Cosmic Swarm (USA).zip" />
+  </game>
+  <game name="Crackpots (USA)">
+    <rom name="Crackpots (USA).zip" />
+  </game>
+  <game name="Crash Dive (USA)">
+    <rom name="Crash Dive (USA).zip" />
+  </game>
+  <game name="Crazy Climber (USA)">
+    <rom name="Crazy Climber (USA).zip" />
+  </game>
+  <game name="Cross Force (Europe)">
+    <rom name="Cross Force (Europe).zip" />
+  </game>
+  <game name="Cross Force (USA)">
+    <rom name="Cross Force (USA).zip" />
+  </game>
+  <game name="Crossbow (USA)">
+    <rom name="Crossbow (USA).zip" />
+  </game>
+  <game name="Crypts of Chaos (USA)">
+    <rom name="Crypts of Chaos (USA).zip" />
+  </game>
+  <game name="Crystal Castles (Europe)">
+    <rom name="Crystal Castles (Europe).zip" />
+  </game>
+  <game name="Crystal Castles (USA)">
+    <rom name="Crystal Castles (USA).zip" />
+  </game>
+  <game name="Custer's Revenge (USA)">
+    <rom name="Custer's Revenge (USA).zip" />
+  </game>
+  <game name="Dan Kitchen's Tomcat - The F-14 Fighter Simulator (USA)">
+    <rom name="Dan Kitchen's Tomcat - The F-14 Fighter Simulator (USA).zip" />
+  </game>
+  <game name="Dark Cavern (USA)">
+    <rom name="Dark Cavern (USA).zip" />
+  </game>
+  <game name="Dark Chambers (USA)">
+    <rom name="Dark Chambers (USA).zip" />
+  </game>
+  <game name="Deadly Duck (USA)">
+    <rom name="Deadly Duck (USA).zip" />
+  </game>
+  <game name="Death Trap (USA)">
+    <rom name="Death Trap (USA).zip" />
+  </game>
+  <game name="Defender (USA)">
+    <rom name="Defender (USA).zip" />
+  </game>
+  <game name="Defender II (USA) (Alt)">
+    <rom name="Defender II (USA) (Alt).zip" />
+  </game>
+  <game name="Demolition Herby (USA)">
+    <rom name="Demolition Herby (USA).zip" />
+  </game>
+  <game name="Demon Attack (USA) (Rev 1)">
+    <rom name="Demon Attack (USA) (Rev 1).zip" />
+  </game>
+  <game name="Demons to Diamonds (USA)">
+    <rom name="Demons to Diamonds (USA).zip" />
+  </game>
+  <game name="Desert Falcon (USA)">
+    <rom name="Desert Falcon (USA).zip" />
+  </game>
+  <game name="Dice Puzzle (USA)">
+    <rom name="Dice Puzzle (USA).zip" />
+  </game>
+  <game name="Dig Dug (USA)">
+    <rom name="Dig Dug (USA).zip" />
+  </game>
+  <game name="Dishaster (USA)">
+    <rom name="Dishaster (USA).zip" />
+  </game>
+  <game name="Dodge 'Em ~ Dodger Cars (USA)">
+    <rom name="Dodge 'Em ~ Dodger Cars (USA).zip" />
+  </game>
+  <game name="Dolphin (USA)">
+    <rom name="Dolphin (USA).zip" />
+  </game>
+  <game name="Donkey Kong (USA)">
+    <rom name="Donkey Kong (USA).zip" />
+  </game>
+  <game name="Donkey Kong Junior (USA)">
+    <rom name="Donkey Kong Junior (USA).zip" />
+  </game>
+  <game name="Double Dragon (USA)">
+    <rom name="Double Dragon (USA).zip" />
+  </game>
+  <game name="Double Dunk (USA)">
+    <rom name="Double Dunk (USA).zip" />
+  </game>
+  <game name="Dragon Defender (Europe)">
+    <rom name="Dragon Defender (Europe).zip" />
+  </game>
+  <game name="Dragonfire (USA)">
+    <rom name="Dragonfire (USA).zip" />
+  </game>
+  <game name="Dragonstomper (USA)">
+    <rom name="Dragonstomper (USA).zip" />
+  </game>
+  <game name="Dragster (USA)">
+    <rom name="Dragster (USA).zip" />
+  </game>
+  <game name="Dschungel Boy (Europe)">
+    <rom name="Dschungel Boy (Europe).zip" />
+  </game>
+  <game name="E.T. - The Extra-Terrestrial (USA)">
+    <rom name="E.T. - The Extra-Terrestrial (USA).zip" />
+  </game>
+  <game name="Earth Dies Screaming, The (USA)">
+    <rom name="Earth Dies Screaming, The (USA).zip" />
+  </game>
+  <game name="Eggomania (USA)">
+    <rom name="Eggomania (USA).zip" />
+  </game>
+  <game name="Eli's Ladder (USA)">
+    <rom name="Eli's Ladder (USA).zip" />
+  </game>
+  <game name="Encounter at L-5 (USA)">
+    <rom name="Encounter at L-5 (USA).zip" />
+  </game>
+  <game name="Enduro (USA)">
+    <rom name="Enduro (USA).zip" />
+  </game>
+  <game name="Entombed (USA)">
+    <rom name="Entombed (USA).zip" />
+  </game>
+  <game name="Escape from the Mindmaster (USA)">
+    <rom name="Escape from the Mindmaster (USA).zip" />
+  </game>
+  <game name="Espial (USA)">
+    <rom name="Espial (USA).zip" />
+  </game>
+  <game name="Exocet (Europe)">
+    <rom name="Exocet (Europe).zip" />
+  </game>
+  <game name="Extra Terrestrials (USA)">
+    <rom name="Extra Terrestrials (USA).zip" />
+  </game>
+  <game name="Fantastic Voyage (USA)">
+    <rom name="Fantastic Voyage (USA).zip" />
+  </game>
+  <game name="Farmyard Fun (USA)">
+    <rom name="Farmyard Fun (USA).zip" />
+  </game>
+  <game name="Fast Eddie (USA)">
+    <rom name="Fast Eddie (USA).zip" />
+  </game>
+  <game name="Fast Food (USA)">
+    <rom name="Fast Food (USA).zip" />
+  </game>
+  <game name="Fatal Run (USA)">
+    <rom name="Fatal Run (USA).zip" />
+  </game>
+  <game name="Fathom (USA)">
+    <rom name="Fathom (USA).zip" />
+  </game>
+  <game name="Final Approach (USA)">
+    <rom name="Final Approach (USA).zip" />
+  </game>
+  <game name="Fire Fighter (Europe)">
+    <rom name="Fire Fighter (Europe).zip" />
+  </game>
+  <game name="Fire Fighter (USA)">
+    <rom name="Fire Fighter (USA).zip" />
+  </game>
+  <game name="Fire Fly (USA)">
+    <rom name="Fire Fly (USA).zip" />
+  </game>
+  <game name="Fire Spinner (USA)">
+    <rom name="Fire Spinner (USA).zip" />
+  </game>
+  <game name="Fireball (USA)">
+    <rom name="Fireball (USA).zip" />
+  </game>
+  <game name="Fishing Derby (USA)">
+    <rom name="Fishing Derby (USA).zip" />
+  </game>
+  <game name="Flag Capture ~ Capture (USA)">
+    <rom name="Flag Capture ~ Capture (USA).zip" />
+  </game>
+  <game name="Flash Gordon (USA)">
+    <rom name="Flash Gordon (USA).zip" />
+  </game>
+  <game name="Football (USA)">
+    <rom name="Football (USA).zip" />
+  </game>
+  <game name="Forest (Europe)">
+    <rom name="Forest (Europe).zip" />
+  </game>
+  <game name="Fox &amp; Goat (Europe)">
+    <rom name="Fox &amp; Goat (Europe).zip" />
+  </game>
+  <game name="Frankenstein's Monster (USA)">
+    <rom name="Frankenstein's Monster (USA).zip" />
+  </game>
+  <game name="Freeway (USA)">
+    <rom name="Freeway (USA).zip" />
+  </game>
+  <game name="Frisco (USA)">
+    <rom name="Frisco (USA).zip" />
+  </game>
+  <game name="Frogger (USA)">
+    <rom name="Frogger (USA).zip" />
+  </game>
+  <game name="Frogger II - Threeedeep! (USA)">
+    <rom name="Frogger II - Threeedeep! (USA).zip" />
+  </game>
+  <game name="Frogs and Flies (USA)">
+    <rom name="Frogs and Flies (USA).zip" />
+  </game>
+  <game name="Front Line (USA)">
+    <rom name="Front Line (USA).zip" />
+  </game>
+  <game name="Frostbite (USA)">
+    <rom name="Frostbite (USA).zip" />
+  </game>
+  <game name="G.I. Joe - Cobra Strike (USA)">
+    <rom name="G.I. Joe - Cobra Strike (USA).zip" />
+  </game>
+  <game name="Galaxian (USA)">
+    <rom name="Galaxian (USA).zip" />
+  </game>
+  <game name="Gamma-Attack (USA)">
+    <rom name="Gamma-Attack (USA).zip" />
+  </game>
+  <game name="Gangster Alley (Europe)">
+    <rom name="Gangster Alley (Europe).zip" />
+  </game>
+  <game name="Gangster Alley (USA)">
+    <rom name="Gangster Alley (USA).zip" />
+  </game>
+  <game name="Gas Hog (USA)">
+    <rom name="Gas Hog (USA).zip" />
+  </game>
+  <game name="Gauntlet (USA)">
+    <rom name="Gauntlet (USA).zip" />
+  </game>
+  <game name="Ghost Manor (Europe)">
+    <rom name="Ghost Manor (Europe).zip" />
+  </game>
+  <game name="Ghost Manor (USA)">
+    <rom name="Ghost Manor (USA).zip" />
+  </game>
+  <game name="Ghostbusters (Europe)">
+    <rom name="Ghostbusters (Europe).zip" />
+  </game>
+  <game name="Ghostbusters (USA)">
+    <rom name="Ghostbusters (USA).zip" />
+  </game>
+  <game name="Ghostbusters II (Europe)">
+    <rom name="Ghostbusters II (Europe).zip" />
+  </game>
+  <game name="Gigolo (USA)">
+    <rom name="Gigolo (USA).zip" />
+  </game>
+  <game name="Glacier Patrol (USA)">
+    <rom name="Glacier Patrol (USA).zip" />
+  </game>
+  <game name="Glib - Video Word Game (USA)">
+    <rom name="Glib - Video Word Game (USA).zip" />
+  </game>
+  <game name="Golf (USA)">
+    <rom name="Golf (USA).zip" />
+  </game>
+  <game name="Gopher (USA)">
+    <rom name="Gopher (USA).zip" />
+  </game>
+  <game name="Gorf (Europe)">
+    <rom name="Gorf (Europe).zip" />
+  </game>
+  <game name="Gorf (USA)">
+    <rom name="Gorf (USA).zip" />
+  </game>
+  <game name="Grand Prix (USA)">
+    <rom name="Grand Prix (USA).zip" />
+  </game>
+  <game name="Gravitar (USA)">
+    <rom name="Gravitar (USA).zip" />
+  </game>
+  <game name="Great Escape (USA)">
+    <rom name="Great Escape (USA).zip" />
+  </game>
+  <game name="Gremlins (USA)">
+    <rom name="Gremlins (USA).zip" />
+  </game>
+  <game name="Guardian (USA)">
+    <rom name="Guardian (USA).zip" />
+  </game>
+  <game name="Gyruss (USA)">
+    <rom name="Gyruss (USA).zip" />
+  </game>
+  <game name="H.E.R.O. (USA)">
+    <rom name="H.E.R.O. (USA).zip" />
+  </game>
+  <game name="Halloween (USA)">
+    <rom name="Halloween (USA).zip" />
+  </game>
+  <game name="Hangman ~ Spelling (USA)">
+    <rom name="Hangman ~ Spelling (USA).zip" />
+  </game>
+  <game name="Haunted House (Europe)">
+    <rom name="Haunted House (Europe).zip" />
+  </game>
+  <game name="Haunted House (USA)">
+    <rom name="Haunted House (USA).zip" />
+  </game>
+  <game name="Hole Hunter (USA)">
+    <rom name="Hole Hunter (USA).zip" />
+  </game>
+  <game name="Home Run ~ Baseball (USA)">
+    <rom name="Home Run ~ Baseball (USA).zip" />
+  </game>
+  <game name="Human Cannonball ~ Cannon Man (USA)">
+    <rom name="Human Cannonball ~ Cannon Man (USA).zip" />
+  </game>
+  <game name="Hunt &amp; Score ~ Memory Match (USA)">
+    <rom name="Hunt &amp; Score ~ Memory Match (USA).zip" />
+  </game>
+  <game name="I Want My Mommy (USA)">
+    <rom name="I Want My Mommy (USA).zip" />
+  </game>
+  <game name="I.Q. 180 (USA)">
+    <rom name="I.Q. 180 (USA).zip" />
+  </game>
+  <game name="IQ 180 (USA)">
+    <rom name="IQ 180 (USA).zip" />
+  </game>
+  <game name="Ice Hockey (USA)">
+    <rom name="Ice Hockey (USA).zip" />
+  </game>
+  <game name="Ikari Warriors (USA)">
+    <rom name="Ikari Warriors (USA).zip" />
+  </game>
+  <game name="Indy 500 (Europe)">
+    <rom name="Indy 500 (Europe).zip" />
+  </game>
+  <game name="Indy 500 ~ Race (USA)">
+    <rom name="Indy 500 ~ Race (USA).zip" />
+  </game>
+  <game name="Infiltrate (USA)">
+    <rom name="Infiltrate (USA).zip" />
+  </game>
+  <game name="International Soccer (USA)">
+    <rom name="International Soccer (USA).zip" />
+  </game>
+  <game name="James Bond 007 (USA)">
+    <rom name="James Bond 007 (USA).zip" />
+  </game>
+  <game name="Jawbreaker (USA)">
+    <rom name="Jawbreaker (USA).zip" />
+  </game>
+  <game name="Journey Escape (USA)">
+    <rom name="Journey Escape (USA).zip" />
+  </game>
+  <game name="Joust (USA)">
+    <rom name="Joust (USA).zip" />
+  </game>
+  <game name="Jr. Pac-Man (USA)">
+    <rom name="Jr. Pac-Man (USA).zip" />
+  </game>
+  <game name="Jungle Fever (USA)">
+    <rom name="Jungle Fever (USA).zip" />
+  </game>
+  <game name="Jungle Hunt (USA)">
+    <rom name="Jungle Hunt (USA).zip" />
+  </game>
+  <game name="Kaboom! (USA)">
+    <rom name="Kaboom! (USA).zip" />
+  </game>
+  <game name="Kangaroo (USA)">
+    <rom name="Kangaroo (USA).zip" />
+  </game>
+  <game name="Karate (USA)">
+    <rom name="Karate (USA).zip" />
+  </game>
+  <game name="Keystone Kapers (USA)">
+    <rom name="Keystone Kapers (USA).zip" />
+  </game>
+  <game name="Killer Satellites (USA)">
+    <rom name="Killer Satellites (USA).zip" />
+  </game>
+  <game name="King Kong (USA)">
+    <rom name="King Kong (USA).zip" />
+  </game>
+  <game name="Klax (USA)">
+    <rom name="Klax (USA).zip" />
+  </game>
+  <game name="Knight on the Town (USA)">
+    <rom name="Knight on the Town (USA).zip" />
+  </game>
+  <game name="Kool-Aid Man (USA)">
+    <rom name="Kool-Aid Man (USA).zip" />
+  </game>
+  <game name="Krull (USA)">
+    <rom name="Krull (USA).zip" />
+  </game>
+  <game name="Kung-Fu Master (USA)">
+    <rom name="Kung-Fu Master (USA).zip" />
+  </game>
+  <game name="Lady in Wading (USA)">
+    <rom name="Lady in Wading (USA).zip" />
+  </game>
+  <game name="Laser Blast (USA)">
+    <rom name="Laser Blast (USA).zip" />
+  </game>
+  <game name="Laser Gates (USA)">
+    <rom name="Laser Gates (USA).zip" />
+  </game>
+  <game name="Lilly Adventure (USA)">
+    <rom name="Lilly Adventure (USA).zip" />
+  </game>
+  <game name="Lochjaw (USA)">
+    <rom name="Lochjaw (USA).zip" />
+  </game>
+  <game name="Lock 'n' Chase (USA)">
+    <rom name="Lock 'n' Chase (USA).zip" />
+  </game>
+  <game name="London Blitz (USA)">
+    <rom name="London Blitz (USA).zip" />
+  </game>
+  <game name="Lost Luggage (USA)">
+    <rom name="Lost Luggage (USA).zip" />
+  </game>
+  <game name="M.A.D. (USA)">
+    <rom name="M.A.D. (USA).zip" />
+  </game>
+  <game name="M.A.S.H (USA)">
+    <rom name="M.A.S.H (USA).zip" />
+  </game>
+  <game name="MagiCard (USA)">
+    <rom name="MagiCard (USA).zip" />
+  </game>
+  <game name="Malagai (USA)">
+    <rom name="Malagai (USA).zip" />
+  </game>
+  <game name="Mangia' (USA)">
+    <rom name="Mangia' (USA).zip" />
+  </game>
+  <game name="Marauder (USA)">
+    <rom name="Marauder (USA).zip" />
+  </game>
+  <game name="Marine Wars (USA)">
+    <rom name="Marine Wars (USA).zip" />
+  </game>
+  <game name="Marineflieger (Europe)">
+    <rom name="Marineflieger (Europe).zip" />
+  </game>
+  <game name="Mario Bros. (USA)">
+    <rom name="Mario Bros. (USA).zip" />
+  </game>
+  <game name="Master Builder (USA)">
+    <rom name="Master Builder (USA).zip" />
+  </game>
+  <game name="Masters of the Universe - The Power of He-Man (USA)">
+    <rom name="Masters of the Universe - The Power of He-Man (USA).zip" />
+  </game>
+  <game name="Math Gran Prix (Europe)">
+    <rom name="Math Gran Prix (Europe).zip" />
+  </game>
+  <game name="Math Gran Prix (USA)">
+    <rom name="Math Gran Prix (USA).zip" />
+  </game>
+  <game name="Maze Craze - A Game of Cops 'n Robbers ~ Maze Mania - A Game of Cops 'n Robbers (USA)">
+    <rom name="Maze Craze - A Game of Cops 'n Robbers ~ Maze Mania - A Game of Cops 'n Robbers (USA).zip" />
+  </game>
+  <game name="Mega Force (USA)">
+    <rom name="Mega Force (USA).zip" />
+  </game>
+  <game name="MegaBoy (USA)">
+    <rom name="MegaBoy (USA).zip" />
+  </game>
+  <game name="MegaMania - A Space Nightmare (USA)">
+    <rom name="MegaMania - A Space Nightmare (USA).zip" />
+  </game>
+  <game name="Midnight Magic (USA)">
+    <rom name="Midnight Magic (USA).zip" />
+  </game>
+  <game name="Millipede (USA)">
+    <rom name="Millipede (USA).zip" />
+  </game>
+  <game name="Mind Maze (USA)">
+    <rom name="Mind Maze (USA).zip" />
+  </game>
+  <game name="Miner 2049er - Starring Bounty Bob (USA)">
+    <rom name="Miner 2049er - Starring Bounty Bob (USA).zip" />
+  </game>
+  <game name="Miner 2049er Volume II (USA)">
+    <rom name="Miner 2049er Volume II (USA).zip" />
+  </game>
+  <game name="Mines of Minos (USA)">
+    <rom name="Mines of Minos (USA).zip" />
+  </game>
+  <game name="Miniature Golf ~ Arcade Golf (USA)">
+    <rom name="Miniature Golf ~ Arcade Golf (USA).zip" />
+  </game>
+  <game name="Missile Command (Europe)">
+    <rom name="Missile Command (Europe).zip" />
+  </game>
+  <game name="Missile Command (USA)">
+    <rom name="Missile Command (USA).zip" />
+  </game>
+  <game name="Missile Control (Europe)">
+    <rom name="Missile Control (Europe).zip" />
+  </game>
+  <game name="Mission 3,000 A.D. (USA)">
+    <rom name="Mission 3,000 A.D. (USA).zip" />
+  </game>
+  <game name="Mission Survive (Europe)">
+    <rom name="Mission Survive (Europe).zip" />
+  </game>
+  <game name="Mogul Maniac (USA)">
+    <rom name="Mogul Maniac (USA).zip" />
+  </game>
+  <game name="Montezuma's Revenge - Featuring Panama Joe (USA)">
+    <rom name="Montezuma's Revenge - Featuring Panama Joe (USA).zip" />
+  </game>
+  <game name="Moon Patrol (Europe)">
+    <rom name="Moon Patrol (Europe).zip" />
+  </game>
+  <game name="Moon Patrol (USA)">
+    <rom name="Moon Patrol (USA).zip" />
+  </game>
+  <game name="Moonsweeper (USA)">
+    <rom name="Moonsweeper (USA).zip" />
+  </game>
+  <game name="Morse Code Tutor (USA)">
+    <rom name="Morse Code Tutor (USA).zip" />
+  </game>
+  <game name="MotoRodeo (USA)">
+    <rom name="MotoRodeo (USA).zip" />
+  </game>
+  <game name="Motocross Racer (USA)">
+    <rom name="Motocross Racer (USA).zip" />
+  </game>
+  <game name="Mountain King (USA)">
+    <rom name="Mountain King (USA).zip" />
+  </game>
+  <game name="Mouse Trap (USA)">
+    <rom name="Mouse Trap (USA).zip" />
+  </game>
+  <game name="Mr. Do! (USA)">
+    <rom name="Mr. Do! (USA).zip" />
+  </game>
+  <game name="Mr. Do!'s Castle (USA)">
+    <rom name="Mr. Do!'s Castle (USA).zip" />
+  </game>
+  <game name="Mr. Postman (USA)">
+    <rom name="Mr. Postman (USA).zip" />
+  </game>
+  <game name="Ms. Pac-Man (Europe)">
+    <rom name="Ms. Pac-Man (Europe).zip" />
+  </game>
+  <game name="Ms. Pac-Man (USA)">
+    <rom name="Ms. Pac-Man (USA).zip" />
+  </game>
+  <game name="Music Machine, The (USA)">
+    <rom name="Music Machine, The (USA).zip" />
+  </game>
+  <game name="Name This Game (USA)">
+    <rom name="Name This Game (USA).zip" />
+  </game>
+  <game name="Night Driver (Europe)">
+    <rom name="Night Driver (Europe).zip" />
+  </game>
+  <game name="Night Driver (USA)">
+    <rom name="Night Driver (USA).zip" />
+  </game>
+  <game name="Nightmare (Europe)">
+    <rom name="Nightmare (Europe).zip" />
+  </game>
+  <game name="No Escape! (USA)">
+    <rom name="No Escape! (USA).zip" />
+  </game>
+  <game name="Nuts (USA)">
+    <rom name="Nuts (USA).zip" />
+  </game>
+  <game name="Obelix (USA)">
+    <rom name="Obelix (USA).zip" />
+  </game>
+  <game name="Off the Wall (USA)">
+    <rom name="Off the Wall (USA).zip" />
+  </game>
+  <game name="Official Frogger, The (USA)">
+    <rom name="Official Frogger, The (USA).zip" />
+  </game>
+  <game name="Oink! (USA)">
+    <rom name="Oink! (USA).zip" />
+  </game>
+  <game name="Omega Race (USA)">
+    <rom name="Omega Race (USA).zip" />
+  </game>
+  <game name="Oscar's Trash Race (USA)">
+    <rom name="Oscar's Trash Race (USA).zip" />
+  </game>
+  <game name="Othello (USA)">
+    <rom name="Othello (USA).zip" />
+  </game>
+  <game name="Out of Control (USA)">
+    <rom name="Out of Control (USA).zip" />
+  </game>
+  <game name="Outlaw ~ Gunslinger (USA)">
+    <rom name="Outlaw ~ Gunslinger (USA).zip" />
+  </game>
+  <game name="Pac-Man (USA)">
+    <rom name="Pac-Man (USA).zip" />
+  </game>
+  <game name="Panda Chase (Europe)">
+    <rom name="Panda Chase (Europe).zip" />
+  </game>
+  <game name="Parachute (Europe)">
+    <rom name="Parachute (Europe).zip" />
+  </game>
+  <game name="Party Mix (USA)">
+    <rom name="Party Mix (USA).zip" />
+  </game>
+  <game name="Pengo (USA)">
+    <rom name="Pengo (USA).zip" />
+  </game>
+  <game name="Pete Rose Baseball (USA)">
+    <rom name="Pete Rose Baseball (USA).zip" />
+  </game>
+  <game name="Phantom Tank (Europe)">
+    <rom name="Phantom Tank (Europe).zip" />
+  </game>
+  <game name="Phantom UFO (USA)">
+    <rom name="Phantom UFO (USA).zip" />
+  </game>
+  <game name="Pharaoh's Curse (USA)">
+    <rom name="Pharaoh's Curse (USA).zip" />
+  </game>
+  <game name="Phaser Patrol (USA)">
+    <rom name="Phaser Patrol (USA).zip" />
+  </game>
+  <game name="Phoenix (Europe)">
+    <rom name="Phoenix (Europe).zip" />
+  </game>
+  <game name="Phoenix (USA)">
+    <rom name="Phoenix (USA).zip" />
+  </game>
+  <game name="Pick 'n' Pile (Europe)">
+    <rom name="Pick 'n' Pile (Europe).zip" />
+  </game>
+  <game name="Picnic (USA)">
+    <rom name="Picnic (USA).zip" />
+  </game>
+  <game name="Piece o' Cake (USA)">
+    <rom name="Piece o' Cake (USA).zip" />
+  </game>
+  <game name="Pigs in Space - Starring Miss Piggy (USA)">
+    <rom name="Pigs in Space - Starring Miss Piggy (USA).zip" />
+  </game>
+  <game name="Pitfall! - Pitfall Harry's Jungle Adventure (USA)">
+    <rom name="Pitfall! - Pitfall Harry's Jungle Adventure (USA).zip" />
+  </game>
+  <game name="Planet Patrol (USA)">
+    <rom name="Planet Patrol (USA).zip" />
+  </game>
+  <game name="Plaque Attack (USA)">
+    <rom name="Plaque Attack (USA).zip" />
+  </game>
+  <game name="Polaris (USA)">
+    <rom name="Polaris (USA).zip" />
+  </game>
+  <game name="Pole Position (Europe)">
+    <rom name="Pole Position (Europe).zip" />
+  </game>
+  <game name="Pole Position (USA)">
+    <rom name="Pole Position (USA).zip" />
+  </game>
+  <game name="Pooyan (USA)">
+    <rom name="Pooyan (USA).zip" />
+  </game>
+  <game name="Popeye (USA)">
+    <rom name="Popeye (USA).zip" />
+  </game>
+  <game name="Porky's (USA)">
+    <rom name="Porky's (USA).zip" />
+  </game>
+  <game name="Pressure Cooker (USA)">
+    <rom name="Pressure Cooker (USA).zip" />
+  </game>
+  <game name="Private Eye (USA)">
+    <rom name="Private Eye (USA).zip" />
+  </game>
+  <game name="Pygmy (Europe)">
+    <rom name="Pygmy (Europe).zip" />
+  </game>
+  <game name="Q-bert (Europe)">
+    <rom name="Q-bert (Europe).zip" />
+  </game>
+  <game name="Q-bert (USA)">
+    <rom name="Q-bert (USA).zip" />
+  </game>
+  <game name="Q-bert's Qubes (USA)">
+    <rom name="Q-bert's Qubes (USA).zip" />
+  </game>
+  <game name="Quadrun (USA)">
+    <rom name="Quadrun (USA).zip" />
+  </game>
+  <game name="Quadrun (USA, Europe) (Atari Anthology)">
+    <rom name="Quadrun (USA, Europe) (Atari Anthology).zip" />
+  </game>
+  <game name="Quest for Quintana Roo (USA)">
+    <rom name="Quest for Quintana Roo (USA).zip" />
+  </game>
+  <game name="Quick Step! (USA)">
+    <rom name="Quick Step! (USA).zip" />
+  </game>
+  <game name="Rabbit Transit (USA)">
+    <rom name="Rabbit Transit (USA).zip" />
+  </game>
+  <game name="Racing Car (USA)">
+    <rom name="Racing Car (USA).zip" />
+  </game>
+  <game name="Racquetball (USA)">
+    <rom name="Racquetball (USA).zip" />
+  </game>
+  <game name="Radar (USA)">
+    <rom name="Radar (USA).zip" />
+  </game>
+  <game name="Radar Lock (Europe)">
+    <rom name="Radar Lock (Europe).zip" />
+  </game>
+  <game name="Radar Lock (USA)">
+    <rom name="Radar Lock (USA).zip" />
+  </game>
+  <game name="Raft Rider (USA)">
+    <rom name="Raft Rider (USA).zip" />
+  </game>
+  <game name="Raiders of the Lost Ark (USA)">
+    <rom name="Raiders of the Lost Ark (USA).zip" />
+  </game>
+  <game name="Ram It (USA)">
+    <rom name="Ram It (USA).zip" />
+  </game>
+  <game name="Rampage! (USA)">
+    <rom name="Rampage! (USA).zip" />
+  </game>
+  <game name="Raumpatrouille (USA)">
+    <rom name="Raumpatrouille (USA).zip" />
+  </game>
+  <game name="Reactor (USA)">
+    <rom name="Reactor (USA).zip" />
+  </game>
+  <game name="RealSports Tennis (Europe)">
+    <rom name="RealSports Tennis (Europe).zip" />
+  </game>
+  <game name="Realsports Soccer (Europe)">
+    <rom name="Realsports Soccer (Europe).zip" />
+  </game>
+  <game name="Realsports Volleyball (Europe)">
+    <rom name="Realsports Volleyball (Europe).zip" />
+  </game>
+  <game name="Red Sea Crossing (USA)">
+    <rom name="Red Sea Crossing (USA).zip" />
+  </game>
+  <game name="Rescue Terra I (USA)">
+    <rom name="Rescue Terra I (USA).zip" />
+  </game>
+  <game name="Revenge of the Beefsteak Tomatoes (USA)">
+    <rom name="Revenge of the Beefsteak Tomatoes (USA).zip" />
+  </game>
+  <game name="Riddle of the Sphinx (USA)">
+    <rom name="Riddle of the Sphinx (USA).zip" />
+  </game>
+  <game name="River Patrol (USA)">
+    <rom name="River Patrol (USA).zip" />
+  </game>
+  <game name="River Raid (USA)">
+    <rom name="River Raid (USA).zip" />
+  </game>
+  <game name="River Raid II (USA)">
+    <rom name="River Raid II (USA).zip" />
+  </game>
+  <game name="Road Runner (USA)">
+    <rom name="Road Runner (USA).zip" />
+  </game>
+  <game name="Robin Hood (Europe)">
+    <rom name="Robin Hood (Europe).zip" />
+  </game>
+  <game name="Robin Hood (USA)">
+    <rom name="Robin Hood (USA).zip" />
+  </game>
+  <game name="Robot Tank (USA)">
+    <rom name="Robot Tank (USA).zip" />
+  </game>
+  <game name="Roc 'n Rope (USA)">
+    <rom name="Roc 'n Rope (USA).zip" />
+  </game>
+  <game name="Room of Doom (USA)">
+    <rom name="Room of Doom (USA).zip" />
+  </game>
+  <game name="Rubik's Cube (USA)">
+    <rom name="Rubik's Cube (USA).zip" />
+  </game>
+  <game name="Save Our Ship (USA)">
+    <rom name="Save Our Ship (USA).zip" />
+  </game>
+  <game name="Sea Battle (USA)">
+    <rom name="Sea Battle (USA).zip" />
+  </game>
+  <game name="Sea Hawk (USA)">
+    <rom name="Sea Hawk (USA).zip" />
+  </game>
+  <game name="Sea Hunt ~ Scuba Diver (USA)">
+    <rom name="Sea Hunt ~ Scuba Diver (USA).zip" />
+  </game>
+  <game name="Sea Monster (USA)">
+    <rom name="Sea Monster (USA).zip" />
+  </game>
+  <game name="Seaquest (USA)">
+    <rom name="Seaquest (USA).zip" />
+  </game>
+  <game name="Secret Quest (USA)">
+    <rom name="Secret Quest (USA).zip" />
+  </game>
+  <game name="See Saw (Europe)">
+    <rom name="See Saw (Europe).zip" />
+  </game>
+  <game name="Sentinel (USA)">
+    <rom name="Sentinel (USA).zip" />
+  </game>
+  <game name="Shootin' Gallery (USA)">
+    <rom name="Shootin' Gallery (USA).zip" />
+  </game>
+  <game name="Shuttle Orbiter (USA)">
+    <rom name="Shuttle Orbiter (USA).zip" />
+  </game>
+  <game name="Sir Lancelot (Europe)">
+    <rom name="Sir Lancelot (Europe).zip" />
+  </game>
+  <game name="Sir Lancelot (USA)">
+    <rom name="Sir Lancelot (USA).zip" />
+  </game>
+  <game name="Skate Boardin' (USA)">
+    <rom name="Skate Boardin' (USA).zip" />
+  </game>
+  <game name="Skeet Shoot (USA)">
+    <rom name="Skeet Shoot (USA).zip" />
+  </game>
+  <game name="Ski Hunt (Europe)">
+    <rom name="Ski Hunt (Europe).zip" />
+  </game>
+  <game name="Ski Run (USA)">
+    <rom name="Ski Run (USA).zip" />
+  </game>
+  <game name="Skiing (USA)">
+    <rom name="Skiing (USA).zip" />
+  </game>
+  <game name="Skindiver (Europe)">
+    <rom name="Skindiver (Europe).zip" />
+  </game>
+  <game name="Sky Diver (Europe)">
+    <rom name="Sky Diver (Europe).zip" />
+  </game>
+  <game name="Sky Diver ~ Dare Diver (USA)">
+    <rom name="Sky Diver ~ Dare Diver (USA).zip" />
+  </game>
+  <game name="Sky Jinks (USA)">
+    <rom name="Sky Jinks (USA).zip" />
+  </game>
+  <game name="Sky Skipper (USA)">
+    <rom name="Sky Skipper (USA).zip" />
+  </game>
+  <game name="Slot Machine ~ Slots (USA)">
+    <rom name="Slot Machine ~ Slots (USA).zip" />
+  </game>
+  <game name="Slot Racers (Europe)">
+    <rom name="Slot Racers (Europe).zip" />
+  </game>
+  <game name="Slot Racers ~ Maze (USA)">
+    <rom name="Slot Racers ~ Maze (USA).zip" />
+  </game>
+  <game name="Smurf - Rescue in Gargamel's Castle (USA)">
+    <rom name="Smurf - Rescue in Gargamel's Castle (USA).zip" />
+  </game>
+  <game name="Smurfs Save the Day (USA)">
+    <rom name="Smurfs Save the Day (USA).zip" />
+  </game>
+  <game name="Snail Against Squirrel (Europe)">
+    <rom name="Snail Against Squirrel (Europe).zip" />
+  </game>
+  <game name="Sneak 'n Peek (USA)">
+    <rom name="Sneak 'n Peek (USA).zip" />
+  </game>
+  <game name="Snoopy and the Red Baron (USA)">
+    <rom name="Snoopy and the Red Baron (USA).zip" />
+  </game>
+  <game name="Solar Fox (USA)">
+    <rom name="Solar Fox (USA).zip" />
+  </game>
+  <game name="Solar Storm (USA)">
+    <rom name="Solar Storm (USA).zip" />
+  </game>
+  <game name="Solaris (USA)">
+    <rom name="Solaris (USA).zip" />
+  </game>
+  <game name="Sorcerer (USA)">
+    <rom name="Sorcerer (USA).zip" />
+  </game>
+  <game name="Sorcerer's Apprentice (USA)">
+    <rom name="Sorcerer's Apprentice (USA).zip" />
+  </game>
+  <game name="Space Attack (USA)">
+    <rom name="Space Attack (USA).zip" />
+  </game>
+  <game name="Space Cavern (USA)">
+    <rom name="Space Cavern (USA).zip" />
+  </game>
+  <game name="Space Invaders (Europe)">
+    <rom name="Space Invaders (Europe).zip" />
+  </game>
+  <game name="Space Invaders (USA)">
+    <rom name="Space Invaders (USA).zip" />
+  </game>
+  <game name="Space Jockey (USA)">
+    <rom name="Space Jockey (USA).zip" />
+  </game>
+  <game name="Space Shuttle - A Journey into Space (USA)">
+    <rom name="Space Shuttle - A Journey into Space (USA).zip" />
+  </game>
+  <game name="Space Tunnel (USA)">
+    <rom name="Space Tunnel (USA).zip" />
+  </game>
+  <game name="Space War (Europe)">
+    <rom name="Space War (Europe).zip" />
+  </game>
+  <game name="Space War ~ Space Combat (USA)">
+    <rom name="Space War ~ Space Combat (USA).zip" />
+  </game>
+  <game name="SpaceMaster X-7 (USA)">
+    <rom name="SpaceMaster X-7 (USA).zip" />
+  </game>
+  <game name="Spacechase (USA)">
+    <rom name="Spacechase (USA).zip" />
+  </game>
+  <game name="Spider Fighter (USA)">
+    <rom name="Spider Fighter (USA).zip" />
+  </game>
+  <game name="Spider Maze (USA)">
+    <rom name="Spider Maze (USA).zip" />
+  </game>
+  <game name="Spider-Man (Europe)">
+    <rom name="Spider-Man (Europe).zip" />
+  </game>
+  <game name="Spider-Man (USA)">
+    <rom name="Spider-Man (USA).zip" />
+  </game>
+  <game name="Spike's Peak (Europe)">
+    <rom name="Spike's Peak (Europe).zip" />
+  </game>
+  <game name="Spike's Peak (USA)">
+    <rom name="Spike's Peak (USA).zip" />
+  </game>
+  <game name="Spitfire Attack (USA)">
+    <rom name="Spitfire Attack (USA).zip" />
+  </game>
+  <game name="Springer (USA)">
+    <rom name="Springer (USA).zip" />
+  </game>
+  <game name="Sprint Master (USA)">
+    <rom name="Sprint Master (USA).zip" />
+  </game>
+  <game name="Spy Hunter (USA)">
+    <rom name="Spy Hunter (USA).zip" />
+  </game>
+  <game name="Squeeze Box (USA)">
+    <rom name="Squeeze Box (USA).zip" />
+  </game>
+  <game name="Squirrel ~ O Esquilo (USA)">
+    <rom name="Squirrel ~ O Esquilo (USA).zip" />
+  </game>
+  <game name="Sssnake (USA)">
+    <rom name="Sssnake (USA).zip" />
+  </game>
+  <game name="Stampede (USA)">
+    <rom name="Stampede (USA).zip" />
+  </game>
+  <game name="Star Fox (USA)">
+    <rom name="Star Fox (USA).zip" />
+  </game>
+  <game name="Star Raiders (USA)">
+    <rom name="Star Raiders (USA).zip" />
+  </game>
+  <game name="Star Ship ~ Outer Space (USA)">
+    <rom name="Star Ship ~ Outer Space (USA).zip" />
+  </game>
+  <game name="Star Strike (USA)">
+    <rom name="Star Strike (USA).zip" />
+  </game>
+  <game name="Star Trek - Strategic Operations Simulator (USA)">
+    <rom name="Star Trek - Strategic Operations Simulator (USA).zip" />
+  </game>
+  <game name="Star Voyager (USA)">
+    <rom name="Star Voyager (USA).zip" />
+  </game>
+  <game name="Star Wars - Jedi Arena (USA)">
+    <rom name="Star Wars - Jedi Arena (USA).zip" />
+  </game>
+  <game name="Star Wars - Return of the Jedi - Death Star Battle (USA)">
+    <rom name="Star Wars - Return of the Jedi - Death Star Battle (USA).zip" />
+  </game>
+  <game name="Star Wars - The Arcade Game (USA)">
+    <rom name="Star Wars - The Arcade Game (USA).zip" />
+  </game>
+  <game name="Star Wars - The Empire Strikes Back (Europe)">
+    <rom name="Star Wars - The Empire Strikes Back (Europe).zip" />
+  </game>
+  <game name="Star Wars - The Empire Strikes Back (USA)">
+    <rom name="Star Wars - The Empire Strikes Back (USA).zip" />
+  </game>
+  <game name="StarMaster (USA)">
+    <rom name="StarMaster (USA).zip" />
+  </game>
+  <game name="Stargunner (USA)">
+    <rom name="Stargunner (USA).zip" />
+  </game>
+  <game name="Steeplechase (USA)">
+    <rom name="Steeplechase (USA).zip" />
+  </game>
+  <game name="Stellar Track (USA)">
+    <rom name="Stellar Track (USA).zip" />
+  </game>
+  <game name="Stone Age (USA)">
+    <rom name="Stone Age (USA).zip" />
+  </game>
+  <game name="Strategy X (USA)">
+    <rom name="Strategy X (USA).zip" />
+  </game>
+  <game name="Strawberry Shortcake - Musical Match-Ups (USA)">
+    <rom name="Strawberry Shortcake - Musical Match-Ups (USA).zip" />
+  </game>
+  <game name="Street Racer - Speedway II (Europe)">
+    <rom name="Street Racer - Speedway II (Europe).zip" />
+  </game>
+  <game name="Street Racer ~ Speedway II (USA)">
+    <rom name="Street Racer ~ Speedway II (USA).zip" />
+  </game>
+  <game name="Stronghold (USA)">
+    <rom name="Stronghold (USA).zip" />
+  </game>
+  <game name="Stunt Man (USA)">
+    <rom name="Stunt Man (USA).zip" />
+  </game>
+  <game name="Sub-Scan (USA)">
+    <rom name="Sub-Scan (USA).zip" />
+  </game>
+  <game name="Submarine Commander (USA)">
+    <rom name="Submarine Commander (USA).zip" />
+  </game>
+  <game name="Subterranea (USA)">
+    <rom name="Subterranea (USA).zip" />
+  </game>
+  <game name="Suicide Mission (USA)">
+    <rom name="Suicide Mission (USA).zip" />
+  </game>
+  <game name="Summer Games (Europe)">
+    <rom name="Summer Games (Europe).zip" />
+  </game>
+  <game name="Summer Games (USA)">
+    <rom name="Summer Games (USA).zip" />
+  </game>
+  <game name="Super Baseball (USA)">
+    <rom name="Super Baseball (USA).zip" />
+  </game>
+  <game name="Super Baseball (USA, Europe) (Atari Anthology)">
+    <rom name="Super Baseball (USA, Europe) (Atari Anthology).zip" />
+  </game>
+  <game name="Super Breakout (Europe)">
+    <rom name="Super Breakout (Europe).zip" />
+  </game>
+  <game name="Super Breakout (USA)">
+    <rom name="Super Breakout (USA).zip" />
+  </game>
+  <game name="Super Challenge Baseball (USA)">
+    <rom name="Super Challenge Baseball (USA).zip" />
+  </game>
+  <game name="Super Challenge Football (USA)">
+    <rom name="Super Challenge Football (USA).zip" />
+  </game>
+  <game name="Super Cobra (USA)">
+    <rom name="Super Cobra (USA).zip" />
+  </game>
+  <game name="Super Football (USA)">
+    <rom name="Super Football (USA).zip" />
+  </game>
+  <game name="Superman (USA)">
+    <rom name="Superman (USA).zip" />
+  </game>
+  <game name="Surfer's Paradise - But Danger Below! (Europe)">
+    <rom name="Surfer's Paradise - But Danger Below! (Europe).zip" />
+  </game>
+  <game name="Surround (Europe)">
+    <rom name="Surround (Europe).zip" />
+  </game>
+  <game name="Surround ~ Chase (USA)">
+    <rom name="Surround ~ Chase (USA).zip" />
+  </game>
+  <game name="Survival Island (USA)">
+    <rom name="Survival Island (USA).zip" />
+  </game>
+  <game name="Survival Run (USA)">
+    <rom name="Survival Run (USA).zip" />
+  </game>
+  <game name="Sweat! The Decathlon Game (USA)">
+    <rom name="Sweat! The Decathlon Game (USA).zip" />
+  </game>
+  <game name="Sword of Saros (USA)">
+    <rom name="Sword of Saros (USA).zip" />
+  </game>
+  <game name="SwordQuest - EarthWorld (USA)">
+    <rom name="SwordQuest - EarthWorld (USA).zip" />
+  </game>
+  <game name="SwordQuest - EarthWorld (USA, Europe) (Atari Anthology)">
+    <rom name="SwordQuest - EarthWorld (USA, Europe) (Atari Anthology).zip" />
+  </game>
+  <game name="SwordQuest - FireWorld (USA)">
+    <rom name="SwordQuest - FireWorld (USA).zip" />
+  </game>
+  <game name="SwordQuest - WaterWorld (USA)">
+    <rom name="SwordQuest - WaterWorld (USA).zip" />
+  </game>
+  <game name="Swordfight (USA)">
+    <rom name="Swordfight (USA).zip" />
+  </game>
+  <game name="TRON - Deadly Discs (USA)">
+    <rom name="TRON - Deadly Discs (USA).zip" />
+  </game>
+  <game name="Tac-Scan (USA)">
+    <rom name="Tac-Scan (USA).zip" />
+  </game>
+  <game name="Tanks but No Tanks (USA)">
+    <rom name="Tanks but No Tanks (USA).zip" />
+  </game>
+  <game name="Tapeworm (USA)">
+    <rom name="Tapeworm (USA).zip" />
+  </game>
+  <game name="Tapper (USA)">
+    <rom name="Tapper (USA).zip" />
+  </game>
+  <game name="Tax Avoiders (USA)">
+    <rom name="Tax Avoiders (USA).zip" />
+  </game>
+  <game name="Taz (USA)">
+    <rom name="Taz (USA).zip" />
+  </game>
+  <game name="Tennis (USA)">
+    <rom name="Tennis (USA).zip" />
+  </game>
+  <game name="Tennis - International Edition (Europe)">
+    <rom name="Tennis - International Edition (Europe).zip" />
+  </game>
+  <game name="Texas Chainsaw Massacre, The (USA)">
+    <rom name="Texas Chainsaw Massacre, The (USA).zip" />
+  </game>
+  <game name="Threshold (USA)">
+    <rom name="Threshold (USA).zip" />
+  </game>
+  <game name="Thunderground (USA)">
+    <rom name="Thunderground (USA).zip" />
+  </game>
+  <game name="Time Pilot (USA)">
+    <rom name="Time Pilot (USA).zip" />
+  </game>
+  <game name="Time Warp (USA)">
+    <rom name="Time Warp (USA).zip" />
+  </game>
+  <game name="Title Match Pro Wrestling (USA)">
+    <rom name="Title Match Pro Wrestling (USA).zip" />
+  </game>
+  <game name="Tomarc the Barbarian (USA)">
+    <rom name="Tomarc the Barbarian (USA).zip" />
+  </game>
+  <game name="Tooth Protectors (USA)">
+    <rom name="Tooth Protectors (USA).zip" />
+  </game>
+  <game name="Towering Inferno (USA)">
+    <rom name="Towering Inferno (USA).zip" />
+  </game>
+  <game name="Track and Field (USA)">
+    <rom name="Track and Field (USA).zip" />
+  </game>
+  <game name="Treasure Below (Europe)">
+    <rom name="Treasure Below (Europe).zip" />
+  </game>
+  <game name="Treasure Island (Europe)">
+    <rom name="Treasure Island (Europe).zip" />
+  </game>
+  <game name="Trick Shot (Europe)">
+    <rom name="Trick Shot (Europe).zip" />
+  </game>
+  <game name="Trick Shot (USA)">
+    <rom name="Trick Shot (USA).zip" />
+  </game>
+  <game name="Tunnel Runner (USA)">
+    <rom name="Tunnel Runner (USA).zip" />
+  </game>
+  <game name="Turmoil (USA)">
+    <rom name="Turmoil (USA).zip" />
+  </game>
+  <game name="Tutankham (USA)">
+    <rom name="Tutankham (USA).zip" />
+  </game>
+  <game name="Universal Chaos (Europe)">
+    <rom name="Universal Chaos (Europe).zip" />
+  </game>
+  <game name="Universal Chaos (USA)">
+    <rom name="Universal Chaos (USA).zip" />
+  </game>
+  <game name="Up 'n Down (USA)">
+    <rom name="Up 'n Down (USA).zip" />
+  </game>
+  <game name="Vanguard (USA)">
+    <rom name="Vanguard (USA).zip" />
+  </game>
+  <game name="Venture (Europe)">
+    <rom name="Venture (Europe).zip" />
+  </game>
+  <game name="Venture (USA)">
+    <rom name="Venture (USA).zip" />
+  </game>
+  <game name="Video Checkers ~ Checkers (USA)">
+    <rom name="Video Checkers ~ Checkers (USA).zip" />
+  </game>
+  <game name="Video Chess (USA)">
+    <rom name="Video Chess (USA).zip" />
+  </game>
+  <game name="Video Jogger (USA)">
+    <rom name="Video Jogger (USA).zip" />
+  </game>
+  <game name="Video Life (USA)">
+    <rom name="Video Life (USA).zip" />
+  </game>
+  <game name="Video Olympics ~ Pong Sports (USA)">
+    <rom name="Video Olympics ~ Pong Sports (USA).zip" />
+  </game>
+  <game name="Video Pinball (Europe)">
+    <rom name="Video Pinball (Europe).zip" />
+  </game>
+  <game name="Video Pinball ~ Arcade Pinball (USA)">
+    <rom name="Video Pinball ~ Arcade Pinball (USA).zip" />
+  </game>
+  <game name="Video Reflex (USA)">
+    <rom name="Video Reflex (USA).zip" />
+  </game>
+  <game name="Vogel Flieh (Europe)">
+    <rom name="Vogel Flieh (Europe).zip" />
+  </game>
+  <game name="Wabbit (USA)">
+    <rom name="Wabbit (USA).zip" />
+  </game>
+  <game name="Walker ~ Schussel, der Polizistenschreck (Europe)">
+    <rom name="Walker ~ Schussel, der Polizistenschreck (Europe).zip" />
+  </game>
+  <game name="Wall Ball (USA)">
+    <rom name="Wall Ball (USA).zip" />
+  </game>
+  <game name="Wall Break (Europe)">
+    <rom name="Wall Break (Europe).zip" />
+  </game>
+  <game name="Wall-Defender (USA)">
+    <rom name="Wall-Defender (USA).zip" />
+  </game>
+  <game name="Warlords (USA)">
+    <rom name="Warlords (USA).zip" />
+  </game>
+  <game name="Warplock (USA)">
+    <rom name="Warplock (USA).zip" />
+  </game>
+  <game name="Wing War (Europe)">
+    <rom name="Wing War (Europe).zip" />
+  </game>
+  <game name="Winter Games (USA)">
+    <rom name="Winter Games (USA).zip" />
+  </game>
+  <game name="Wizard of Wor (USA)">
+    <rom name="Wizard of Wor (USA).zip" />
+  </game>
+  <game name="Word Zapper (USA)">
+    <rom name="Word Zapper (USA).zip" />
+  </game>
+  <game name="World End (USA)">
+    <rom name="World End (USA).zip" />
+  </game>
+  <game name="Worm War I (USA)">
+    <rom name="Worm War I (USA).zip" />
+  </game>
+  <game name="X-Man (USA)">
+    <rom name="X-Man (USA).zip" />
+  </game>
+  <game name="Xenophobe (USA)">
+    <rom name="Xenophobe (USA).zip" />
+  </game>
+  <game name="Yars' Revenge (Europe)">
+    <rom name="Yars' Revenge (Europe).zip" />
+  </game>
+  <game name="Yars' Revenge (USA)">
+    <rom name="Yars' Revenge (USA).zip" />
+  </game>
+  <game name="Z-Tack (USA)">
+    <rom name="Z-Tack (USA).zip" />
+  </game>
+  <game name="Zaxxon (USA)">
+    <rom name="Zaxxon (USA).zip" />
+  </game>
+  <game name="Zoo Fun (USA)">
+    <rom name="Zoo Fun (USA).zip" />
+  </game>
+</datafile>

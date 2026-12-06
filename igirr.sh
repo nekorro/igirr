@@ -1,0 +1,287 @@
+#!/usr/bin/env bash
+# igirr — Archive.org client for MiSTer FPGA.
+set +x
+app_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P) || exit 1
+source "$app_dir/lib/archive.sh"
+source "$app_dir/lib/catalog.sh"
+source "$app_dir/lib/dat.sh"
+source "$app_dir/lib/download.sh"
+source "$app_dir/lib/settings.sh"
+source "$app_dir/lib/browser.sh"
+
+ui() { dialog --stdout --clear --backtitle igirr "$@"; }
+
+menu_login() {
+    local email pass rc=0
+    email=$(ui --inputbox 'Archive.org email' 8 62) || return 1
+    pass=$(ui --passwordbox 'Archive.org password' 8 62) || return 1
+    builtin printf '%s\n' "$pass" | archive_login "$session" "$email" || rc=$?
+    unset pass email
+    case $rc in
+        0) return 0 ;;
+        10) ui --msgbox 'Sign-in denied or an interactive challenge is required.' 8 60 ;;
+        *) ui --msgbox 'Archive.org sign-in could not be completed (network, TLS, or unexpected response).' 8 62 ;;
+    esac
+    return 1
+}
+
+menu_global_settings() {
+    local action
+    local -a systems=()
+    while action=$(ui --menu 'Settings' 12 68 4 credentials 'Archive.org credentials' refresh 'Refresh all catalogs'); do
+        case $action in
+            credentials) menu_login || : ;;
+            refresh)
+                local ids
+                if ids=$(cut -f1 "${IGIRR_SYSTEMS:-$app_dir/data/systems.tsv}") && [[ -n $ids ]]; then
+                    mapfile -t systems <<< "$ids"
+                    menu_refresh_catalogs "${systems[@]}"
+                else
+                    ui --msgbox 'Could not read the system registry.' 8 64 || :
+                fi ;;
+        esac
+    done
+}
+
+menu_roms_folder() {
+    local path
+    path=$(ui --title "$2" --inputbox 'Target folder (absolute path)' 8 72 "$3") || return 1
+    if ! save_roms_folder "$state" "$1" "$path"; then
+        ui --msgbox 'Could not save this folder. Enter an absolute directory path.' 8 67 || :
+        return 1
+    fi
+}
+
+menu_refresh_catalogs() {
+    local id record label question done_count=0 success=0 failed=0 total=$#
+    ((total)) || return 0
+    if ((total == 1)); then
+        record=$(catalog_system "$1") || return 0
+        IFS=$'\t' read -r _ label _ <<< "$record"
+        question="Refresh the catalog for $label?"
+    else
+        question="Refresh all $total catalogs?"
+    fi
+    ui --yesno "$question" 8 72 || return 0
+    for id; do
+        if ! record=$(catalog_system "$id"); then
+            failed=$((failed+1)); done_count=$((done_count+1)); continue
+        fi
+        IFS=$'\t' read -r _ label _ <<< "$record"
+        done_count=$((done_count+1))
+        ui --infobox "Refreshing $done_count/$total: $label" 7 72 || :
+        if with_login_retry catalog_refresh "$session" "$id" "$state/cache"; then
+            success=$((success+1))
+        else
+            failed=$((failed+1))
+        fi
+    done
+    ui --msgbox "Catalogs refreshed: $success; failed: $failed." 8 64 || :
+}
+
+menu_category() {
+    local category=$1 id label dest group picked rc focus= record
+    local -a entries=() default=()
+    while IFS=$'\t' read -r id label _ _ dest group; do
+        if [[ $group == "$category" ]]; then entries+=("$id" "$label"); fi
+    done < "${IGIRR_SYSTEMS:-$app_dir/data/systems.tsv}"
+    ((${#entries[@]})) || return 0
+    while :; do
+        rc=0; default=(); [[ -z $focus ]] || default=(--default-item "$focus")
+        picked=$(ui "${default[@]}" --ok-label Select --extra-button --extra-label 'Target folder' \
+            --help-button --help-label Refresh --help-tags --no-cancel \
+            --menu "${category^}s | Esc: back" 0 0 0 "${entries[@]}") || rc=$?
+        case $rc in 0|3) ;; 2) picked=${picked#HELP } ;; *) break ;; esac
+        record=$(catalog_system "$picked") || continue
+        IFS=$'\t' read -r id label _ _ dest group <<< "$record"
+        [[ $group == "$category" ]] || continue
+        focus=$id
+        case $rc in
+            0) menu_system "$id" ;;
+            2) menu_refresh_catalogs "$id" ;;
+            3) menu_roms_folder "$id" "$label" "$(roms_folder "$state" "$id" "$dest")" || : ;;
+        esac
+    done
+}
+
+menu_main() {
+    local action rc focus=console
+    while :; do
+        rc=0
+        action=$(ui --default-item "$focus" --ok-label Select --extra-button --extra-label Settings \
+            --cancel-label Quit --menu 'Choose a category' 12 60 4 console Consoles computer Computers) || rc=$?
+        if [[ $action == console || $action == computer ]]; then focus=$action; fi
+        case $rc in
+            0) menu_category "$focus" ;;
+            3) menu_global_settings ;;
+            *) break ;;
+        esac
+    done
+}
+
+with_login_retry() {
+    local rc=0
+    "$@" || rc=$?
+    if [[ $rc == 12 && ! -s $session/cookies ]] &&
+       ui --yesno 'Archive.org requires sign-in. Enter credentials now?' 8 68 &&
+       menu_login; then
+        "$@"
+    else
+        return "$rc"
+    fi
+}
+
+download_status() {
+    case $1 in
+        0) printf 'saved' ;;
+        12) printf 'Archive.org denied access to the file (HTTP 401/403)' ;;
+        13) printf 'local write failed' ;;
+        20) printf 'already present' ;;
+        21) printf 'invalid file, path, archive, or checksum' ;;
+        *) printf 'network or Archive.org download failure' ;;
+    esac
+}
+
+menu_download_selected() {
+    if ((${#selected[@]} == 0)); then
+        ui --msgbox 'No games selected.' 7 55 || :
+        return 0
+    fi
+    ui --yesno "${#selected[@]} selected. Download to $dest?" 8 72 || return 0
+    local done_count=0 skip_count=0 failed=0 rc row i
+    for i in "${!rows[@]}"; do
+        [[ ${selected[$i]+set} ]] || continue
+        row=${rows[i]}
+        ui --infobox "Downloading: ${row%%$'\t'*}" 7 72 || :
+        rc=0; with_login_retry download_row "$session" "$system" "$row" "$dest" || rc=$?
+        case $rc in
+            0) done_count=$((done_count+1)) ;;
+            20) skip_count=$((skip_count+1)) ;;
+            *) failed=$((failed+1)); ui --msgbox "${row%%$'\t'*}: $(download_status "$rc")" 8 76 || :
+               [[ $rc != 12 ]] || break ;;
+        esac
+    done
+    ui --msgbox "Saved: $done_count; already present: $skip_count; failed: $failed." 8 68 || :
+}
+
+menu_system() (
+    local system=$1 record label dest catalog file filtered stats rc picks active_dat= query= needle=
+    local i id toggle filter_label search_label name mark offset=0 end count navigation view catalog_snapshot view_dirty=1
+    local -a rows visible args
+    local -A selected=()
+    record=$(catalog_system "$system") || return 1
+    IFS=$'\t' read -r _ label _ _ dest _ <<< "$record"
+    dest=$(roms_folder "$state" "$system" "$dest")
+    catalog=$state/cache/$system.tsv
+    if [[ ! -s $catalog ]]; then
+        ui --infobox "Loading the $label catalog…" 7 70 || :
+        rc=0; with_login_retry catalog_refresh "$session" "$system" "$state/cache" || rc=$?
+        if ((rc)); then ui --msgbox "Catalog: $(download_status "$rc")" 8 68 || :; return 0; fi
+    fi
+    view=$(mktemp -d "$session/view.XXXXXX") || return 1
+    trap 'rm -rf -- "$view"' EXIT
+    catalog_snapshot=$view/catalog.tsv
+    if ! cp -- "$catalog" "$catalog_snapshot"; then
+        ui --msgbox 'Could not open the catalog.' 8 60 || :
+        return 0
+    fi
+    catalog=$catalog_snapshot; file=$catalog; filtered=$view/filtered.tsv
+    while :; do
+        if ((view_dirty)); then
+            mapfile -t rows < "$file" || return 1
+            visible=()
+            for i in "${!rows[@]}"; do
+                name=${rows[i]%%$'\t'*}
+                if [[ ${name,,} == *"$needle"* ]]; then visible+=("$i"); fi
+            done
+            count=${#visible[@]}
+            view_dirty=0
+        fi
+        if ((offset >= count)); then offset=0; fi
+        end=$((offset+200)); if ((end > count)); then end=$count; fi
+        args=()
+        if ((offset)); then args+=(prev 'Previous page (mark then press Download)' off); fi
+        for ((i=offset; i<end; i++)); do
+            id=${visible[i]}
+            mark=off; [[ ! ${selected[$id]+set} ]] || mark=on
+            name=${rows[id]%%$'\t'*}
+            [[ $name != --* ]] || name=" $name"
+            args+=("$id" "$name" "$mark")
+        done
+        if ((end < count)); then args+=(next 'Next page (mark then press Download)' off); fi
+        ((${#args[@]})) || args=(empty 'No matching games' off)
+        toggle='Select all'; if ((${#selected[@]})); then toggle='Clear selection'; fi
+        filter_label=Filter; [[ -z $active_dat ]] || filter_label='Clear filter'
+        search_label=Search; [[ -z $query ]] || search_label='Clear search'
+        rc=0
+        picks=$(ui --ok-label Download --extra-button --extra-label "$search_label" \
+            --help-button --help-label "$toggle" --help-tags --help-status \
+            --cancel-label "$filter_label" --separate-output --no-tags \
+            --checklist "$label — $count files | Space: mark, Esc: back" 0 0 0 "${args[@]}") || rc=$?
+        navigation=
+        case $rc in
+            0|2|3)
+                if ((rc == 2)); then picks=${picks#*$'\n'}; fi
+                local -A page=()
+                for ((i=offset; i<end; i++)); do
+                    id=${visible[i]}; page[$id]=1; unset 'selected[$id]'
+                done
+                while IFS= read -r id; do
+                    case $id in
+                        prev|next) navigation=$id ;;
+                        *) if [[ $id =~ ^(0|[1-9][0-9]{0,8})$ && ${page[$id]+set} ]]; then selected[$id]=1; fi ;;
+                    esac
+                done <<< "$picks" ;;
+            1) ;;
+            *) break ;;
+        esac
+        case $rc in
+            0)
+                case $navigation in
+                    prev) if ((offset)); then offset=$((offset-200)); fi ;;
+                    next) if ((end < count)); then offset=$end; fi ;;
+                    *) menu_download_selected ;;
+                esac ;;
+            2) if [[ $toggle == 'Clear selection' ]]; then selected=(); else for i in "${visible[@]}"; do selected[$i]=1; done; fi ;;
+            3)
+                if [[ -n $query ]]; then query=; else
+                    picks=$(ui --title "$label" --inputbox 'Search by game name (case-insensitive)' 8 72) || continue
+                    [[ -n $picks ]] || continue
+                    query=$picks
+                fi
+                needle=${query,,}; offset=0; selected=(); view_dirty=1 ;;
+            1)
+                if [[ -n $active_dat ]]; then
+                    active_dat=; file=$catalog; offset=0; selected=(); view_dirty=1
+                else
+                    picks=$(pick_dat "$dest") || continue
+                    if stats=$(dat_filter "$picks" "$catalog" "$filtered"); then
+                        file=$filtered; active_dat=$picks; offset=0; selected=(); view_dirty=1
+                        ui --msgbox "Matches: $(awk 'END {print NR+0}' "$file") files.\n$stats" 9 74 || :
+                    else
+                        ui --msgbox 'Cannot read this Logiqx DAT/fixdat file.' 8 62 || :
+                    fi
+                fi ;;
+        esac
+    done
+)
+
+main() {
+    local tool
+    for tool in curl jq dialog xmllint unzip 7zr stat sha1sum; do
+        command -v "$tool" >/dev/null || { printf 'Missing dependency: %s\n' "$tool" >&2; return 1; }
+    done
+    state=/media/fat/Scripts/.config/igirr
+    # Keep settings and cache from existing installs.
+    if [[ ! -e $state && -d ${state}r ]]; then state=${state}r; fi
+    umask 077
+    session=$(mktemp -d /tmp/igirr.XXXXXX) || return 1
+    trap 'rm -rf -- "$session"' EXIT
+    trap 'exit 130' INT
+    trap 'exit 143' TERM HUP
+    mkdir -p -- "$state/cache" || return 1
+    menu_main
+    return 0
+}
+
+if [[ ${BASH_SOURCE[0]} == "$0" ]]; then main "$@"; fi

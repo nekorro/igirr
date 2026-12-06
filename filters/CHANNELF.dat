@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>CHANNELF USA - Japan - Europe 1G1R</name>
+    <description>Fairchild Channel F; No-Intro 20120223-000000; Igir 5.8.1 selection</description>
+  </header>
+  <game name="Alien Invasion (USA)">
+    <rom name="Alien Invasion (USA).zip" />
+  </game>
+  <game name="Backgammon, Acey-Deucey (USA)">
+    <rom name="Backgammon, Acey-Deucey (USA).zip" />
+  </game>
+  <game name="Baseball (USA)">
+    <rom name="Baseball (USA).zip" />
+  </game>
+  <game name="Bowling (USA)">
+    <rom name="Bowling (USA).zip" />
+  </game>
+  <game name="Casino Poker (USA)">
+    <rom name="Casino Poker (USA).zip" />
+  </game>
+  <game name="Checkers (USA)">
+    <rom name="Checkers (USA).zip" />
+  </game>
+  <game name="Demonstration Cartridge (USA)">
+    <rom name="Demonstration Cartridge (USA).zip" />
+  </game>
+  <game name="Demonstration Cartridge 2 (USA)">
+    <rom name="Demonstration Cartridge 2 (USA).zip" />
+  </game>
+  <game name="Desert Fox, Shooting Gallery (USA)">
+    <rom name="Desert Fox, Shooting Gallery (USA).zip" />
+  </game>
+  <game name="Dodge It (USA)">
+    <rom name="Dodge It (USA).zip" />
+  </game>
+  <game name="Drag Race (USA)">
+    <rom name="Drag Race (USA).zip" />
+  </game>
+  <game name="Galactic Space Wars, Lunar Lander (USA)">
+    <rom name="Galactic Space Wars, Lunar Lander (USA).zip" />
+  </game>
+  <game name="Hangman (USA)">
+    <rom name="Hangman (USA).zip" />
+  </game>
+  <game name="Maze, Jailbreak, Blind-man's-bluff, Trailblazer (USA)">
+    <rom name="Maze, Jailbreak, Blind-man's-bluff, Trailblazer (USA).zip" />
+  </game>
+  <game name="Memory Match 1 &amp; 2 (USA)">
+    <rom name="Memory Match 1 &amp; 2 (USA).zip" />
+  </game>
+  <game name="Pinball Challenge (USA)">
+    <rom name="Pinball Challenge (USA).zip" />
+  </game>
+  <game name="Pro Football (USA)">
+    <rom name="Pro Football (USA).zip" />
+  </game>
+  <game name="Robot War, Torpedo Alley (USA)">
+    <rom name="Robot War, Torpedo Alley (USA).zip" />
+  </game>
+  <game name="Slot Machine (USA)">
+    <rom name="Slot Machine (USA).zip" />
+  </game>
+  <game name="Sonar Search (USA)">
+    <rom name="Sonar Search (USA).zip" />
+  </game>
+  <game name="Space War (USA)">
+    <rom name="Space War (USA).zip" />
+  </game>
+  <game name="Spitfire (USA)">
+    <rom name="Spitfire (USA).zip" />
+  </game>
+  <game name="Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle (USA)">
+    <rom name="Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle (USA).zip" />
+  </game>
+  <game name="Video Blackjack (USA)">
+    <rom name="Video Blackjack (USA).zip" />
+  </game>
+  <game name="Video Whizball (USA)">
+    <rom name="Video Whizball (USA).zip" />
+  </game>
+</datafile>

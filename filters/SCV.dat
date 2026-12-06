@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>SCV USA - Japan - Europe 1G1R</name>
+    <description>Epoch Super Cassette Vision; No-Intro 20250612-221105; Igir 5.8.1 selection</description>
+  </header>
+  <game name="Astro Wars - Invaders from Space (Japan, France) (En)">
+    <rom name="Astro Wars - Invaders from Space (Japan, France) (En).zip" />
+  </game>
+  <game name="Astro Wars II - Battle in Galaxy (Japan) (En)">
+    <rom name="Astro Wars II - Battle in Galaxy (Japan) (En).zip" />
+  </game>
+  <game name="Basic Nyuumon (Japan) (En)">
+    <rom name="Basic Nyuumon (Japan) (En).zip" />
+  </game>
+  <game name="Boulder Dash (Japan) (En)">
+    <rom name="Boulder Dash (Japan) (En).zip" />
+  </game>
+  <game name="Comic Circus (Japan) (En)">
+    <rom name="Comic Circus (Japan) (En).zip" />
+  </game>
+  <game name="Dragon Ball - Dragon Dai Hikyou (Japan) (En)">
+    <rom name="Dragon Ball - Dragon Dai Hikyou (Japan) (En).zip" />
+  </game>
+  <game name="Dragon Slayer (Japan) (En)">
+    <rom name="Dragon Slayer (Japan) (En).zip" />
+  </game>
+  <game name="Elevator Fight (Japan) (En)">
+    <rom name="Elevator Fight (Japan) (En).zip" />
+  </game>
+  <game name="Lupin Sansei (Japan) (En)">
+    <rom name="Lupin Sansei (Japan) (En).zip" />
+  </game>
+  <game name="Mappy (Japan) (En)">
+    <rom name="Mappy (Japan) (En).zip" />
+  </game>
+  <game name="Milky Princess (Japan) (En)">
+    <rom name="Milky Princess (Japan) (En).zip" />
+  </game>
+  <game name="Miner 2049er (Japan) (En)">
+    <rom name="Miner 2049er (Japan) (En).zip" />
+  </game>
+  <game name="Nebula (Japan) (En) (Alt)">
+    <rom name="Nebula (Japan) (En) (Alt).zip" />
+  </game>
+  <game name="Nebula (Japan) (En)">
+    <rom name="Nebula (Japan) (En).zip" />
+  </game>
+  <game name="Pole Position II (Japan) (En)">
+    <rom name="Pole Position II (Japan) (En).zip" />
+  </game>
+  <game name="Pop &amp; Chips (Japan) (En)">
+    <rom name="Pop &amp; Chips (Japan) (En).zip" />
+  </game>
+  <game name="Professional Wrestling (Japan) (En)">
+    <rom name="Professional Wrestling (Japan) (En).zip" />
+  </game>
+  <game name="Punch Boy (Japan) (En)">
+    <rom name="Punch Boy (Japan) (En).zip" />
+  </game>
+  <game name="Real Graphic Mahjongg (Japan)">
+    <rom name="Real Graphic Mahjongg (Japan).zip" />
+  </game>
+  <game name="Sansupyuta (Japan) (En)">
+    <rom name="Sansupyuta (Japan) (En).zip" />
+  </game>
+  <game name="Shougi Nyuumon (Japan)">
+    <rom name="Shougi Nyuumon (Japan).zip" />
+  </game>
+  <game name="Sky Kid (Japan) (En)">
+    <rom name="Sky Kid (Japan) (En).zip" />
+  </game>
+  <game name="Super Baseball (Japan) (En)">
+    <rom name="Super Baseball (Japan) (En).zip" />
+  </game>
+  <game name="Super Golf (Japan) (En)">
+    <rom name="Super Golf (Japan) (En).zip" />
+  </game>
+  <game name="Super Soccer (Japan) (En)">
+    <rom name="Super Soccer (Japan) (En).zip" />
+  </game>
+  <game name="Ton Ton Ball (Japan) (En)">
+    <rom name="Ton Ton Ball (Japan) (En).zip" />
+  </game>
+  <game name="Wai Wai Monster Land (Japan) (En)">
+    <rom name="Wai Wai Monster Land (Japan) (En).zip" />
+  </game>
+  <game name="Wheelie Racer (Japan, France) (En)">
+    <rom name="Wheelie Racer (Japan, France) (En).zip" />
+  </game>
+</datafile>

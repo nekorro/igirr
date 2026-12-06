@@ -1,0 +1,457 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>MSX2 USA - Japan - Europe 1G1R</name>
+    <description>Microsoft MSX2; No-Intro 20260124-112728; Igir 5.8.1 selection</description>
+  </header>
+  <game name="1942 (Japan)">
+    <rom name="1942 (Japan).zip" />
+  </game>
+  <game name="A Ressha de Ikou MSX (Japan)">
+    <rom name="A Ressha de Ikou MSX (Japan).zip" />
+  </game>
+  <game name="AcroJet (Japan)">
+    <rom name="AcroJet (Japan).zip" />
+  </game>
+  <game name="Aleste (Japan)">
+    <rom name="Aleste (Japan).zip" />
+  </game>
+  <game name="Alges no Yoku (Japan)">
+    <rom name="Alges no Yoku (Japan).zip" />
+  </game>
+  <game name="American Soccer (Japan)">
+    <rom name="American Soccer (Japan).zip" />
+  </game>
+  <game name="Aoki Ookami to Shiroki Mejika - Genchou Hishi (Japan)">
+    <rom name="Aoki Ookami to Shiroki Mejika - Genchou Hishi (Japan).zip" />
+  </game>
+  <game name="Aoki Ookami to Shiroki Mejika - Genghis Khan (Japan)">
+    <rom name="Aoki Ookami to Shiroki Mejika - Genghis Khan (Japan).zip" />
+  </game>
+  <game name="Arctic - Active Rail Playing (Japan)">
+    <rom name="Arctic - Active Rail Playing (Japan).zip" />
+  </game>
+  <game name="Arkanoid II - Revenge of Doh (Japan)">
+    <rom name="Arkanoid II - Revenge of Doh (Japan).zip" />
+  </game>
+  <game name="AshGuine - Densetsu no Seisenshi (Japan)">
+    <rom name="AshGuine - Densetsu no Seisenshi (Japan).zip" />
+  </game>
+  <game name="AshGuine Story II - Kokuu no Gajou (Japan)">
+    <rom name="AshGuine Story II - Kokuu no Gajou (Japan).zip" />
+  </game>
+  <game name="AshGuine Story III - Fukushuu no Honoo (Japan)">
+    <rom name="AshGuine Story III - Fukushuu no Honoo (Japan).zip" />
+  </game>
+  <game name="Bubble Bobble (Japan)">
+    <rom name="Bubble Bobble (Japan).zip" />
+  </game>
+  <game name="Cockpit, The (Japan)">
+    <rom name="Cockpit, The (Japan).zip" />
+  </game>
+  <game name="Contra (Japan) (Wii U Virtual Console)">
+    <rom name="Contra (Japan) (Wii U Virtual Console).zip" />
+  </game>
+  <game name="Crimson (Japan)">
+    <rom name="Crimson (Japan).zip" />
+  </game>
+  <game name="Daikoukai Jidai (Japan)">
+    <rom name="Daikoukai Jidai (Japan).zip" />
+  </game>
+  <game name="Daisenryaku (Japan)">
+    <rom name="Daisenryaku (Japan).zip" />
+  </game>
+  <game name="Darwin 4078 (Japan)">
+    <rom name="Darwin 4078 (Japan).zip" />
+  </game>
+  <game name="Deep Forest (Japan)">
+    <rom name="Deep Forest (Japan).zip" />
+  </game>
+  <game name="Dires - Giger Loop (Japan)">
+    <rom name="Dires - Giger Loop (Japan).zip" />
+  </game>
+  <game name="Double Vision (Japan)">
+    <rom name="Double Vision (Japan).zip" />
+  </game>
+  <game name="Dragon Buster (Japan)">
+    <rom name="Dragon Buster (Japan).zip" />
+  </game>
+  <game name="Dragon Quest (Japan)">
+    <rom name="Dragon Quest (Japan).zip" />
+  </game>
+  <game name="Dragon Quest II (Japan)">
+    <rom name="Dragon Quest II (Japan).zip" />
+  </game>
+  <game name="Dragon Slayer IV - Drasle Family (Japan)">
+    <rom name="Dragon Slayer IV - Drasle Family (Japan).zip" />
+  </game>
+  <game name="Dragon Slayer Jr. - Romancia (Japan)">
+    <rom name="Dragon Slayer Jr. - Romancia (Japan).zip" />
+  </game>
+  <game name="Druid (Japan)">
+    <rom name="Druid (Japan).zip" />
+  </game>
+  <game name="Dynamite Bowl (Japan)">
+    <rom name="Dynamite Bowl (Japan).zip" />
+  </game>
+  <game name="Eidolon, The (Europe)">
+    <rom name="Eidolon, The (Europe).zip" />
+  </game>
+  <game name="Elthlead (Japan)">
+    <rom name="Elthlead (Japan).zip" />
+  </game>
+  <game name="Empereur, L' (Japan)">
+    <rom name="Empereur, L' (Japan).zip" />
+  </game>
+  <game name="Europe Sensen (Japan)">
+    <rom name="Europe Sensen (Japan).zip" />
+  </game>
+  <game name="F-15 Strike Eagle (Japan)">
+    <rom name="F-15 Strike Eagle (Japan).zip" />
+  </game>
+  <game name="Famicle Parodic (Japan)">
+    <rom name="Famicle Parodic (Japan).zip" />
+  </game>
+  <game name="Family Billiards (Japan)">
+    <rom name="Family Billiards (Japan).zip" />
+  </game>
+  <game name="Family Boxing - MSX Title Match (Japan)">
+    <rom name="Family Boxing - MSX Title Match (Japan).zip" />
+  </game>
+  <game name="Fantasy Zone II - The Tears of Opa-Opa (Japan)">
+    <rom name="Fantasy Zone II - The Tears of Opa-Opa (Japan).zip" />
+  </game>
+  <game name="Final Mystery Murder Club - Satsujin Club (Japan)">
+    <rom name="Final Mystery Murder Club - Satsujin Club (Japan).zip" />
+  </game>
+  <game name="Fire Ball (Japan)">
+    <rom name="Fire Ball (Japan).zip" />
+  </game>
+  <game name="Fleet Commander II - Koukon no Kaiiki (Japan)">
+    <rom name="Fleet Commander II - Koukon no Kaiiki (Japan).zip" />
+  </game>
+  <game name="Gakuen Monogatari - High School Story (Japan)">
+    <rom name="Gakuen Monogatari - High School Story (Japan).zip" />
+  </game>
+  <game name="Gambler Jiko Chuushinha 2 - Jishou! Kyougou Janshi Hen (Japan)">
+    <rom name="Gambler Jiko Chuushinha 2 - Jishou! Kyougou Janshi Hen (Japan).zip" />
+  </game>
+  <game name="Ganbare Goemon! - Karakuri Douchuu (Japan) (Wii U Virtual Console)">
+    <rom name="Ganbare Goemon! - Karakuri Douchuu (Japan) (Wii U Virtual Console).zip" />
+  </game>
+  <game name="Garakuta (Japan)">
+    <rom name="Garakuta (Japan).zip" />
+  </game>
+  <game name="Garyuu Ou (Japan)">
+    <rom name="Garyuu Ou (Japan).zip" />
+  </game>
+  <game name="Gekitotsu Pennant Race - Pro Yakyuu, The (Japan)">
+    <rom name="Gekitotsu Pennant Race - Pro Yakyuu, The (Japan).zip" />
+  </game>
+  <game name="Gekitotsu Pennant Race 2 (Japan) (English Menu)">
+    <rom name="Gekitotsu Pennant Race 2 (Japan) (English Menu).zip" />
+  </game>
+  <game name="Girly Block (Japan)">
+    <rom name="Girly Block (Japan).zip" />
+  </game>
+  <game name="Hacker (Japan)">
+    <rom name="Hacker (Japan).zip" />
+  </game>
+  <game name="Hai no Majutsushi (Japan)">
+    <rom name="Hai no Majutsushi (Japan).zip" />
+  </game>
+  <game name="Hal Note (Japan)">
+    <rom name="Hal Note (Japan).zip" />
+  </game>
+  <game name="Han Seimei Senki Andorogynus (Japan)">
+    <rom name="Han Seimei Senki Andorogynus (Japan).zip" />
+  </game>
+  <game name="Hard Ball (Japan)">
+    <rom name="Hard Ball (Japan).zip" />
+  </game>
+  <game name="Heroes of the Lance (Japan)">
+    <rom name="Heroes of the Lance (Japan).zip" />
+  </game>
+  <game name="Higemaru Makai Shima - Nanatsu no Shima Daibouken (Japan)">
+    <rom name="Higemaru Makai Shima - Nanatsu no Shima Daibouken (Japan).zip" />
+  </game>
+  <game name="High School! Kimengumi (Japan)">
+    <rom name="High School! Kimengumi (Japan).zip" />
+  </game>
+  <game name="Hinotori - Houou Hen (Japan)">
+    <rom name="Hinotori - Houou Hen (Japan).zip" />
+  </game>
+  <game name="Hole in One Special (Japan)">
+    <rom name="Hole in One Special (Japan).zip" />
+  </game>
+  <game name="Hydlide 3 - The Space Memories (Japan)">
+    <rom name="Hydlide 3 - The Space Memories (Japan).zip" />
+  </game>
+  <game name="Ide Yousuke Meijin no Jissen Mahjong (Japan)">
+    <rom name="Ide Yousuke Meijin no Jissen Mahjong (Japan).zip" />
+  </game>
+  <game name="Ikari (Japan)">
+    <rom name="Ikari (Japan).zip" />
+  </game>
+  <game name="Inemuriryuu Asada Tetsuya no A-kyuu Mahjong (Japan)">
+    <rom name="Inemuriryuu Asada Tetsuya no A-kyuu Mahjong (Japan).zip" />
+  </game>
+  <game name="Inindou - Datou Nobunaga (Japan)">
+    <rom name="Inindou - Datou Nobunaga (Japan).zip" />
+  </game>
+  <game name="Ishin no Arashi (Japan)">
+    <rom name="Ishin no Arashi (Japan).zip" />
+  </game>
+  <game name="Jansei (Japan)">
+    <rom name="Jansei (Japan).zip" />
+  </game>
+  <game name="Kempelen Chess (Japan)">
+    <rom name="Kempelen Chess (Japan).zip" />
+  </game>
+  <game name="Kiki Kaikai (Japan)">
+    <rom name="Kiki Kaikai (Japan).zip" />
+  </game>
+  <game name="King Kong 2 - Yomigaeru Densetsu (Japan)">
+    <rom name="King Kong 2 - Yomigaeru Densetsu (Japan).zip" />
+  </game>
+  <game name="Kisei (Japan)">
+    <rom name="Kisei (Japan).zip" />
+  </game>
+  <game name="Kitahei (Japan)">
+    <rom name="Kitahei (Japan).zip" />
+  </game>
+  <game name="Koronis Rift (Europe)">
+    <rom name="Koronis Rift (Europe).zip" />
+  </game>
+  <game name="Labyrinth (Japan)">
+    <rom name="Labyrinth (Japan).zip" />
+  </game>
+  <game name="Lupin Sansei - Babylon no Ougon Densetsu (Japan)">
+    <rom name="Lupin Sansei - Babylon no Ougon Densetsu (Japan).zip" />
+  </game>
+  <game name="Lupin Sansei - Cagliostro no Shiro (Japan)">
+    <rom name="Lupin Sansei - Cagliostro no Shiro (Japan).zip" />
+  </game>
+  <game name="Mad Rider (Japan)">
+    <rom name="Mad Rider (Japan).zip" />
+  </game>
+  <game name="Maison Ikkoku - Kanketsu Hen - Sayonara, Soshite... (Japan)">
+    <rom name="Maison Ikkoku - Kanketsu Hen - Sayonara, Soshite... (Japan).zip" />
+  </game>
+  <game name="Maison Ikkoku - Omoide no Photograph (Japan)">
+    <rom name="Maison Ikkoku - Omoide no Photograph (Japan).zip" />
+  </game>
+  <game name="Malaya no Hibou (Japan)">
+    <rom name="Malaya no Hibou (Japan).zip" />
+  </game>
+  <game name="Metal Gear (Japan)">
+    <rom name="Metal Gear (Japan).zip" />
+  </game>
+  <game name="Metal Gear 2 - Solid Snake (Japan)">
+    <rom name="Metal Gear 2 - Solid Snake (Japan).zip" />
+  </game>
+  <game name="Mirai (Japan)">
+    <rom name="Mirai (Japan).zip" />
+  </game>
+  <game name="Mississippi Satsujinjiken (Japan)">
+    <rom name="Mississippi Satsujinjiken (Japan).zip" />
+  </game>
+  <game name="Moero!! Nettou Yakyuu '88 (Japan)">
+    <rom name="Moero!! Nettou Yakyuu '88 (Japan).zip" />
+  </game>
+  <game name="Monmon Kaibutsu (Japan)">
+    <rom name="Monmon Kaibutsu (Japan).zip" />
+  </game>
+  <game name="Nekketsu Juudou (Japan)">
+    <rom name="Nekketsu Juudou (Japan).zip" />
+  </game>
+  <game name="Ninja-kun - Asura no Shou (Japan)">
+    <rom name="Ninja-kun - Asura no Shou (Japan).zip" />
+  </game>
+  <game name="Nobunaga no Yabou - Bushou Fuuun Roku (Japan)">
+    <rom name="Nobunaga no Yabou - Bushou Fuuun Roku (Japan).zip" />
+  </game>
+  <game name="Nobunaga no Yabou - Sengoku Gunyuuden (Japan)">
+    <rom name="Nobunaga no Yabou - Sengoku Gunyuuden (Japan).zip" />
+  </game>
+  <game name="Nobunaga no Yabou - Zenkoku Ban (Japan)">
+    <rom name="Nobunaga no Yabou - Zenkoku Ban (Japan).zip" />
+  </game>
+  <game name="Ogre (Japan)">
+    <rom name="Ogre (Japan).zip" />
+  </game>
+  <game name="Ouke no Tani - El Giza no Fuuin (Japan)">
+    <rom name="Ouke no Tani - El Giza no Fuuin (Japan).zip" />
+  </game>
+  <game name="Out Run (Japan)">
+    <rom name="Out Run (Japan).zip" />
+  </game>
+  <game name="Pac-Mania (Japan)">
+    <rom name="Pac-Mania (Japan).zip" />
+  </game>
+  <game name="Pachi Pro Densetsu (Japan)">
+    <rom name="Pachi Pro Densetsu (Japan).zip" />
+  </game>
+  <game name="Penguin-kun Wars 2 (Japan)">
+    <rom name="Penguin-kun Wars 2 (Japan).zip" />
+  </game>
+  <game name="Predator (Japan)">
+    <rom name="Predator (Japan).zip" />
+  </game>
+  <game name="Pro Yakyuu Family Stadium - Pennant Race (Japan)">
+    <rom name="Pro Yakyuu Family Stadium - Pennant Race (Japan).zip" />
+  </game>
+  <game name="Pro Yakyuu Fan - Telenet Stadium (Japan)">
+    <rom name="Pro Yakyuu Fan - Telenet Stadium (Japan).zip" />
+  </game>
+  <game name="Professional Mahjong Gokuu (Japan)">
+    <rom name="Professional Mahjong Gokuu (Japan).zip" />
+  </game>
+  <game name="Project A2 - Shijousaidai no Hyouteki (Japan)">
+    <rom name="Project A2 - Shijousaidai no Hyouteki (Japan).zip" />
+  </game>
+  <game name="Quarth (Japan) (Wii U Virtual Console)">
+    <rom name="Quarth (Japan) (Wii U Virtual Console).zip" />
+  </game>
+  <game name="Quinpl (Japan)">
+    <rom name="Quinpl (Japan).zip" />
+  </game>
+  <game name="Rastan Saga (Japan)">
+    <rom name="Rastan Saga (Japan).zip" />
+  </game>
+  <game name="Relics (Japan)">
+    <rom name="Relics (Japan).zip" />
+  </game>
+  <game name="Replicart (Japan)">
+    <rom name="Replicart (Japan).zip" />
+  </game>
+  <game name="Return of Ishtar, The (Japan)">
+    <rom name="Return of Ishtar, The (Japan).zip" />
+  </game>
+  <game name="Return of Jelda (Japan)">
+    <rom name="Return of Jelda (Japan).zip" />
+  </game>
+  <game name="Rick to Mick no Daibouken (Japan)">
+    <rom name="Rick to Mick no Daibouken (Japan).zip" />
+  </game>
+  <game name="Royal Blood (Japan)">
+    <rom name="Royal Blood (Japan).zip" />
+  </game>
+  <game name="Sangokushi (Japan)">
+    <rom name="Sangokushi (Japan).zip" />
+  </game>
+  <game name="Sangokushi II (Japan)">
+    <rom name="Sangokushi II (Japan).zip" />
+  </game>
+  <game name="Scramble Formation (Japan)">
+    <rom name="Scramble Formation (Japan).zip" />
+  </game>
+  <game name="Seikima II Special - Akuma no Gyakushuu (Japan)">
+    <rom name="Seikima II Special - Akuma no Gyakushuu (Japan).zip" />
+  </game>
+  <game name="Shanghai (Japan)">
+    <rom name="Shanghai (Japan).zip" />
+  </game>
+  <game name="Shiryou Sensen - War of the Dead (Japan)">
+    <rom name="Shiryou Sensen - War of the Dead (Japan).zip" />
+  </game>
+  <game name="Space Manbow (Japan) (Wii U Virtual Console)">
+    <rom name="Space Manbow (Japan) (Wii U Virtual Console).zip" />
+  </game>
+  <game name="Star Virgin (Japan)">
+    <rom name="Star Virgin (Japan).zip" />
+  </game>
+  <game name="Strategic Mars (Japan)">
+    <rom name="Strategic Mars (Japan).zip" />
+  </game>
+  <game name="Suikoden - Tenmei no Chikai (Japan)">
+    <rom name="Suikoden - Tenmei no Chikai (Japan).zip" />
+  </game>
+  <game name="Super Daisenryaku (Japan)">
+    <rom name="Super Daisenryaku (Japan).zip" />
+  </game>
+  <game name="Super Load Runner (Japan)">
+    <rom name="Super Load Runner (Japan).zip" />
+  </game>
+  <game name="Super Rambo Special (Japan)">
+    <rom name="Super Rambo Special (Japan).zip" />
+  </game>
+  <game name="Super Runner (Japan)">
+    <rom name="Super Runner (Japan).zip" />
+  </game>
+  <game name="Super Tritorn (Japan)">
+    <rom name="Super Tritorn (Japan).zip" />
+  </game>
+  <game name="Taiyou no Shinden - Asteka II (Japan)">
+    <rom name="Taiyou no Shinden - Asteka II (Japan).zip" />
+  </game>
+  <game name="Tanikawa Hiroshi no Shougi Shinan 2 (Japan)">
+    <rom name="Tanikawa Hiroshi no Shougi Shinan 2 (Japan).zip" />
+  </game>
+  <game name="Teitoku no Ketsudan (Japan)">
+    <rom name="Teitoku no Ketsudan (Japan).zip" />
+  </game>
+  <game name="Tengoku Yoitoko (Japan)">
+    <rom name="Tengoku Yoitoko (Japan).zip" />
+  </game>
+  <game name="Tetris (Japan)">
+    <rom name="Tetris (Japan).zip" />
+  </game>
+  <game name="Topple Zip (Japan)">
+    <rom name="Topple Zip (Japan).zip" />
+  </game>
+  <game name="Treasure of Usas, The (Japan, Europe) (En)">
+    <rom name="Treasure of Usas, The (Japan, Europe) (En).zip" />
+  </game>
+  <game name="Treasure of the Usas (Japan) (Wii U Virtual Console)">
+    <rom name="Treasure of the Usas (Japan) (Wii U Virtual Console).zip" />
+  </game>
+  <game name="Tsurikichi Sanpei - Blue Marine Hen (Japan)">
+    <rom name="Tsurikichi Sanpei - Blue Marine Hen (Japan).zip" />
+  </game>
+  <game name="Tsurikichi Sanpei - Tsuri Sennin Hen (Japan)">
+    <rom name="Tsurikichi Sanpei - Tsuri Sennin Hen (Japan).zip" />
+  </game>
+  <game name="Ultima Exodus (Japan)">
+    <rom name="Ultima Exodus (Japan).zip" />
+  </game>
+  <game name="Urusei Yatsura - Koi no Survival Birthday (Japan)">
+    <rom name="Urusei Yatsura - Koi no Survival Birthday (Japan).zip" />
+  </game>
+  <game name="Vampire Killer (Japan, Europe) (En)">
+    <rom name="Vampire Killer (Japan, Europe) (En).zip" />
+  </game>
+  <game name="Victorious Nine II - Koukou Yakyuu Hen (Japan)">
+    <rom name="Victorious Nine II - Koukou Yakyuu Hen (Japan).zip" />
+  </game>
+  <game name="Wizardry (Japan)">
+    <rom name="Wizardry (Japan).zip" />
+  </game>
+  <game name="Woody Poco (Japan)">
+    <rom name="Woody Poco (Japan).zip" />
+  </game>
+  <game name="Xevious - Fardraut Saga (Japan)">
+    <rom name="Xevious - Fardraut Saga (Japan).zip" />
+  </game>
+  <game name="Yaksa (Japan)">
+    <rom name="Yaksa (Japan).zip" />
+  </game>
+  <game name="Yamamura Misa Suspense - Kyoto Ryuu no Tera Satsujinjiken (Japan)">
+    <rom name="Yamamura Misa Suspense - Kyoto Ryuu no Tera Satsujinjiken (Japan).zip" />
+  </game>
+  <game name="Yuurei-kun (Japan)">
+    <rom name="Yuurei-kun (Japan).zip" />
+  </game>
+  <game name="Zanac Ex (Japan)">
+    <rom name="Zanac Ex (Japan).zip" />
+  </game>
+  <game name="Zoids - Chuuou Tairiku no Tatakai (Japan)">
+    <rom name="Zoids - Chuuou Tairiku no Tatakai (Japan).zip" />
+  </game>
+  <game name="Zombie Hunter (Japan)">
+    <rom name="Zombie Hunter (Japan).zip" />
+  </game>
+  <game name="Zukkoke Yajikita Onmitsu Douchuu (Japan)">
+    <rom name="Zukkoke Yajikita Onmitsu Douchuu (Japan).zip" />
+  </game>
+</datafile>

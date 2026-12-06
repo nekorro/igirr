@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>S32X USA - Japan - Europe 1G1R</name>
+    <description>SEGA 32X; No-Intro 20260317-140429; Igir 5.8.1 selection</description>
+  </header>
+  <game name="After Burner Complete (Japan, USA) (En)">
+    <rom name="After Burner Complete (Japan, USA) (En).zip" />
+  </game>
+  <game name="Amazing Spider-Man, The - Web of Fire (USA)">
+    <rom name="Amazing Spider-Man, The - Web of Fire (USA).zip" />
+  </game>
+  <game name="BC Racers (USA)">
+    <rom name="BC Racers (USA).zip" />
+  </game>
+  <game name="Blackthorne (USA)">
+    <rom name="Blackthorne (USA).zip" />
+  </game>
+  <game name="Brutal - Above the Claw (USA)">
+    <rom name="Brutal - Above the Claw (USA).zip" />
+  </game>
+  <game name="Cosmic Carnage (Japan, USA) (En)">
+    <rom name="Cosmic Carnage (Japan, USA) (En).zip" />
+  </game>
+  <game name="Darxide (Europe) (En,Fr,De,Es)">
+    <rom name="Darxide (Europe) (En,Fr,De,Es).zip" />
+  </game>
+  <game name="Doom (Japan, USA) (En)">
+    <rom name="Doom (Japan, USA) (En).zip" />
+  </game>
+  <game name="FIFA Soccer 96 (Europe) (En,Fr,De,Es,It,Sv)">
+    <rom name="FIFA Soccer 96 (Europe) (En,Fr,De,Es,It,Sv).zip" />
+  </game>
+  <game name="Golf Magazine Presents - 36 Great Holes Starring Fred Couples (Japan, USA) (En)">
+    <rom name="Golf Magazine Presents - 36 Great Holes Starring Fred Couples (Japan, USA) (En).zip" />
+  </game>
+  <game name="Knuckles' Chaotix (Japan, USA) (En)">
+    <rom name="Knuckles' Chaotix (Japan, USA) (En).zip" />
+  </game>
+  <game name="Kolibri (USA, Europe)">
+    <rom name="Kolibri (USA, Europe).zip" />
+  </game>
+  <game name="Metal Head (Japan, USA) (En,Ja)">
+    <rom name="Metal Head (Japan, USA) (En,Ja).zip" />
+  </game>
+  <game name="Mortal Kombat II (Japan, USA) (En)">
+    <rom name="Mortal Kombat II (Japan, USA) (En).zip" />
+  </game>
+  <game name="Motocross Championship (USA)">
+    <rom name="Motocross Championship (USA).zip" />
+  </game>
+  <game name="Pitfall - The Mayan Adventure (USA)">
+    <rom name="Pitfall - The Mayan Adventure (USA).zip" />
+  </game>
+  <game name="Primal Rage (USA, Europe)">
+    <rom name="Primal Rage (USA, Europe).zip" />
+  </game>
+  <game name="RBI Baseball '95 (USA)">
+    <rom name="RBI Baseball '95 (USA).zip" />
+  </game>
+  <game name="Sangokushi IV (Japan)">
+    <rom name="Sangokushi IV (Japan).zip" />
+  </game>
+  <game name="Space Harrier (Japan, USA) (En)">
+    <rom name="Space Harrier (Japan, USA) (En).zip" />
+  </game>
+  <game name="Star Trek - Starfleet Academy - Starship Bridge Simulator (USA)">
+    <rom name="Star Trek - Starfleet Academy - Starship Bridge Simulator (USA).zip" />
+  </game>
+  <game name="Star Wars Arcade (USA)">
+    <rom name="Star Wars Arcade (USA).zip" />
+  </game>
+  <game name="Stellar Assault (USA, Europe)">
+    <rom name="Stellar Assault (USA, Europe).zip" />
+  </game>
+  <game name="T-MEK (USA, Europe)">
+    <rom name="T-MEK (USA, Europe).zip" />
+  </game>
+  <game name="Tempo (Japan, USA) (En)">
+    <rom name="Tempo (Japan, USA) (En).zip" />
+  </game>
+  <game name="Toughman Contest (USA, Europe)">
+    <rom name="Toughman Contest (USA, Europe).zip" />
+  </game>
+  <game name="Virtua Fighter (Japan, USA) (En)">
+    <rom name="Virtua Fighter (Japan, USA) (En).zip" />
+  </game>
+  <game name="Virtua Racing Deluxe (USA)">
+    <rom name="Virtua Racing Deluxe (USA).zip" />
+  </game>
+  <game name="WWF WrestleMania - The Arcade Game (USA)">
+    <rom name="WWF WrestleMania - The Arcade Game (USA).zip" />
+  </game>
+  <game name="World Series Baseball Starring Deion Sanders (USA)">
+    <rom name="World Series Baseball Starring Deion Sanders (USA).zip" />
+  </game>
+  <game name="Zaxxon's Motherbase 2000 (Japan, USA) (En)">
+    <rom name="Zaxxon's Motherbase 2000 (Japan, USA) (En).zip" />
+  </game>
+</datafile>

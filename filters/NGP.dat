@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>NGP USA - Japan - Europe 1G1R</name>
+    <description>SNK Neo Geo Pocket; No-Intro 20250904-215533; Igir 5.8.1 selection</description>
+  </header>
+  <game name="Baseball Stars - Pocket Sports Series (Japan, Europe) (En,Ja)">
+    <rom name="Baseball Stars - Pocket Sports Series (Japan, Europe) (En,Ja).zip" />
+  </game>
+  <game name="King of Fighters R-1 - Pocket Fighting Series (Japan, Europe) (En,Ja)">
+    <rom name="King of Fighters R-1 - Pocket Fighting Series (Japan, Europe) (En,Ja).zip" />
+  </game>
+  <game name="Melon-chan no Seichou Nikki (Japan)">
+    <rom name="Melon-chan no Seichou Nikki (Japan).zip" />
+  </game>
+  <game name="Neo Cherry Master - Real Casino Series (Japan) (En,Ja)">
+    <rom name="Neo Cherry Master - Real Casino Series (Japan) (En,Ja).zip" />
+  </game>
+  <game name="NeoGeo Cup '98 (Japan, Europe) (En,Ja)">
+    <rom name="NeoGeo Cup '98 (Japan, Europe) (En,Ja).zip" />
+  </game>
+  <game name="Pocket Tennis - Pocket Sports Series (Japan, Europe) (En,Ja)">
+    <rom name="Pocket Tennis - Pocket Sports Series (Japan, Europe) (En,Ja).zip" />
+  </game>
+  <game name="Renketsu Puzzle Tsunagete Pon! (Japan)">
+    <rom name="Renketsu Puzzle Tsunagete Pon! (Japan).zip" />
+  </game>
+  <game name="Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja)">
+    <rom name="Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja).zip" />
+  </game>
+  <game name="Shougi no Tatsujin (Japan)">
+    <rom name="Shougi no Tatsujin (Japan).zip" />
+  </game>
+</datafile>

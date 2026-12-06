@@ -1,0 +1,340 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>WS USA - Japan - Europe 1G1R</name>
+    <description>WonderSwan; No-Intro 20260525-011654; Igir 5.8.1 selection</description>
+  </header>
+  <game name="Anchorz Field (Japan)">
+    <rom name="Anchorz Field (Japan).zip" />
+  </game>
+  <game name="Armored Unit (Japan)">
+    <rom name="Armored Unit (Japan).zip" />
+  </game>
+  <game name="Bakusou Dekotora Densetsu for WonderSwan (Japan)">
+    <rom name="Bakusou Dekotora Densetsu for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Buffers Evolution (Japan)">
+    <rom name="Buffers Evolution (Japan).zip" />
+  </game>
+  <game name="Cardcaptor Sakura - Sakura to Fushigi na Clow Card (Japan)">
+    <rom name="Cardcaptor Sakura - Sakura to Fushigi na Clow Card (Japan).zip" />
+  </game>
+  <game name="Chaos Gear - Michibikareshi Mono (Japan)">
+    <rom name="Chaos Gear - Michibikareshi Mono (Japan).zip" />
+  </game>
+  <game name="Chocobo no Fushigi na Dungeon for WonderSwan (Japan) (Rev 3)">
+    <rom name="Chocobo no Fushigi na Dungeon for WonderSwan (Japan) (Rev 3).zip" />
+  </game>
+  <game name="Chou Aniki - Otoko no Tamafuda (Japan) (Rev 4)">
+    <rom name="Chou Aniki - Otoko no Tamafuda (Japan) (Rev 4).zip" />
+  </game>
+  <game name="Chou Denki Card Battle - Youfu Makai (Japan) (Rev 3)">
+    <rom name="Chou Denki Card Battle - Youfu Makai (Japan) (Rev 3).zip" />
+  </game>
+  <game name="Clock Tower for WonderSwan (Japan) (Rev 1)">
+    <rom name="Clock Tower for WonderSwan (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Crazy Climber (Japan)">
+    <rom name="Crazy Climber (Japan).zip" />
+  </game>
+  <game name="D's Garage 21 Koubo Game - Tane o Maku Tori (Japan)">
+    <rom name="D's Garage 21 Koubo Game - Tane o Maku Tori (Japan).zip" />
+  </game>
+  <game name="Densha de Go! (Japan) (Rev 1)">
+    <rom name="Densha de Go! (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Densha de Go! 2 (Japan)">
+    <rom name="Densha de Go! 2 (Japan).zip" />
+  </game>
+  <game name="Digimon Adventure - Anode Tamer (Japan) (Rev 1)">
+    <rom name="Digimon Adventure - Anode Tamer (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Digimon Adventure - Cathode Tamer (Japan)">
+    <rom name="Digimon Adventure - Cathode Tamer (Japan).zip" />
+  </game>
+  <game name="Digimon Adventure 02 - Tag Tamers (Japan) (Rev 1)">
+    <rom name="Digimon Adventure 02 - Tag Tamers (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Digital Monster - Ver. WonderSwan (Japan) (Rev 1)">
+    <rom name="Digital Monster - Ver. WonderSwan (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Digital Partner (Japan)">
+    <rom name="Digital Partner (Japan).zip" />
+  </game>
+  <game name="Dokodemo Hamster (Japan)">
+    <rom name="Dokodemo Hamster (Japan).zip" />
+  </game>
+  <game name="Engacho! for WonderSwan (Japan)">
+    <rom name="Engacho! for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan)">
+    <rom name="Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Final Lap 2000 (Japan)">
+    <rom name="Final Lap 2000 (Japan).zip" />
+  </game>
+  <game name="Fire Pro Wrestling for WonderSwan (Japan) (Rev 5)">
+    <rom name="Fire Pro Wrestling for WonderSwan (Japan) (Rev 5).zip" />
+  </game>
+  <game name="Fishing Freaks - Bass Rise for WonderSwan (Japan)">
+    <rom name="Fishing Freaks - Bass Rise for WonderSwan (Japan).zip" />
+  </game>
+  <game name="From TV Animation One Piece - Mezase Kaizoku Ou! (Japan)">
+    <rom name="From TV Animation One Piece - Mezase Kaizoku Ou! (Japan).zip" />
+  </game>
+  <game name="Ganso Jajamaru-kun (Japan)">
+    <rom name="Ganso Jajamaru-kun (Japan).zip" />
+  </game>
+  <game name="Glocal Hexcite (Japan)">
+    <rom name="Glocal Hexcite (Japan).zip" />
+  </game>
+  <game name="Gomoku Narabe &amp; Reversi - Touryuumon (Japan)">
+    <rom name="Gomoku Narabe &amp; Reversi - Touryuumon (Japan).zip" />
+  </game>
+  <game name="Goraku Ou Tango! (Japan) (Rev 2)">
+    <rom name="Goraku Ou Tango! (Japan) (Rev 2).zip" />
+  </game>
+  <game name="GunPey (Japan)">
+    <rom name="GunPey (Japan).zip" />
+  </game>
+  <game name="Hanafuda Shiyouyo (Japan)">
+    <rom name="Hanafuda Shiyouyo (Japan).zip" />
+  </game>
+  <game name="Harobots (Japan) (Rev 1)">
+    <rom name="Harobots (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Hunter X Hunter - Ishi o Tsugu Mono (Japan) (Rev 2)">
+    <rom name="Hunter X Hunter - Ishi o Tsugu Mono (Japan) (Rev 2).zip" />
+  </game>
+  <game name="Kakutou Ryouri Densetsu Bistro Recipe - Wonder Battle Hen (Japan)">
+    <rom name="Kakutou Ryouri Densetsu Bistro Recipe - Wonder Battle Hen (Japan).zip" />
+  </game>
+  <game name="Kaze no Klonoa - Moonlight Museum (Japan)">
+    <rom name="Kaze no Klonoa - Moonlight Museum (Japan).zip" />
+  </game>
+  <game name="Keiba Yosou Shien Soft - Yosou Shinkaron (Japan)">
+    <rom name="Keiba Yosou Shien Soft - Yosou Shinkaron (Japan).zip" />
+  </game>
+  <game name="Kiss Yori... - Seaside Serenade (Japan) (Rev 2)">
+    <rom name="Kiss Yori... - Seaside Serenade (Japan) (Rev 2).zip" />
+  </game>
+  <game name="Kosodate Quiz - Dokodemo My Angel (Japan)">
+    <rom name="Kosodate Quiz - Dokodemo My Angel (Japan).zip" />
+  </game>
+  <game name="Kyousouba Ikusei Simulation - Keiba (Japan) (Rev 1)">
+    <rom name="Kyousouba Ikusei Simulation - Keiba (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Langrisser Millennium WS - The Last Century (Japan) (Rev 1)">
+    <rom name="Langrisser Millennium WS - The Last Century (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Last Stand (Japan)">
+    <rom name="Last Stand (Japan).zip" />
+  </game>
+  <game name="Lode Runner for WonderSwan (Japan)">
+    <rom name="Lode Runner for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Macross - True Love Song (Japan)">
+    <rom name="Macross - True Love Song (Japan).zip" />
+  </game>
+  <game name="Magical Drop for WonderSwan (Japan)">
+    <rom name="Magical Drop for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Mahjong Touryuumon (Japan) (Rev 3)">
+    <rom name="Mahjong Touryuumon (Japan) (Rev 3).zip" />
+  </game>
+  <game name="Makaimura for WonderSwan (Japan)">
+    <rom name="Makaimura for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Medarot Perfect Edition - Kabuto Version (Japan)">
+    <rom name="Medarot Perfect Edition - Kabuto Version (Japan).zip" />
+  </game>
+  <game name="Medarot Perfect Edition - Kuwagata Version (Japan)">
+    <rom name="Medarot Perfect Edition - Kuwagata Version (Japan).zip" />
+  </game>
+  <game name="Meitantei Conan - Majutsushi no Chousenjou! (Japan)">
+    <rom name="Meitantei Conan - Majutsushi no Chousenjou! (Japan).zip" />
+  </game>
+  <game name="Meitantei Conan - Nishi no Meitantei Saidai no Kiki! (Japan)">
+    <rom name="Meitantei Conan - Nishi no Meitantei Saidai no Kiki! (Japan).zip" />
+  </game>
+  <game name="Metakomi Theraphy - Nee Kiite! (Japan)">
+    <rom name="Metakomi Theraphy - Nee Kiite! (Japan).zip" />
+  </game>
+  <game name="Mingle Magnet (Japan) (En,Ja) (Rev 1)">
+    <rom name="Mingle Magnet (Japan) (En,Ja) (Rev 1).zip" />
+  </game>
+  <game name="Mobile Suit Gundam MSVS (Japan)">
+    <rom name="Mobile Suit Gundam MSVS (Japan).zip" />
+  </game>
+  <game name="MobileWonderGate (Japan) (Rev 1)">
+    <rom name="MobileWonderGate (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Moero!! Pro Yakyuu Rookies (Japan)">
+    <rom name="Moero!! Pro Yakyuu Rookies (Japan).zip" />
+  </game>
+  <game name="Morita Shougi for WonderSwan (Japan)">
+    <rom name="Morita Shougi for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Nazo Ou Pocket (Japan)">
+    <rom name="Nazo Ou Pocket (Japan).zip" />
+  </game>
+  <game name="Neon Genesis Evangelion - Shito Ikusei (Japan)">
+    <rom name="Neon Genesis Evangelion - Shito Ikusei (Japan).zip" />
+  </game>
+  <game name="Nice On (Japan) (Rev 1)">
+    <rom name="Nice On (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Nihon Pro Mahjong Renmei Kounin - Tetsuman (Japan) (Rev 2)">
+    <rom name="Nihon Pro Mahjong Renmei Kounin - Tetsuman (Japan) (Rev 2).zip" />
+  </game>
+  <game name="Nobunaga no Yabou for WonderSwan (Japan)">
+    <rom name="Nobunaga no Yabou for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Ou-chan no Oekaki Logic (Japan)">
+    <rom name="Ou-chan no Oekaki Logic (Japan).zip" />
+  </game>
+  <game name="Pocket Fighter (Japan)">
+    <rom name="Pocket Fighter (Japan).zip" />
+  </game>
+  <game name="Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1)">
+    <rom name="Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Puyo Puyo Tsuu (Japan)">
+    <rom name="Puyo Puyo Tsuu (Japan).zip" />
+  </game>
+  <game name="Puzzle Bobble (Japan)">
+    <rom name="Puzzle Bobble (Japan).zip" />
+  </game>
+  <game name="Rainbow Islands - Putty's Party (Japan)">
+    <rom name="Rainbow Islands - Putty's Party (Japan).zip" />
+  </game>
+  <game name="Ring Infinity (Japan)">
+    <rom name="Ring Infinity (Japan).zip" />
+  </game>
+  <game name="Robot Works (Japan)">
+    <rom name="Robot Works (Japan).zip" />
+  </game>
+  <game name="Rockman &amp; Forte - Mirai Kara no Chousensha (Japan)">
+    <rom name="Rockman &amp; Forte - Mirai Kara no Chousensha (Japan).zip" />
+  </game>
+  <game name="SD Gundam - Emotional Jam (Japan) (Rev 3)">
+    <rom name="SD Gundam - Emotional Jam (Japan) (Rev 3).zip" />
+  </game>
+  <game name="SD Gundam G Generation - Gather Beat (Japan)">
+    <rom name="SD Gundam G Generation - Gather Beat (Japan).zip" />
+  </game>
+  <game name="SD Gundam Gashapon Senki - Episode 1 (Japan)">
+    <rom name="SD Gundam Gashapon Senki - Episode 1 (Japan).zip" />
+  </game>
+  <game name="Sangokushi II for WonderSwan (Japan)">
+    <rom name="Sangokushi II for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Sangokushi for WonderSwan (Japan)">
+    <rom name="Sangokushi for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan)">
+    <rom name="Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan).zip" />
+  </game>
+  <game name="Sennou Millennium (Japan)">
+    <rom name="Sennou Millennium (Japan).zip" />
+  </game>
+  <game name="Shanghai Pocket (Japan)">
+    <rom name="Shanghai Pocket (Japan).zip" />
+  </game>
+  <game name="Shin Nihon Pro Wrestling - Toukon Retsuden (Japan) (Rev 1)">
+    <rom name="Shin Nihon Pro Wrestling - Toukon Retsuden (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Shougi Touryuumon (Japan)">
+    <rom name="Shougi Touryuumon (Japan).zip" />
+  </game>
+  <game name="Side Pocket for WonderSwan (Japan)">
+    <rom name="Side Pocket for WonderSwan (Japan).zip" />
+  </game>
+  <game name="Slither Link (Japan)">
+    <rom name="Slither Link (Japan).zip" />
+  </game>
+  <game name="Soccer Yarou! - Challenge the World (Japan)">
+    <rom name="Soccer Yarou! - Challenge the World (Japan).zip" />
+  </game>
+  <game name="Sotsugyou for WonderSwan (Japan) (Rev 1)">
+    <rom name="Sotsugyou for WonderSwan (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Space Invaders (Japan)">
+    <rom name="Space Invaders (Japan).zip" />
+  </game>
+  <game name="Super Robot Taisen Compact (Japan) (Rev 2)">
+    <rom name="Super Robot Taisen Compact (Japan) (Rev 2).zip" />
+  </game>
+  <game name="Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan)">
+    <rom name="Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan).zip" />
+  </game>
+  <game name="Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4)">
+    <rom name="Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4).zip" />
+  </game>
+  <game name="Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2)">
+    <rom name="Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2).zip" />
+  </game>
+  <game name="Taikyoku Igo - Heisei Kiin (Japan)">
+    <rom name="Taikyoku Igo - Heisei Kiin (Japan).zip" />
+  </game>
+  <game name="Tanjou Debut for WonderSwan (Japan) (Rev 1)">
+    <rom name="Tanjou Debut for WonderSwan (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Tare Panda no GunPey (Japan)">
+    <rom name="Tare Panda no GunPey (Japan).zip" />
+  </game>
+  <game name="Tekken Card Challenge (Japan)">
+    <rom name="Tekken Card Challenge (Japan).zip" />
+  </game>
+  <game name="Tenori-on (Japan) (En)">
+    <rom name="Tenori-on (Japan) (En).zip" />
+  </game>
+  <game name="Terrors (Japan)">
+    <rom name="Terrors (Japan).zip" />
+  </game>
+  <game name="Tetsujin 28 Gou (Japan)">
+    <rom name="Tetsujin 28 Gou (Japan).zip" />
+  </game>
+  <game name="Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan)">
+    <rom name="Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan).zip" />
+  </game>
+  <game name="Tokyo Majin Gakuen - Fuju Houroku (Japan)">
+    <rom name="Tokyo Majin Gakuen - Fuju Houroku (Japan).zip" />
+  </game>
+  <game name="Trump Collection - Bottom-Up Teki Trump Seikatsu (Japan) (Rev 1)">
+    <rom name="Trump Collection - Bottom-Up Teki Trump Seikatsu (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Trump Collection 2 - Bottom-Up Teki Sekaiisshuu no Tabi (Japan) (Rev 1)">
+    <rom name="Trump Collection 2 - Bottom-Up Teki Sekaiisshuu no Tabi (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Turntablist - DJ Battle (Japan)">
+    <rom name="Turntablist - DJ Battle (Japan).zip" />
+  </game>
+  <game name="Umizuri ni Ikou! (Japan)">
+    <rom name="Umizuri ni Ikou! (Japan).zip" />
+  </game>
+  <game name="Uzumaki - Denshi Kaiki Hen (Japan) (Rev 4)">
+    <rom name="Uzumaki - Denshi Kaiki Hen (Japan) (Rev 4).zip" />
+  </game>
+  <game name="Uzumaki - Noroi Simulation (Japan)">
+    <rom name="Uzumaki - Noroi Simulation (Japan).zip" />
+  </game>
+  <game name="Vaitz Blade (Japan) (Rev 1)">
+    <rom name="Vaitz Blade (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Wasabi Produce - Street Dancer (Japan)">
+    <rom name="Wasabi Produce - Street Dancer (Japan).zip" />
+  </game>
+  <game name="Wonder Stadium '99 (Japan)">
+    <rom name="Wonder Stadium '99 (Japan).zip" />
+  </game>
+  <game name="Wonder Stadium (Japan)">
+    <rom name="Wonder Stadium (Japan).zip" />
+  </game>
+  <game name="WonderSwan Handy Sonar (Japan) (Rev 2)">
+    <rom name="WonderSwan Handy Sonar (Japan) (Rev 2).zip" />
+  </game>
+  <game name="beatmania for WonderSwan (Japan)">
+    <rom name="beatmania for WonderSwan (Japan).zip" />
+  </game>
+</datafile>

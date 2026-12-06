@@ -1,0 +1,841 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>SMS USA - Japan - Europe 1G1R</name>
+    <description>SEGA Master System; No-Intro 20260706-223420; Igir 5.8.1 selection</description>
+  </header>
+  <game name="Ace of Aces (Europe, Brazil) (En)">
+    <rom name="Ace of Aces (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Action Fighter (USA, Europe, Brazil) (En) (Rev 1)">
+    <rom name="Action Fighter (USA, Europe, Brazil) (En) (Rev 1).zip" />
+  </game>
+  <game name="Addams Family, The (Europe)">
+    <rom name="Addams Family, The (Europe).zip" />
+  </game>
+  <game name="Aerial Assault (Europe, Brazil) (En)">
+    <rom name="Aerial Assault (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Air Rescue (Europe, Brazil) (En)">
+    <rom name="Air Rescue (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Aladdin (Europe, Brazil) (En)">
+    <rom name="Aladdin (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Alex Kidd - High-Tech World (USA, Europe, Brazil) (En)">
+    <rom name="Alex Kidd - High-Tech World (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1)">
+    <rom name="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1).zip" />
+  </game>
+  <game name="Alex Kidd in Shinobi World (USA, Europe, Brazil) (En)">
+    <rom name="Alex Kidd in Shinobi World (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Alf (USA)">
+    <rom name="Alf (USA).zip" />
+  </game>
+  <game name="Alien 3 (Europe, Brazil) (En)">
+    <rom name="Alien 3 (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Alien Storm (Europe, Brazil) (En)">
+    <rom name="Alien Storm (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Alien Syndrome (USA, Europe, Brazil) (En)">
+    <rom name="Alien Syndrome (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Altered Beast (USA, Europe, Brazil) (En)">
+    <rom name="Altered Beast (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Andre Agassi Tennis (Europe, Brazil) (En)">
+    <rom name="Andre Agassi Tennis (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Arcade Smash Hits (Europe)">
+    <rom name="Arcade Smash Hits (Europe).zip" />
+  </game>
+  <game name="Argos no Juujiken (Japan) (En)">
+    <rom name="Argos no Juujiken (Japan).zip" />
+  </game>
+  <game name="Assault City (Europe) (Joypad)">
+    <rom name="Assault City (Europe) (Joypad).zip" />
+  </game>
+  <game name="Asterix (Europe, Brazil) (En,Fr) (Rev 1)">
+    <rom name="Asterix (Europe, Brazil) (En,Fr) (Rev 1).zip" />
+  </game>
+  <game name="Asterix and the Great Rescue (Europe, Brazil) (En,Fr,De,Es,It)">
+    <rom name="Asterix and the Great Rescue (Europe, Brazil) (En,Fr,De,Es,It).zip" />
+  </game>
+  <game name="Asterix and the Secret Mission (Europe, Brazil) (En,Fr,De)">
+    <rom name="Asterix and the Secret Mission (Europe, Brazil) (En,Fr,De).zip" />
+  </game>
+  <game name="Astro Warrior &amp; Pit Pot (Europe)">
+    <rom name="Astro Warrior &amp; Pit Pot (Europe).zip" />
+  </game>
+  <game name="Astro Warrior (Japan, USA, Brazil) (En)">
+    <rom name="Astro Warrior (Japan, USA, Brazil) (En).zip" />
+  </game>
+  <game name="Ayrton Senna's Super Monaco GP II (Europe, Brazil) (En)">
+    <rom name="Ayrton Senna's Super Monaco GP II (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="BMX Trial - Alex Kidd (Japan) (En)">
+    <rom name="BMX Trial - Alex Kidd (Japan).zip" />
+  </game>
+  <game name="Back to the Future Part II (Europe, Brazil) (En)">
+    <rom name="Back to the Future Part II (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Back to the Future Part III (Europe)">
+    <rom name="Back to the Future Part III (Europe).zip" />
+  </game>
+  <game name="Bank Panic (Europe, Brazil) (En)">
+    <rom name="Bank Panic (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Basketball Nightmare (Europe, Brazil) (En)">
+    <rom name="Basketball Nightmare (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Batman Returns (Europe, Brazil) (En)">
+    <rom name="Batman Returns (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Battle Out Run (Europe, Brazil) (En)">
+    <rom name="Battle Out Run (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Black Belt (USA, Europe, Brazil) (En)">
+    <rom name="Black Belt (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Bonanza Bros. (Europe, Brazil) (En)">
+    <rom name="Bonanza Bros. (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Bram Stoker's Dracula (Europe)">
+    <rom name="Bram Stoker's Dracula (Europe).zip" />
+  </game>
+  <game name="Buggy Run (Europe, Brazil) (En)">
+    <rom name="Buggy Run (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="California Games (USA, Europe, Brazil) (En)">
+    <rom name="California Games (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="California Games II (Europe)">
+    <rom name="California Games II (Europe).zip" />
+  </game>
+  <game name="Captain Silver (USA)">
+    <rom name="Captain Silver (USA).zip" />
+  </game>
+  <game name="Casino Games (USA, Europe)">
+    <rom name="Casino Games (USA, Europe).zip" />
+  </game>
+  <game name="Castle of Illusion Starring Mickey Mouse (USA, Europe, Brazil) (En) (Rev 1)">
+    <rom name="Castle of Illusion Starring Mickey Mouse (USA, Europe, Brazil) (En) (Rev 1).zip" />
+  </game>
+  <game name="Champions of Europe (Europe, Brazil) (En)">
+    <rom name="Champions of Europe (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Championship Hockey (Europe)">
+    <rom name="Championship Hockey (Europe).zip" />
+  </game>
+  <game name="Cheese Cat-astrophe Starring Speedy Gonzales (Europe, Brazil) (En,Fr,De,Es)">
+    <rom name="Cheese Cat-astrophe Starring Speedy Gonzales (Europe, Brazil) (En,Fr,De,Es).zip" />
+  </game>
+  <game name="Choplifter (USA, Europe, Brazil) (En)">
+    <rom name="Choplifter (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Chuck Rock (Europe, Brazil) (En)">
+    <rom name="Chuck Rock (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Chuck Rock II - Son of Chuck (Europe)">
+    <rom name="Chuck Rock II - Son of Chuck (Europe).zip" />
+  </game>
+  <game name="Cloud Master (USA, Europe, Brazil) (En)">
+    <rom name="Cloud Master (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Columns (USA, Europe, Brazil) (En)">
+    <rom name="Columns (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Comical Machine Gun Joe (Japan) (En)">
+    <rom name="Comical Machine Gun Joe (Japan).zip" />
+  </game>
+  <game name="Cool Spot (Europe)">
+    <rom name="Cool Spot (Europe).zip" />
+  </game>
+  <game name="Cosmic Spacehead (Europe) (En,Fr,De,Es)">
+    <rom name="Cosmic Spacehead (Europe) (En,Fr,De,Es).zip" />
+  </game>
+  <game name="Cyber Shinobi, The (Europe, Brazil) (En)">
+    <rom name="Cyber Shinobi, The (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Cyborg Hunter (USA, Europe, Brazil) (En)">
+    <rom name="Cyborg Hunter (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Daffy Duck in Hollywood (Europe, Brazil) (En,Fr,De,Es,It)">
+    <rom name="Daffy Duck in Hollywood (Europe, Brazil) (En,Fr,De,Es,It).zip" />
+  </game>
+  <game name="Danan - The Jungle Fighter (Europe, Brazil) (En)">
+    <rom name="Danan - The Jungle Fighter (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Dead Angle (USA, Europe, Brazil) (En)">
+    <rom name="Dead Angle (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Deep Duck Trouble Starring Donald Duck (Europe, Brazil) (En)">
+    <rom name="Deep Duck Trouble Starring Donald Duck (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Desert Speedtrap Starring Road Runner and Wile E. Coyote (Europe, Brazil) (En,Fr,De,Es,It)">
+    <rom name="Desert Speedtrap Starring Road Runner and Wile E. Coyote (Europe, Brazil) (En,Fr,De,Es,It).zip" />
+  </game>
+  <game name="Desert Strike (Europe) (En,Fr,De,Es)">
+    <rom name="Desert Strike (Europe) (En,Fr,De,Es).zip" />
+  </game>
+  <game name="Dick Tracy (USA, Europe, Brazil) (En)">
+    <rom name="Dick Tracy (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Double Hawk (Europe)">
+    <rom name="Double Hawk (Europe).zip" />
+  </game>
+  <game name="Dr. Robotnik's Mean Bean Machine (Europe, Brazil) (En)">
+    <rom name="Dr. Robotnik's Mean Bean Machine (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Dragon - The Bruce Lee Story (Europe)">
+    <rom name="Dragon - The Bruce Lee Story (Europe).zip" />
+  </game>
+  <game name="Dragon Crystal (Europe, Brazil) (En)">
+    <rom name="Dragon Crystal (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Dynamite Duke (Europe, Brazil) (En)">
+    <rom name="Dynamite Duke (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Dynamite Dux (Europe, Brazil) (En)">
+    <rom name="Dynamite Dux (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="E-SWAT (USA, Europe, Brazil) (En) (Rev A)">
+    <rom name="E-SWAT (USA, Europe, Brazil) (En) (Rev A).zip" />
+  </game>
+  <game name="Enduro Racer (USA, Europe, Brazil) (En)">
+    <rom name="Enduro Racer (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="F-16 Fighter (USA, Europe, Brazil) (En)">
+    <rom name="F-16 Fighter (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="F1 (Europe, Brazil) (En)">
+    <rom name="F1 (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Fantastic Dizzy (Europe) (En,Fr,De,Es,It)">
+    <rom name="Fantastic Dizzy (Europe) (En,Fr,De,Es,It).zip" />
+  </game>
+  <game name="Fantasy Zone (Japan) (En)">
+    <rom name="Fantasy Zone (Japan).zip" />
+  </game>
+  <game name="Fantasy Zone - The Maze (USA, Europe, Brazil) (En)">
+    <rom name="Fantasy Zone - The Maze (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Fantasy Zone II (USA, Europe, Brazil) (En)">
+    <rom name="Fantasy Zone II (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Final Bubble Bobble (Japan)">
+    <rom name="Final Bubble Bobble (Japan).zip" />
+  </game>
+  <game name="Fire &amp; Forget II (Europe)">
+    <rom name="Fire &amp; Forget II (Europe).zip" />
+  </game>
+  <game name="Flash, The (Europe, Brazil) (En)">
+    <rom name="Flash, The (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Flintstones, The (Europe, Brazil) (En)">
+    <rom name="Flintstones, The (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Forgotten Worlds (Europe, Brazil) (En)">
+    <rom name="Forgotten Worlds (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Fushigi no Oshiro Pit Pot (Japan) (En)">
+    <rom name="Fushigi no Oshiro Pit Pot (Japan).zip" />
+  </game>
+  <game name="G-LOC - Air Battle (Europe, Brazil) (En)">
+    <rom name="G-LOC - Air Battle (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="GP Rider (Europe, Brazil) (En)">
+    <rom name="GP Rider (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Gain Ground (Europe, Brazil) (En)">
+    <rom name="Gain Ground (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Galactic Protector (Japan) (En)">
+    <rom name="Galactic Protector (Japan).zip" />
+  </game>
+  <game name="Galaxy Force (USA)">
+    <rom name="Galaxy Force (USA).zip" />
+  </game>
+  <game name="Gangster Town (USA, Europe, Brazil) (En)">
+    <rom name="Gangster Town (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Gauntlet (Europe, Brazil) (En)">
+    <rom name="Gauntlet (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Ghost House (USA, Europe, Brazil) (En)">
+    <rom name="Ghost House (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Ghostbusters (USA, Europe, Brazil) (En)">
+    <rom name="Ghostbusters (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Ghouls'n Ghosts (USA, Europe, Brazil) (En)">
+    <rom name="Ghouls'n Ghosts (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Global Defense (USA, Europe, Brazil) (En)">
+    <rom name="Global Defense (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Global Gladiators (Europe, Brazil) (En)">
+    <rom name="Global Gladiators (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Golden Axe (USA, Europe, Brazil) (En)">
+    <rom name="Golden Axe (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Golden Axe Warrior (USA, Europe, Brazil) (En)">
+    <rom name="Golden Axe Warrior (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Golfamania (Europe, Brazil) (En)">
+    <rom name="Golfamania (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Golvellius - Valley of Doom (USA, Europe, Brazil) (En)">
+    <rom name="Golvellius - Valley of Doom (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Great Baseball (Japan) (En)">
+    <rom name="Great Baseball (Japan).zip" />
+  </game>
+  <game name="Great Baseball (USA, Europe)">
+    <rom name="Great Baseball (USA, Europe).zip" />
+  </game>
+  <game name="Great Golf (Japan) (En)">
+    <rom name="Great Golf (Japan).zip" />
+  </game>
+  <game name="Great Ice Hockey (Japan, USA) (En)">
+    <rom name="Great Ice Hockey (Japan, USA) (En).zip" />
+  </game>
+  <game name="Great Soccer (Japan) (En)">
+    <rom name="Great Soccer (Japan).zip" />
+  </game>
+  <game name="Great Volleyball (USA, Europe, Brazil) (En)">
+    <rom name="Great Volleyball (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Hang On &amp; Astro Warrior (USA)">
+    <rom name="Hang On &amp; Astro Warrior (USA).zip" />
+  </game>
+  <game name="Hang On &amp; Safari Hunt (USA)">
+    <rom name="Hang On &amp; Safari Hunt (USA).zip" />
+  </game>
+  <game name="Hang On (Japan) (En)">
+    <rom name="Hang On (Japan).zip" />
+  </game>
+  <game name="Heroes of the Lance (Europe, Brazil) (En)">
+    <rom name="Heroes of the Lance (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="High School! Kimengumi (Japan)">
+    <rom name="High School! Kimengumi (Japan).zip" />
+  </game>
+  <game name="Home Alone (Europe)">
+    <rom name="Home Alone (Europe).zip" />
+  </game>
+  <game name="Hoshi wo Sagashite... (Japan)">
+    <rom name="Hoshi wo Sagashite... (Japan).zip" />
+  </game>
+  <game name="Impossible Mission (Europe, Brazil) (En)">
+    <rom name="Impossible Mission (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Incredible Crash Dummies, The (Europe, Brazil) (En)">
+    <rom name="Incredible Crash Dummies, The (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Incredible Hulk, The (Europe, Brazil) (En)">
+    <rom name="Incredible Hulk, The (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Indiana Jones and the Last Crusade (Europe, Brazil) (En)">
+    <rom name="Indiana Jones and the Last Crusade (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="James 'Buster' Douglas Knockout Boxing (USA)">
+    <rom name="James 'Buster' Douglas Knockout Boxing (USA).zip" />
+  </game>
+  <game name="James Bond 007 - The Duel (Europe)">
+    <rom name="James Bond 007 - The Duel (Europe).zip" />
+  </game>
+  <game name="James Pond 2 - Codename RoboCod (Europe, Brazil) (En)">
+    <rom name="James Pond 2 - Codename RoboCod (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Joe Montana Football (USA, Europe, Brazil) (En)">
+    <rom name="Joe Montana Football (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Jungle Book, The (Europe, Brazil) (En)">
+    <rom name="Jungle Book, The (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Jurassic Park (Europe, Brazil) (En)">
+    <rom name="Jurassic Park (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="KLAX (Europe)">
+    <rom name="KLAX (Europe).zip" />
+  </game>
+  <game name="Kenseiden (USA, Europe, Brazil) (En)">
+    <rom name="Kenseiden (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="King's Quest - Quest for the Crown (USA)">
+    <rom name="King's Quest - Quest for the Crown (USA).zip" />
+  </game>
+  <game name="Krusty's Fun House (Europe, Brazil) (En)">
+    <rom name="Krusty's Fun House (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Kung Fu Kid (USA, Europe, Brazil) (En)">
+    <rom name="Kung Fu Kid (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Land of Illusion Starring Mickey Mouse (Europe, Brazil) (En)">
+    <rom name="Land of Illusion Starring Mickey Mouse (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Laser Ghost (Europe)">
+    <rom name="Laser Ghost (Europe).zip" />
+  </game>
+  <game name="Lemmings (Europe, Brazil) (En)">
+    <rom name="Lemmings (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Line of Fire (Europe, Brazil) (En)">
+    <rom name="Line of Fire (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Lion King, The (Europe, Brazil) (En)">
+    <rom name="Lion King, The (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Lord of the Sword (USA, Europe, Brazil) (En)">
+    <rom name="Lord of the Sword (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Loretta no Shouzou - Sherlock Holmes (Japan)">
+    <rom name="Loretta no Shouzou - Sherlock Holmes (Japan).zip" />
+  </game>
+  <game name="Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (En)">
+    <rom name="Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Marble Madness (Europe)">
+    <rom name="Marble Madness (Europe).zip" />
+  </game>
+  <game name="Marksman Shooting &amp; Trap Shooting &amp; Safari Hunt (Europe)">
+    <rom name="Marksman Shooting &amp; Trap Shooting &amp; Safari Hunt (Europe).zip" />
+  </game>
+  <game name="Marksman Shooting &amp; Trap Shooting (USA, Brazil) (En)">
+    <rom name="Marksman Shooting &amp; Trap Shooting (USA, Brazil) (En).zip" />
+  </game>
+  <game name="Master of Darkness (Europe, Brazil) (En)">
+    <rom name="Master of Darkness (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Masters of Combat (Europe, Brazil) (En)">
+    <rom name="Masters of Combat (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Maze Hunter 3-D (USA, Europe, Brazil) (En)">
+    <rom name="Maze Hunter 3-D (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Megumi Rescue (Japan) (En)">
+    <rom name="Megumi Rescue (Japan).zip" />
+  </game>
+  <game name="Mercs (Europe, Brazil) (En)">
+    <rom name="Mercs (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Michael Jackson's Moonwalker (USA, Europe, Brazil) (En)">
+    <rom name="Michael Jackson's Moonwalker (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Micro Machines (Europe)">
+    <rom name="Micro Machines (Europe).zip" />
+  </game>
+  <game name="Miracle Warriors - Seal of The Dark Lord (USA, Europe, Brazil) (En)">
+    <rom name="Miracle Warriors - Seal of The Dark Lord (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Missile Defense 3-D (USA, Europe, Brazil) (En)">
+    <rom name="Missile Defense 3-D (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Monopoly (USA, Europe) (Rev A)">
+    <rom name="Monopoly (USA, Europe) (Rev A).zip" />
+  </game>
+  <game name="Mortal Kombat (Europe, Brazil) (En)">
+    <rom name="Mortal Kombat (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Mortal Kombat II (Europe, Brazil) (En)">
+    <rom name="Mortal Kombat II (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Ms. Pac-Man (Europe, Brazil) (En)">
+    <rom name="Ms. Pac-Man (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="My Hero (USA, Europe, Brazil) (En)">
+    <rom name="My Hero (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Nekkyuu Koushien (Japan)">
+    <rom name="Nekkyuu Koushien (Japan).zip" />
+  </game>
+  <game name="NewZealand Story, The (Europe)">
+    <rom name="NewZealand Story, The (Europe).zip" />
+  </game>
+  <game name="Ninja Gaiden (Europe, Brazil) (En)">
+    <rom name="Ninja Gaiden (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Ninja, The (USA, Europe, Brazil) (En)">
+    <rom name="Ninja, The (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Olympic Gold (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)">
+    <rom name="Olympic Gold (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv).zip" />
+  </game>
+  <game name="Operation Wolf (Europe, Brazil) (En)">
+    <rom name="Operation Wolf (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Ottifants, The (Europe, Brazil) (En,Fr,De,Es,It)">
+    <rom name="Ottifants, The (Europe, Brazil) (En,Fr,De,Es,It).zip" />
+  </game>
+  <game name="OutRun 3-D (Japan) (En) (Sega 3D Fukkoku Akaibusu)">
+    <rom name="OutRun 3-D (Japan) (En) (Sega 3D Fukkoku Akaibusu).zip" />
+  </game>
+  <game name="OutRun Europa (Europe, Brazil) (En)">
+    <rom name="OutRun Europa (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="PGA Tour Golf (Europe)">
+    <rom name="PGA Tour Golf (Europe).zip" />
+  </game>
+  <game name="Pac-Mania (Europe)">
+    <rom name="Pac-Mania (Europe).zip" />
+  </game>
+  <game name="Paperboy (USA, Brazil) (En)">
+    <rom name="Paperboy (USA, Brazil) (En).zip" />
+  </game>
+  <game name="Parlour Games (USA, Europe)">
+    <rom name="Parlour Games (USA, Europe).zip" />
+  </game>
+  <game name="Penguin Land (USA, Europe)">
+    <rom name="Penguin Land (USA, Europe).zip" />
+  </game>
+  <game name="Phantasy Star (USA, Europe) (Rev A)">
+    <rom name="Phantasy Star (USA, Europe) (Rev A).zip" />
+  </game>
+  <game name="Pit-Fighter (Europe)">
+    <rom name="Pit-Fighter (Europe).zip" />
+  </game>
+  <game name="Populous (Europe, Brazil) (En)">
+    <rom name="Populous (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Poseidon Wars 3-D (USA, Europe, Brazil) (En)">
+    <rom name="Poseidon Wars 3-D (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Power Strike (USA, Europe, Brazil) (En)">
+    <rom name="Power Strike (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Power Strike II (Europe, Brazil) (En)">
+    <rom name="Power Strike II (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Predator 2 (Europe)">
+    <rom name="Predator 2 (Europe).zip" />
+  </game>
+  <game name="Prince of Persia (Europe, Brazil) (En)">
+    <rom name="Prince of Persia (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Pro Wrestling (USA, Europe, Brazil) (En)">
+    <rom name="Pro Wrestling (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Pro Yakyuu, The - Pennant Race (Japan)">
+    <rom name="Pro Yakyuu, The - Pennant Race (Japan).zip" />
+  </game>
+  <game name="Psychic World (Europe, Brazil) (En)">
+    <rom name="Psychic World (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Psycho Fox (USA, Europe, Brazil) (En)">
+    <rom name="Psycho Fox (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Putt &amp; Putter (Europe, Brazil) (En)">
+    <rom name="Putt &amp; Putter (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Quartet (USA, Europe)">
+    <rom name="Quartet (USA, Europe).zip" />
+  </game>
+  <game name="R.C. Grand Prix (USA, Europe, Brazil) (En)">
+    <rom name="R.C. Grand Prix (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Rainbow Islands (Europe)">
+    <rom name="Rainbow Islands (Europe).zip" />
+  </game>
+  <game name="Rambo - First Blood Part II (USA)">
+    <rom name="Rambo - First Blood Part II (USA).zip" />
+  </game>
+  <game name="Rambo III (USA, Europe, Brazil) (En)">
+    <rom name="Rambo III (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Rampage (USA, Europe, Brazil) (En)">
+    <rom name="Rampage (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Rampart (Europe)">
+    <rom name="Rampart (Europe).zip" />
+  </game>
+  <game name="Rastan (USA, Europe, Brazil) (En)">
+    <rom name="Rastan (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Reggie Jackson Baseball (USA)">
+    <rom name="Reggie Jackson Baseball (USA).zip" />
+  </game>
+  <game name="Renegade (Europe, Brazil) (En)">
+    <rom name="Renegade (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Rescue Mission (USA, Europe, Brazil) (En)">
+    <rom name="Rescue Mission (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Road Rash (Europe, Brazil) (En)">
+    <rom name="Road Rash (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="RoboCop 3 (Europe, Brazil) (En)">
+    <rom name="RoboCop 3 (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Running Battle (Europe, Brazil) (En)">
+    <rom name="Running Battle (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sagaia (Europe, Brazil) (En)">
+    <rom name="Sagaia (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Satellite 7 (Japan) (En)">
+    <rom name="Satellite 7 (Japan).zip" />
+  </game>
+  <game name="Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es)">
+    <rom name="Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es).zip" />
+  </game>
+  <game name="Scramble Spirits (Europe, Brazil) (En)">
+    <rom name="Scramble Spirits (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sega Chess (Europe, Brazil) (En)">
+    <rom name="Sega Chess (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sega World Tournament Golf (Europe, Brazil) (En)">
+    <rom name="Sega World Tournament Golf (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sensible Soccer (Europe)">
+    <rom name="Sensible Soccer (Europe).zip" />
+  </game>
+  <game name="Shadow Dancer - The Secret of Shinobi (Europe, Brazil) (En)">
+    <rom name="Shadow Dancer - The Secret of Shinobi (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Shadow of the Beast (Europe, Brazil) (En)">
+    <rom name="Shadow of the Beast (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Shanghai (USA, Europe)">
+    <rom name="Shanghai (USA, Europe).zip" />
+  </game>
+  <game name="Shinobi (USA, Europe, Brazil) (En) (Rev 1)">
+    <rom name="Shinobi (USA, Europe, Brazil) (En) (Rev 1).zip" />
+  </game>
+  <game name="Shooting Gallery (USA, Europe, Brazil) (En)">
+    <rom name="Shooting Gallery (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Simpsons, The - Bart vs. The Space Mutants (Europe, Brazil) (En)">
+    <rom name="Simpsons, The - Bart vs. The Space Mutants (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Simpsons, The - Bart vs. The World (Europe, Brazil) (En)">
+    <rom name="Simpsons, The - Bart vs. The World (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Slap Shot (USA, Europe, Brazil) (En)">
+    <rom name="Slap Shot (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Smurfs, The (Europe, Brazil) (En,Fr,De,Es)">
+    <rom name="Smurfs, The (Europe, Brazil) (En,Fr,De,Es).zip" />
+  </game>
+  <game name="Solomon no Kagi - Oujo Rihita no Namida (Japan)">
+    <rom name="Solomon no Kagi - Oujo Rihita no Namida (Japan).zip" />
+  </game>
+  <game name="Sonic Chaos (Europe, Brazil) (En)">
+    <rom name="Sonic Chaos (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sonic Spinball (Europe, Brazil) (En)">
+    <rom name="Sonic Spinball (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sonic The Hedgehog (USA, Europe, Brazil) (En)">
+    <rom name="Sonic The Hedgehog (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1)">
+    <rom name="Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1).zip" />
+  </game>
+  <game name="Space Gun (Europe)">
+    <rom name="Space Gun (Europe).zip" />
+  </game>
+  <game name="Space Harrier (Japan, USA) (En)">
+    <rom name="Space Harrier (Japan, USA) (En).zip" />
+  </game>
+  <game name="Space Harrier 3-D (USA, Europe, Brazil) (En)">
+    <rom name="Space Harrier 3-D (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Special Criminal Investigation (Europe)">
+    <rom name="Special Criminal Investigation (Europe).zip" />
+  </game>
+  <game name="Speedball (Europe) (Rev 1)">
+    <rom name="Speedball (Europe) (Rev 1).zip" />
+  </game>
+  <game name="Speedball 2 (Europe)">
+    <rom name="Speedball 2 (Europe).zip" />
+  </game>
+  <game name="SpellCaster (USA, Europe, Brazil) (En)">
+    <rom name="SpellCaster (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Spider-Man (USA, Europe, Brazil) (En)">
+    <rom name="Spider-Man (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Spider-Man - Return of the Sinister Six (Europe, Brazil) (En)">
+    <rom name="Spider-Man - Return of the Sinister Six (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sports Pad Football (USA)">
+    <rom name="Sports Pad Football (USA).zip" />
+  </game>
+  <game name="Sports Pad Soccer (Japan) (En)">
+    <rom name="Sports Pad Soccer (Japan).zip" />
+  </game>
+  <game name="Spy vs Spy (USA, Europe, Brazil) (En)">
+    <rom name="Spy vs Spy (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Star Wars (Europe, Brazil) (En)">
+    <rom name="Star Wars (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Streets of Rage (Europe, Brazil) (En)">
+    <rom name="Streets of Rage (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Streets of Rage II (Europe, Brazil) (En)">
+    <rom name="Streets of Rage II (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Strider (USA, Europe, Brazil) (En)">
+    <rom name="Strider (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Strider II (Europe, Brazil) (En)">
+    <rom name="Strider II (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Submarine Attack (Europe, Brazil) (En)">
+    <rom name="Submarine Attack (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Sukeban Deka II - Shoujo Tekkamen Densetsu (Japan)">
+    <rom name="Sukeban Deka II - Shoujo Tekkamen Densetsu (Japan).zip" />
+  </game>
+  <game name="Summer Games (Europe, Brazil) (En)">
+    <rom name="Summer Games (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Super Kick Off (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)">
+    <rom name="Super Kick Off (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv).zip" />
+  </game>
+  <game name="Super Monaco GP (USA)">
+    <rom name="Super Monaco GP (USA).zip" />
+  </game>
+  <game name="Super Off Road (Europe)">
+    <rom name="Super Off Road (Europe).zip" />
+  </game>
+  <game name="Super Racing (Japan) (En)">
+    <rom name="Super Racing (Japan).zip" />
+  </game>
+  <game name="Super Smash T.V. (Europe)">
+    <rom name="Super Smash T.V. (Europe).zip" />
+  </game>
+  <game name="Super Space Invaders (Europe)">
+    <rom name="Super Space Invaders (Europe).zip" />
+  </game>
+  <game name="Super Tennis (USA, Europe)">
+    <rom name="Super Tennis (USA, Europe).zip" />
+  </game>
+  <game name="Superman - The Man of Steel (Europe, Brazil) (En)">
+    <rom name="Superman - The Man of Steel (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="T2 - The Arcade Game (Europe)">
+    <rom name="T2 - The Arcade Game (Europe).zip" />
+  </game>
+  <game name="Taito Chase H.Q. (Europe)">
+    <rom name="Taito Chase H.Q. (Europe).zip" />
+  </game>
+  <game name="Taz-Mania (Europe, Brazil) (En)">
+    <rom name="Taz-Mania (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Tecmo World Cup '93 (Europe)">
+    <rom name="Tecmo World Cup '93 (Europe).zip" />
+  </game>
+  <game name="Teddy Boy (USA, Europe, Brazil) (En)">
+    <rom name="Teddy Boy (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Tennis Ace (Europe, Brazil) (En)">
+    <rom name="Tennis Ace (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Tensai Bakabon (Japan)">
+    <rom name="Tensai Bakabon (Japan).zip" />
+  </game>
+  <game name="Terminator 2 - Judgment Day (Europe)">
+    <rom name="Terminator 2 - Judgment Day (Europe).zip" />
+  </game>
+  <game name="Terminator, The (Europe)">
+    <rom name="Terminator, The (Europe).zip" />
+  </game>
+  <game name="Thunder Blade (USA, Europe, Brazil) (En)">
+    <rom name="Thunder Blade (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Time Soldiers (USA, Europe, Brazil) (En)">
+    <rom name="Time Soldiers (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Tom and Jerry - The Movie (Europe, Brazil) (En)">
+    <rom name="Tom and Jerry - The Movie (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="TransBot (USA, Europe, Brazil) (En)">
+    <rom name="TransBot (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Trivial Pursuit - Genus Edition (Europe) (En,Fr,De,Es)">
+    <rom name="Trivial Pursuit - Genus Edition (Europe) (En,Fr,De,Es).zip" />
+  </game>
+  <game name="Ultima IV - Quest of the Avatar (Europe, Brazil) (En)">
+    <rom name="Ultima IV - Quest of the Avatar (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Ultimate Soccer (Europe, Brazil) (En,Fr,De,Es,It)">
+    <rom name="Ultimate Soccer (Europe, Brazil) (En,Fr,De,Es,It).zip" />
+  </game>
+  <game name="Vigilante (USA, Europe, Brazil) (En)">
+    <rom name="Vigilante (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="WWF Wrestlemania - Steel Cage Challenge (Europe, Brazil) (En)">
+    <rom name="WWF Wrestlemania - Steel Cage Challenge (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Walter Payton Football (USA)">
+    <rom name="Walter Payton Football (USA).zip" />
+  </game>
+  <game name="Wanted (USA, Europe, Brazil) (En)">
+    <rom name="Wanted (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Where in the World is Carmen Sandiego (USA)">
+    <rom name="Where in the World is Carmen Sandiego (USA).zip" />
+  </game>
+  <game name="Wimbledon (Europe)">
+    <rom name="Wimbledon (Europe).zip" />
+  </game>
+  <game name="Wimbledon II (Europe, Brazil) (En)">
+    <rom name="Wimbledon II (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Winter Olympics (Europe) (En,Fr,De,Es,It,Pt,Sv,No)">
+    <rom name="Winter Olympics (Europe) (En,Fr,De,Es,It,Pt,Sv,No).zip" />
+  </game>
+  <game name="Wolfchild (Europe, Brazil) (En)">
+    <rom name="Wolfchild (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Wonder Boy (USA, Europe, Brazil) (En) (Rev 1)">
+    <rom name="Wonder Boy (USA, Europe, Brazil) (En) (Rev 1).zip" />
+  </game>
+  <game name="Wonder Boy III - The Dragon's Trap (USA, Europe)">
+    <rom name="Wonder Boy III - The Dragon's Trap (USA, Europe).zip" />
+  </game>
+  <game name="Wonder Boy in Monster Land (USA, Europe)">
+    <rom name="Wonder Boy in Monster Land (USA, Europe).zip" />
+  </game>
+  <game name="Wonder Boy in Monster World (Europe)">
+    <rom name="Wonder Boy in Monster World (Europe).zip" />
+  </game>
+  <game name="Woody Pop - Shinjinrui no Block Kuzushi (Japan) (En)">
+    <rom name="Woody Pop - Shinjinrui no Block Kuzushi (Japan).zip" />
+  </game>
+  <game name="World Class Leaderboard (Europe, Brazil) (En)">
+    <rom name="World Class Leaderboard (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="World Cup Italia '90 (Europe, Brazil) (En)">
+    <rom name="World Cup Italia '90 (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="World Cup USA 94 (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)">
+    <rom name="World Cup USA 94 (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv).zip" />
+  </game>
+  <game name="World Games (Europe, Brazil) (En)">
+    <rom name="World Games (Europe, Brazil) (En).zip" />
+  </game>
+  <game name="World Grand Prix (USA, Brazil) (En)">
+    <rom name="World Grand Prix (USA, Brazil) (En).zip" />
+  </game>
+  <game name="Xenon 2 - Megablast (Europe) (Rev 1)">
+    <rom name="Xenon 2 - Megablast (Europe) (Rev 1).zip" />
+  </game>
+  <game name="Ys - The Vanished Omens (USA, Europe, Brazil) (En)">
+    <rom name="Ys - The Vanished Omens (USA, Europe, Brazil) (En).zip" />
+  </game>
+  <game name="Zillion (USA, Europe) (Rev 1)">
+    <rom name="Zillion (USA, Europe) (Rev 1).zip" />
+  </game>
+  <game name="Zool - Ninja of the 'Nth' Dimension (Europe)">
+    <rom name="Zool - Ninja of the 'Nth' Dimension (Europe).zip" />
+  </game>
+</datafile>

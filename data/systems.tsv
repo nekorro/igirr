@@ -1,0 +1,52 @@
+NES	Nintendo Entertainment System	ni	Nintendo - Nintendo Entertainment System (Headered).zip	/media/fat/games/NES	console
+SNES	Super Nintendo	ni	Nintendo - Super Nintendo Entertainment System.zip	/media/fat/games/SNES	console
+N64	Nintendo 64	ni	Nintendo - Nintendo 64 (BigEndian).zip	/media/fat/games/N64	console
+GB	Nintendo GameBoy	ni	Nintendo - Game Boy.zip	/media/fat/games/GAMEBOY	console
+GBC	Nintendo GameBoy Color	ni	Nintendo - Game Boy Color.zip	/media/fat/games/GAMEBOY	console
+GBA	GameBoy Advance	ni	Nintendo - Game Boy Advance.zip	/media/fat/games/GBA	console
+POKEMINI	Nintendo Pokemon Mini	ni	Nintendo - Pokemon Mini.zip	/media/fat/games/PokemonMini	console
+A2600	Atari 2600	ni	Atari - 2600.zip	/media/fat/games/ATARI2600	console
+A5200	Atari 5200	ni	Atari - 5200.zip	/media/fat/games/ATARI5200	console
+A7800	Atari 7800	ni	Atari - 7800 (A78).zip	/media/fat/games/ATARI7800	console
+LYNX	Atari Lynx	ni	Atari - Lynx (LNX).zip	/media/fat/games/AtariLynx	console
+TG16	NEC TurboGrafx-16 / PC-Engine	ni	NEC - PC Engine - TurboGrafx-16.zip	/media/fat/games/TGFX16	console
+TG16CD	NEC TurboGrafx-CD / PC-Engine CD	ia	chd_pcecd	/media/fat/games/TGFX16-CD	console
+SGX	NEC SuperGrafx	ni	NEC - PC Engine SuperGrafx.zip	/media/fat/games/TGFX16	console
+SMS	SEGA Master System	ni	Sega - Master System - Mark III.zip	/media/fat/games/SMS	console
+GG	SEGA Game Gear	ni	Sega - Game Gear.zip	/media/fat/games/SMS	console
+SG1000	SEGA SG-1000	ni	Sega - SG-1000.zip	/media/fat/games/SG1000	console
+MD	SEGA Mega Drive	ni	Sega - Mega Drive - Genesis.zip	/media/fat/games/MegaDrive	console
+S32X	SEGA 32X	ni	Sega - 32X.zip	/media/fat/games/S32X	console
+MCD	SEGA MegaCD / SegaCD	ia	corpse-killer-usa-32-x-cd	/media/fat/games/MegaCD	console
+SS	SEGA Saturn	ia	chd_saturn	/media/fat/games/Saturn	console
+NGP	SNK Neo Geo Pocket	ni	SNK - NeoGeo Pocket.zip	/media/fat/games/NeoGeoPocket	console
+NGPC	SNK Neo Geo Pocket Color	ni	SNK - NeoGeo Pocket Color.zip	/media/fat/games/NeoGeoPocket	console
+PSXUS	Sony PlayStation USA	ia	chd_psx	/media/fat/games/PSX	console
+PSXEU	Sony PlayStation Europe	ia	chd_psx_eur	/media/fat/games/PSX	console
+PSXJP	Sony PlayStation Japan	ia	chd_psx_jap	/media/fat/games/PSX	console
+PSXJP2	Sony PlayStation Japan #2	ia	chd_psx_jap_p2	/media/fat/games/PSX	console
+PSXMISC	Sony PlayStation Miscellaneous	ia	chd_psx_misc	/media/fat/games/PSX	console
+INTV	Mattel Intellivision	ni	Mattel - Intellivision.zip	/media/fat/games/Intellivision	console
+COLECO	ColecoVision	ni	Coleco - ColecoVision.zip	/media/fat/games/Coleco	console
+VECTREX	GCE Vectrex	ni	GCE - Vectrex.zip	/media/fat/games/VECTREX	console
+ODYSSEY2	Magnavox Odyssey 2	ni	Magnavox - Odyssey 2.zip	/media/fat/games/Odyssey2	console
+CHANNELF	Fairchild Channel F	ni	Fairchild - Channel F.zip	/media/fat/games/ChannelF	console
+WS	WonderSwan	ni	Bandai - WonderSwan.zip	/media/fat/games/WonderSwan	console
+WSC	WonderSwan Color	ni	Bandai - WonderSwan Color.zip	/media/fat/games/WonderSwanColor	console
+PV1000	Casio PV-1000	ni	Casio - PV-1000.zip	/media/fat/games/Casio_PV-1000	console
+ASTROCADE	Bally Astrocade	ni	Bally - Astrocade.zip	/media/fat/games/Astrocade	console
+ARCADIA	Emerson Arcadia 2001	ni	Emerson - Arcadia 2001.zip	/media/fat/games/Arcadia	console
+ADVISION	Entex Adventure Vision	ni	Entex - Adventure Vision.zip	/media/fat/games/AVision	console
+GAMATE	Bit Corporation Gamate	ni	Bit Corporation - Gamate.zip	/media/fat/games/Gamate	console
+MEGADUCK	Welback Mega Duck	ni	Welback - Mega Duck.zip	/media/fat/games/MegaDuck	console
+SCV	Epoch Super Cassette Vision	ni	Epoch - Super Cassette Vision.zip	/media/fat/games/SCV	console
+C64	Commodore 64	ni	Commodore - Commodore 64.zip	/media/fat/games/C64	computer
+VIC20	Commodore VIC-20	ni	Commodore - VIC-20.zip	/media/fat/games/VIC20	computer
+C16	Commodore 16 / Plus-4	ni	Commodore - Plus-4.zip	/media/fat/games/C16	computer
+MSX	Microsoft MSX	ni	Microsoft - MSX.zip	/media/fat/games/MSX	computer
+MSX2	Microsoft MSX2	ni	Microsoft - MSX2.zip	/media/fat/games/MSX	computer
+ATARIST	Atari ST	ni	Atari - ST.zip	/media/fat/games/AtariST	computer
+ATARI800	Atari 800 / XL / XE	ni	Atari - 8-bit Family.zip	/media/fat/games/ATARI800	computer
+RX78	Bandai RX-78 Gundam	ni	Bandai - Gundam RX-78.zip	/media/fat/games/RX-78	computer
+AO486	0MHz DOS Collection	ia	0mhz-dos	/media/fat	computer
+CD32	Amiga CD32	ia	commodore-amiga-cd32-redump-collection	/media/fat/games/AmigaCD32	computer

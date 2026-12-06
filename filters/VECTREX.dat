@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>VECTREX USA - Japan - Europe 1G1R</name>
+    <description>GCE Vectrex; No-Intro 20260525-000205; Igir 5.8.1 selection</description>
+  </header>
+  <game name="3D Crazy Coaster (USA)">
+    <rom name="3D Crazy Coaster (USA).zip" />
+  </game>
+  <game name="3D Mine Storm (USA)">
+    <rom name="3D Mine Storm (USA).zip" />
+  </game>
+  <game name="3D Narrow Escape (USA)">
+    <rom name="3D Narrow Escape (USA).zip" />
+  </game>
+  <game name="AnimAction - Advanced Animation (USA)">
+    <rom name="AnimAction - Advanced Animation (USA).zip" />
+  </game>
+  <game name="Art Master (USA)">
+    <rom name="Art Master (USA).zip" />
+  </game>
+  <game name="Berzerk (USA)">
+    <rom name="Berzerk (USA).zip" />
+  </game>
+  <game name="Melody Master - Music Composition and Entertainment (USA)">
+    <rom name="Melody Master - Music Composition and Entertainment (USA).zip" />
+  </game>
+  <game name="Mine Storm II (USA) (Rev 2)">
+    <rom name="Mine Storm II (USA) (Rev 2).zip" />
+  </game>
+  <game name="Polar Rescue (USA)">
+    <rom name="Polar Rescue (USA).zip" />
+  </game>
+  <game name="Pole Position (USA)">
+    <rom name="Pole Position (USA).zip" />
+  </game>
+  <game name="Star Castle (USA)">
+    <rom name="Star Castle (USA).zip" />
+  </game>
+  <game name="Star Trek - The Motion Picture (USA)">
+    <rom name="Star Trek - The Motion Picture (USA).zip" />
+  </game>
+  <game name="WebWarp (Europe)">
+    <rom name="WebWarp (Europe).zip" />
+  </game>
+</datafile>

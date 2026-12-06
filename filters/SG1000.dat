@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>SG1000 USA - Japan - Europe 1G1R</name>
+    <description>SEGA SG-1000; No-Intro 20231205-110448; Igir 5.8.1 selection</description>
+  </header>
+  <game name="007 James Bond (Japan) (Othello Multivision)">
+    <rom name="007 James Bond (Japan) (Othello Multivision).zip" />
+  </game>
+  <game name="Bank Panic (Japan)">
+    <rom name="Bank Panic (Japan).zip" />
+  </game>
+  <game name="Black Onyx, The (Japan)">
+    <rom name="Black Onyx, The (Japan).zip" />
+  </game>
+  <game name="Bomb Jack (Japan, Australia) (Ja)">
+    <rom name="Bomb Jack (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Borderline (Japan, Europe, Australia, New Zealand) (En)">
+    <rom name="Borderline (Japan, Europe, Australia, New Zealand) (En).zip" />
+  </game>
+  <game name="C_So! (Japan)">
+    <rom name="C_So! (Japan).zip" />
+  </game>
+  <game name="Castle, The (Japan)">
+    <rom name="Castle, The (Japan).zip" />
+  </game>
+  <game name="Chack'n Pop (Japan)">
+    <rom name="Chack'n Pop (Japan).zip" />
+  </game>
+  <game name="Challenge Derby (Japan) (Rev 1) (Othello Multivision)">
+    <rom name="Challenge Derby (Japan) (Rev 1) (Othello Multivision).zip" />
+  </game>
+  <game name="Champion Baseball (Japan, Australia, New Zealand) (Ja)">
+    <rom name="Champion Baseball (Japan, Australia, New Zealand) (Ja).zip" />
+  </game>
+  <game name="Champion Billiards (Japan)">
+    <rom name="Champion Billiards (Japan).zip" />
+  </game>
+  <game name="Champion Boxing (Japan) (Rev 1)">
+    <rom name="Champion Boxing (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Champion Golf (Japan) (Rev 1)">
+    <rom name="Champion Golf (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Champion Ice Hockey (Japan)">
+    <rom name="Champion Ice Hockey (Japan).zip" />
+  </game>
+  <game name="Champion Kendou (Japan)">
+    <rom name="Champion Kendou (Japan).zip" />
+  </game>
+  <game name="Champion Pro Wrestling (Japan)">
+    <rom name="Champion Pro Wrestling (Japan).zip" />
+  </game>
+  <game name="Champion Soccer (Japan, Europe) (Ja)">
+    <rom name="Champion Soccer (Japan, Europe) (Ja).zip" />
+  </game>
+  <game name="Champion Tennis (Japan, Europe, Australia, New Zealand) (Ja)">
+    <rom name="Champion Tennis (Japan, Europe, Australia, New Zealand) (Ja).zip" />
+  </game>
+  <game name="Championship Lode Runner (Japan, Australia) (Ja)">
+    <rom name="Championship Lode Runner (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Choplifter (Japan, Australia) (Ja)">
+    <rom name="Choplifter (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Congo Bongo (Japan, Europe, Australia, New Zealand) (En) (Rev 1)">
+    <rom name="Congo Bongo (Japan, Europe, Australia, New Zealand) (En) (Rev 1).zip" />
+  </game>
+  <game name="Doki Doki Penguin Land (Japan)">
+    <rom name="Doki Doki Penguin Land (Japan).zip" />
+  </game>
+  <game name="Dragon Wang (Japan) (Rev 1)">
+    <rom name="Dragon Wang (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Drol (Japan, Australia) (Ja)">
+    <rom name="Drol (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Elevator Action (Japan)">
+    <rom name="Elevator Action (Japan).zip" />
+  </game>
+  <game name="Exerion (Japan, Europe, Australia, New Zealand) (En)">
+    <rom name="Exerion (Japan, Europe, Australia, New Zealand) (En).zip" />
+  </game>
+  <game name="Flicky (Japan) (Rev 1)">
+    <rom name="Flicky (Japan) (Rev 1).zip" />
+  </game>
+  <game name="GP World (Japan) (Rev 1)">
+    <rom name="GP World (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Girl's Garden (Japan, Australia) (Ja)">
+    <rom name="Girl's Garden (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Golgo 13 (Japan)">
+    <rom name="Golgo 13 (Japan).zip" />
+  </game>
+  <game name="Gulkave (Japan)">
+    <rom name="Gulkave (Japan).zip" />
+  </game>
+  <game name="Guzzler (Japan) (Othello Multivision)">
+    <rom name="Guzzler (Japan) (Othello Multivision).zip" />
+  </game>
+  <game name="H.E.R.O. (Japan)">
+    <rom name="H.E.R.O. (Japan).zip" />
+  </game>
+  <game name="Hang On II (Japan, Australia) (Ja)">
+    <rom name="Hang On II (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Home Mahjong (Japan) (Rev 1)">
+    <rom name="Home Mahjong (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Hustle Chumy (Japan)">
+    <rom name="Hustle Chumy (Japan).zip" />
+  </game>
+  <game name="Hyper Sports (Japan)">
+    <rom name="Hyper Sports (Japan).zip" />
+  </game>
+  <game name="Lode Runner (Japan, Europe, Australia) (En)">
+    <rom name="Lode Runner (Japan, Europe, Australia) (En).zip" />
+  </game>
+  <game name="Mahjong (Japan) (Rev 1)">
+    <rom name="Mahjong (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Monaco GP (Japan, Europe) (Ja) (Rev 2)">
+    <rom name="Monaco GP (Japan, Europe) (Ja) (Rev 2).zip" />
+  </game>
+  <game name="N-Sub (Japan, Europe, Australia, New Zealand) (Ja)">
+    <rom name="N-Sub (Japan, Europe, Australia, New Zealand) (Ja).zip" />
+  </game>
+  <game name="Ninja Princess (Japan, Australia) (Ja)">
+    <rom name="Ninja Princess (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Okamoto Ayako no Match Play Golf (Japan) (Rev 1) (Othello Multivision)">
+    <rom name="Okamoto Ayako no Match Play Golf (Japan) (Rev 1) (Othello Multivision).zip" />
+  </game>
+  <game name="Orguss (Japan, Europe, Australia, New Zealand) (En)">
+    <rom name="Orguss (Japan, Europe, Australia, New Zealand) (En).zip" />
+  </game>
+  <game name="Othello (Japan)">
+    <rom name="Othello (Japan).zip" />
+  </game>
+  <game name="Pacar (Japan, Europe, Australia, New Zealand) (En)">
+    <rom name="Pacar (Japan, Europe, Australia, New Zealand) (En).zip" />
+  </game>
+  <game name="Pachinko (Japan)">
+    <rom name="Pachinko (Japan).zip" />
+  </game>
+  <game name="Pachinko II (Japan)">
+    <rom name="Pachinko II (Japan).zip" />
+  </game>
+  <game name="Pitfall II - The Lost Caverns (Japan) (Rev 1)">
+    <rom name="Pitfall II - The Lost Caverns (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Pop Flamer (Japan, Europe, Australia, New Zealand) (En)">
+    <rom name="Pop Flamer (Japan, Europe, Australia, New Zealand) (En).zip" />
+  </game>
+  <game name="Q-bert (Japan) (Othello Multivision)">
+    <rom name="Q-bert (Japan) (Othello Multivision).zip" />
+  </game>
+  <game name="Rock n' Bolt (Japan)">
+    <rom name="Rock n' Bolt (Japan).zip" />
+  </game>
+  <game name="SG-1000 M2 Test Cartridge (Japan)">
+    <rom name="SG-1000 M2 Test Cartridge (Japan).zip" />
+  </game>
+  <game name="Safari Hunting (Japan, Europe, Australia, New Zealand) (Ja)">
+    <rom name="Safari Hunting (Japan, Europe, Australia, New Zealand) (Ja).zip" />
+  </game>
+  <game name="Safari Race (Japan, Europe, Australia, New Zealand) (Ja)">
+    <rom name="Safari Race (Japan, Europe, Australia, New Zealand) (Ja).zip" />
+  </game>
+  <game name="San-nin Mahjong (Japan) (Othello Multivision)">
+    <rom name="San-nin Mahjong (Japan) (Othello Multivision).zip" />
+  </game>
+  <game name="Sega Flipper (Japan, Europe, Australia, New Zealand) (En)">
+    <rom name="Sega Flipper (Japan, Europe, Australia, New Zealand) (En).zip" />
+  </game>
+  <game name="Sega-Galaga (Japan, Australia) (Ja)">
+    <rom name="Sega-Galaga (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Serizawa Hachidan no Tsumeshougi (Japan)">
+    <rom name="Serizawa Hachidan no Tsumeshougi (Japan).zip" />
+  </game>
+  <game name="Shinnyushain Tooru-kun (Japan)">
+    <rom name="Shinnyushain Tooru-kun (Japan).zip" />
+  </game>
+  <game name="Sindbad Mystery (Japan, Europe, Australia, New Zealand) (En)">
+    <rom name="Sindbad Mystery (Japan, Europe, Australia, New Zealand) (En).zip" />
+  </game>
+  <game name="Soukoban (Japan, Australia) (Ja)">
+    <rom name="Soukoban (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Space Armor (Japan) (Rev 1) (Othello Multivision)">
+    <rom name="Space Armor (Japan) (Rev 1) (Othello Multivision).zip" />
+  </game>
+  <game name="Space Invaders (Japan)">
+    <rom name="Space Invaders (Japan).zip" />
+  </game>
+  <game name="Space Mountain (Japan) (Othello Multivision)">
+    <rom name="Space Mountain (Japan) (Othello Multivision).zip" />
+  </game>
+  <game name="Space Slalom (Japan)">
+    <rom name="Space Slalom (Japan).zip" />
+  </game>
+  <game name="Star Force (Japan, Australia) (Ja)">
+    <rom name="Star Force (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Star Jacker (Japan, Europe) (En) (Rev 2)">
+    <rom name="Star Jacker (Japan, Europe) (En) (Rev 2).zip" />
+  </game>
+  <game name="Super Tank (Japan)">
+    <rom name="Super Tank (Japan).zip" />
+  </game>
+  <game name="Wonder Boy (Japan) (Rev 1)">
+    <rom name="Wonder Boy (Japan) (Rev 1).zip" />
+  </game>
+  <game name="Yamato (Japan, Europe, Australia, New Zealand) (En)">
+    <rom name="Yamato (Japan, Europe, Australia, New Zealand) (En).zip" />
+  </game>
+  <game name="Zaxxon (Japan)">
+    <rom name="Zaxxon (Japan).zip" />
+  </game>
+  <game name="Zippy Race (Japan, Australia) (Ja)">
+    <rom name="Zippy Race (Japan, Australia) (Ja).zip" />
+  </game>
+  <game name="Zoom 909 (Japan)">
+    <rom name="Zoom 909 (Japan).zip" />
+  </game>
+</datafile>
