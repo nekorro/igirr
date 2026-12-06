@@ -1,7 +1,7 @@
 {
   "v": 1,
   "db_id": "nekorro/igirrr",
-  "timestamp": 1796572133,
+  "timestamp": 1796586840,
   "files": {
     "Scripts/igirr.sh": {
       "hash": "ec9d7e20c8719dc1950e2263f9c76f4c",
@@ -159,8 +159,8 @@
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/igirr.sh"
     },
     "Scripts/igirr/lib/archive.sh": {
-      "hash": "3340f4a522153273dcfb11c5d3487166",
-      "size": 3288,
+      "hash": "27f945bcaff318d06c33196a553fd582",
+      "size": 3766,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/lib/archive.sh"
     },
     "Scripts/igirr/lib/browser.sh": {
@@ -179,13 +179,13 @@
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/lib/dat.sh"
     },
     "Scripts/igirr/lib/download.sh": {
-      "hash": "a4c0f1d169ffa5f57f21d895428e888c",
-      "size": 6490,
+      "hash": "ed2f15cd7b87400b775d5e85bd46a1df",
+      "size": 6587,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/lib/download.sh"
     },
     "Scripts/igirr/lib/progress.sh": {
-      "hash": "3119391e3eafd842c4dd767d46e6d809",
-      "size": 1288,
+      "hash": "f4e9cf822e8e16ceffafe87caf99feea",
+      "size": 4326,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/lib/progress.sh"
     },
     "Scripts/igirr/lib/settings.sh": {

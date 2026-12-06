@@ -3,6 +3,7 @@ set -eu
 cd "$(dirname "$0")/.."
 [[ -f lib/download.sh ]] || { echo 'FAIL: downloader unavailable'; exit 1; }
 source lib/archive.sh
+source lib/progress.sh
 source lib/catalog.sh
 source lib/download.sh
 s=$(mktemp -d); trap 'rm -rf -- "$s"' EXIT

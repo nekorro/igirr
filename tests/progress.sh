@@ -22,4 +22,30 @@ menu_refresh_catalogs NES SNES
 grep -q '^0:.*1/2.*Fetching catalog' "$state/progress"
 grep -q '^50:.*2/2.*Processing catalog' "$state/progress"
 grep -q '^100:' "$state/progress"
-echo 'PASS: batch counts, early stop and catalog stages'
+[[ $(progress_transfer_text 13107200 50331648 2202010) == '12.5 MiB / 48.0 MiB · 2.1 MiB/s' ]]
+[[ $(progress_transfer_text 1024 - 0) == '1.0 KiB · 0 B/s' ]]
+printf 'HTTP/1.1 302 Found\r\nContent-Length: 42\r\n\r\n' > "$state/headers"
+if progress_response_size "$state/headers"; then exit 1; fi
+printf 'HTTP/1.1 200 Connection established\r\n\r\nHTTP/2 200\r\ncOnTeNt-LeNgTh: 50331648\r\n\r\n' > "$state/headers"
+[[ $(progress_response_size "$state/headers") == 50331648 ]]
+printf 'HTTP/2 200\r\nTransfer-Encoding: chunked\r\nContent-Length: 42\r\n\r\n' > "$state/headers"
+[[ $(progress_response_size "$state/headers") == - ]]
+printf 'HTTP/2 200\r\nContent-Length: 8192\r\n\r\n' > "$state/headers"
+printf '%2048s' '' > "$state/payload"
+printf '50\tGame name\t%s\t%s\t-\n50\tChecking file\n' "$state/payload" "$state/headers" |
+    progress_frames > "$state/frames"
+grep -Fxq '2.0 KiB / 8.0 KiB · 0 B/s' "$state/frames"
+[[ $(grep -c '/s$' "$state/frames") == 1 ]]
+grep -Fq 'Checking file' "$state/frames"
+[[ $(progress_millis '1796571287,125000') == 1796571287125 ]]
+{
+    printf '25\tGrowing file\t%s\t%s\t-\n' "$state/payload" "$state/headers"
+    sleep 0.4
+    printf '%4096s' '' >> "$state/payload"
+    sleep 1.5
+    printf '%8192s' '' > "$state/second"
+    printf '50\tNext transfer\t%s\t%s\t-\n' "$state/second" "$state/headers"
+} | progress_frames > "$state/live-frames"
+grep -Eq '^6\.0 KiB / 8\.0 KiB · [1-9][0-9.]* (B|KiB)/s$' "$state/live-frames"
+grep -Fxq '8.0 KiB / 8.0 KiB · 0 B/s' "$state/live-frames"
+echo 'PASS: batch counts, catalog stages, transfer size and speed'

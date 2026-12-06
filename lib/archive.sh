@@ -50,14 +50,21 @@ archive_login() (
 )
 
 archive_get() (
-    local session=$1 url=$2 output=$3 reply status next rc attempt
-    local -a cookie=()
+    local session=$1 url=$2 output=$3 reply status next rc attempt headers
+    local -a cookie=() transfer=()
     [[ ! -s $session/cookies ]] || cookie=(--cookie "$session/cookies")
     for ((attempt=0; attempt<6; attempt++)); do
         [[ $url =~ ^https://([a-zA-Z0-9-]+\.)*archive\.org/[^[:space:][:cntrl:]]*$ && $url != *\\* ]] || { rm -f -- "$output"; return 11; }
+        if [[ -n ${4:-} && -n ${progress_fd:-} ]]; then
+            headers=$output.headers.$attempt
+            transfer=(--dump-header "$headers" --suppress-connect-headers)
+            if ((attempt)); then rm -f -- "$output" || return 13; fi
+            progress_update "$progress_percent" "$progress_item" "$output" "$headers" "$4"
+        fi
         rc=0
-        reply=$(archive_curl --max-time 0 --speed-limit 1 --speed-time 45 --globoff "${cookie[@]}" \
+        reply=$(archive_curl --max-time 0 --speed-limit 1 --speed-time 45 --globoff "${cookie[@]}" "${transfer[@]}" \
             --output "$output" --write-out $'%{http_code}\n%{redirect_url}' "$url") || rc=$?
+        if ((${#transfer[@]})); then progress_update "$progress_percent" "$progress_item"; fi
         if ((rc)); then
             rm -f -- "$output"
             if ((rc == 23)); then return 13; fi

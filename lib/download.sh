@@ -89,7 +89,8 @@ download_row() (
         ia) url="https://archive.org/download/$source/$(download_encode_path "$path")" ;;
         *) return 21 ;;
     esac
-    archive_get "$session" "$url" "$work/payload" || return $?
+    archive_get "$session" "$url" "$work/payload" "$size" || return $?
+    progress_update "${progress_percent:-0}" "${progress_item:-$path} — checking file"
     [[ -s $work/payload ]] || return 21
     if [[ $size =~ ^[0-9]+$ ]]; then [[ $(stat -c %s -- "$work/payload") == "$size" ]] || return 21; fi
     if [[ $sha =~ ^[a-fA-F0-9]{40}$ ]]; then

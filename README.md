@@ -23,7 +23,7 @@ If you installed this project under its previous name (`igirrr`), replace `downl
 
 ## Pick some games
 
-Open a system under **Consoles** or **Computers**. Use **Search** to find a game, Space to mark it, and **Download** when you’re ready. To change where games go, highlight the system and choose **Target folder**.
+Open a system under **Consoles** or **Computers**. Use **Search** to find a game, Space to mark it, and **Download** when you’re ready. The download screen shows batch progress, how much of the current file has arrived, and its download speed. To change where games go, highlight the system and choose **Target folder**.
 
 If a collection asks you to sign in, go to **Settings → Archive.org credentials**. igirr remembers your session, not your password. Sign in again when it expires, or use **Forget Archive.org session** to remove it. The saved session is on the SD card, so forget it before sharing the card.
 
