@@ -23,11 +23,11 @@ If you installed this project under its previous name (`igirrr`), replace `downl
 
 ## Pick some games
 
-Open a system under **Consoles** or **Computers**. Use **Search** to find a game, Space to mark it, and **Download** when you’re ready. The selection count includes games hidden by search or a DAT filter. **Select/Clear all** selects every matching game if nothing is marked, or clears the entire selection otherwise. The download screen shows batch progress, how much of the current file has arrived, and its download speed. To change where games go, highlight the system and choose **Target folder**.
+Open a system under **Consoles** or **Computers**. Use **Search** to find a game, Space to mark it, and **Download** when you’re ready. The selection count includes games hidden by search or a DAT filter. Use **Search** or **Download** to save fresh marks before pressing **Filter**. **Select/Clear all** selects every matching game if nothing is marked, or clears the entire selection otherwise. The download screen shows batch progress, how much of the current file has arrived, and its download speed. To change where games go, highlight the system and choose **Target folder**.
 
 If a collection asks you to sign in, go to **Settings → Archive.org credentials**. igirr remembers your session, not your password. Sign in again when it expires, or use **Forget Archive.org session** to remove it. The saved session is on the SD card, so forget it before sharing the card.
 
 ## Use a DAT filter
 
-- **Use a ready-made filter.** Open a system, mark the **Filter** row with Space, press **Download**, and pick its `.dat` from `Scripts/igirr/filters/` (for example, `NES.dat`). These filters aim for one version per game, preferring USA, then World, Japan, and Europe.
+- **Use a ready-made filter.** Open a system, press **Filter**, and pick its `.dat` from `Scripts/igirr/filters/` (for example, `NES.dat`). These filters aim for one version per game, preferring USA, then World, Japan, and Europe.
 - **Make your own.** Use a tool like [Igir](https://igir.io/) on your computer to prepare a DAT with the versions you want. Copy the file to your MiSTer and open it with **Filter** the same way. You don't need Igir on the MiSTer.

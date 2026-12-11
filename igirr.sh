@@ -239,7 +239,7 @@ menu_system() (
         if ((offset >= count)); then offset=0; fi
         end=$((offset+200)); if ((end > count)); then end=$count; fi
         filter_label=Filter; [[ -z $active_dat ]] || filter_label='Clear filter'
-        args=(filter "$filter_label (mark then press Download)" off)
+        args=()
         if ((offset)); then args+=(prev 'Previous page (mark then press Download)' off); fi
         for ((i=offset; i<end; i++)); do
             id=${visible[i]}
@@ -249,11 +249,12 @@ menu_system() (
             args+=("$id" "$name" "$mark")
         done
         if ((end < count)); then args+=(next 'Next page (mark then press Download)' off); fi
+        ((${#args[@]})) || args=(empty 'No matching games' off)
         search_label=Search; [[ -z $query ]] || search_label='Clear search'
         rc=0
         picks=$(ui --ok-label Download --extra-button --extra-label "$search_label" \
             --help-button --help-label 'Select/Clear all' --help-tags --help-status \
-            --cancel-label Back --separate-output --no-tags \
+            --cancel-label "$filter_label" --separate-output --no-tags \
             --checklist "$label — $count files | ${#selected[@]} selected | Space: mark, Esc: back" 0 0 0 "${args[@]}") || rc=$?
         navigation=
         case $rc in
@@ -265,30 +266,16 @@ menu_system() (
                 done
                 while IFS= read -r id; do
                     case $id in
-                        filter) navigation=filter ;;
-                        prev|next) [[ $navigation == filter ]] || navigation=$id ;;
+                        prev|next) navigation=$id ;;
                         *) if [[ $id =~ ^(0|[1-9][0-9]{0,8})$ && ${page[$id]+set} ]]; then selected[$id]=1; fi ;;
                     esac
                 done <<< "$picks" ;;
+            1) ;; # dialog Cancel returns no checklist state; keep the saved marks.
             *) break ;;
         esac
         case $rc in
             0)
                 case $navigation in
-                    filter)
-                        if [[ -n $active_dat ]]; then
-                            active_dat=; candidates=("${!rows[@]}")
-                        else
-                            picks=$(pick_dat "$dest") || continue
-                            if ! stats=$(dat_filter "$picks" "$catalog" "$filtered" ids); then
-                                ui --msgbox 'Cannot read this Logiqx DAT/fixdat file.' 8 62 || :
-                                continue
-                            fi
-                            mapfile -t candidates < "$filtered" || return 1
-                            active_dat=$picks
-                            ui --msgbox "Matches: ${#candidates[@]} files.\n$stats" 9 74 || :
-                        fi
-                        offset=0; view_dirty=1 ;;
                     prev) if ((offset)); then offset=$((offset-200)); fi ;;
                     next) if ((end < count)); then offset=$end; fi ;;
                     *) menu_download_selected ;;
@@ -301,6 +288,20 @@ menu_system() (
                     query=$picks
                 fi
                 needle=${query,,}; offset=0; view_dirty=1 ;;
+            1)
+                if [[ -n $active_dat ]]; then
+                    active_dat=; candidates=("${!rows[@]}")
+                else
+                    picks=$(pick_dat "$dest") || continue
+                    if ! stats=$(dat_filter "$picks" "$catalog" "$filtered" ids); then
+                        ui --msgbox 'Cannot read this Logiqx DAT/fixdat file.' 8 62 || :
+                        continue
+                    fi
+                    mapfile -t candidates < "$filtered" || return 1
+                    active_dat=$picks
+                    ui --msgbox "Matches: ${#candidates[@]} files.\n$stats" 9 74 || :
+                fi
+                offset=0; view_dirty=1 ;;
         esac
     done
 )
