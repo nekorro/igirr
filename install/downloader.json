@@ -1,7 +1,7 @@
 {
   "v": 1,
   "db_id": "nekorro/igirrr",
-  "timestamp": 1796586840,
+  "timestamp": 1796927135,
   "files": {
     "Scripts/igirr.sh": {
       "hash": "ec9d7e20c8719dc1950e2263f9c76f4c",
@@ -154,8 +154,8 @@
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/filters/WSC.dat"
     },
     "Scripts/igirr/igirr.sh": {
-      "hash": "cd5f31a83df853cb5df839d561eeaba3",
-      "size": 13776,
+      "hash": "0188504df73c83ee458a9b11d22c7809",
+      "size": 13893,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/igirr.sh"
     },
     "Scripts/igirr/lib/archive.sh": {
@@ -174,8 +174,8 @@
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/lib/catalog.sh"
     },
     "Scripts/igirr/lib/dat.sh": {
-      "hash": "ad0bcdd3c03f7fa25d93d8a87a2a9fa4",
-      "size": 2238,
+      "hash": "0970028856836e7a3af13f0292dd40c2",
+      "size": 2372,
       "url": "https://raw.githubusercontent.com/nekorro/igirr/main/lib/dat.sh"
     },
     "Scripts/igirr/lib/download.sh": {

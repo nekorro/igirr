@@ -199,9 +199,9 @@ menu_download_selected() {
 }
 
 menu_system() (
-    local system=$1 record label dest catalog file filtered stats rc picks active_dat= query= needle=
-    local i id toggle filter_label search_label name mark offset=0 end count navigation view catalog_snapshot view_dirty=1
-    local -a rows visible args
+    local system=$1 record label dest catalog filtered stats rc picks active_dat= query= needle=
+    local i id filter_label search_label name mark offset=0 end count navigation view catalog_snapshot view_dirty=1
+    local -a rows candidates visible args
     local -A selected=()
     record=$(catalog_system "$system") || return 1
     IFS=$'\t' read -r _ label _ _ dest _ <<< "$record"
@@ -223,12 +223,13 @@ menu_system() (
         ui --msgbox 'Could not open the catalog.' 8 60 || :
         return 0
     fi
-    catalog=$catalog_snapshot; file=$catalog; filtered=$view/filtered.tsv
+    catalog=$catalog_snapshot; filtered=$view/filtered.ids
+    mapfile -t rows < "$catalog" || return 1
+    candidates=("${!rows[@]}")
     while :; do
         if ((view_dirty)); then
-            mapfile -t rows < "$file" || return 1
             visible=()
-            for i in "${!rows[@]}"; do
+            for i in "${candidates[@]}"; do
                 name=${rows[i]%%$'\t'*}
                 if [[ ${name,,} == *"$needle"* ]]; then visible+=("$i"); fi
             done
@@ -237,7 +238,8 @@ menu_system() (
         fi
         if ((offset >= count)); then offset=0; fi
         end=$((offset+200)); if ((end > count)); then end=$count; fi
-        args=()
+        filter_label=Filter; [[ -z $active_dat ]] || filter_label='Clear filter'
+        args=(filter "$filter_label (mark then press Download)" off)
         if ((offset)); then args+=(prev 'Previous page (mark then press Download)' off); fi
         for ((i=offset; i<end; i++)); do
             id=${visible[i]}
@@ -247,15 +249,12 @@ menu_system() (
             args+=("$id" "$name" "$mark")
         done
         if ((end < count)); then args+=(next 'Next page (mark then press Download)' off); fi
-        ((${#args[@]})) || args=(empty 'No matching games' off)
-        toggle='Select all'; if ((${#selected[@]})); then toggle='Clear selection'; fi
-        filter_label=Filter; [[ -z $active_dat ]] || filter_label='Clear filter'
         search_label=Search; [[ -z $query ]] || search_label='Clear search'
         rc=0
         picks=$(ui --ok-label Download --extra-button --extra-label "$search_label" \
-            --help-button --help-label "$toggle" --help-tags --help-status \
-            --cancel-label "$filter_label" --separate-output --no-tags \
-            --checklist "$label — $count files | Space: mark, Esc: back" 0 0 0 "${args[@]}") || rc=$?
+            --help-button --help-label 'Select/Clear all' --help-tags --help-status \
+            --cancel-label Back --separate-output --no-tags \
+            --checklist "$label — $count files | ${#selected[@]} selected | Space: mark, Esc: back" 0 0 0 "${args[@]}") || rc=$?
         navigation=
         case $rc in
             0|2|3)
@@ -266,40 +265,42 @@ menu_system() (
                 done
                 while IFS= read -r id; do
                     case $id in
-                        prev|next) navigation=$id ;;
+                        filter) navigation=filter ;;
+                        prev|next) [[ $navigation == filter ]] || navigation=$id ;;
                         *) if [[ $id =~ ^(0|[1-9][0-9]{0,8})$ && ${page[$id]+set} ]]; then selected[$id]=1; fi ;;
                     esac
                 done <<< "$picks" ;;
-            1) ;;
             *) break ;;
         esac
         case $rc in
             0)
                 case $navigation in
+                    filter)
+                        if [[ -n $active_dat ]]; then
+                            active_dat=; candidates=("${!rows[@]}")
+                        else
+                            picks=$(pick_dat "$dest") || continue
+                            if ! stats=$(dat_filter "$picks" "$catalog" "$filtered" ids); then
+                                ui --msgbox 'Cannot read this Logiqx DAT/fixdat file.' 8 62 || :
+                                continue
+                            fi
+                            mapfile -t candidates < "$filtered" || return 1
+                            active_dat=$picks
+                            ui --msgbox "Matches: ${#candidates[@]} files.\n$stats" 9 74 || :
+                        fi
+                        offset=0; view_dirty=1 ;;
                     prev) if ((offset)); then offset=$((offset-200)); fi ;;
                     next) if ((end < count)); then offset=$end; fi ;;
                     *) menu_download_selected ;;
                 esac ;;
-            2) if [[ $toggle == 'Clear selection' ]]; then selected=(); else for i in "${visible[@]}"; do selected[$i]=1; done; fi ;;
+            2) if ((${#selected[@]})); then selected=(); else for i in "${visible[@]}"; do selected[$i]=1; done; fi ;;
             3)
                 if [[ -n $query ]]; then query=; else
                     picks=$(ui --title "$label" --inputbox 'Search by game name (case-insensitive)' 8 72) || continue
                     [[ -n $picks ]] || continue
                     query=$picks
                 fi
-                needle=${query,,}; offset=0; selected=(); view_dirty=1 ;;
-            1)
-                if [[ -n $active_dat ]]; then
-                    active_dat=; file=$catalog; offset=0; selected=(); view_dirty=1
-                else
-                    picks=$(pick_dat "$dest") || continue
-                    if stats=$(dat_filter "$picks" "$catalog" "$filtered"); then
-                        file=$filtered; active_dat=$picks; offset=0; selected=(); view_dirty=1
-                        ui --msgbox "Matches: $(awk 'END {print NR+0}' "$file") files.\n$stats" 9 74 || :
-                    else
-                        ui --msgbox 'Cannot read this Logiqx DAT/fixdat file.' 8 62 || :
-                    fi
-                fi ;;
+                needle=${query,,}; offset=0; view_dirty=1 ;;
         esac
     done
 )
